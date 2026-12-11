@@ -117,8 +117,11 @@ async function ensureAdmin(payload: Awaited<ReturnType<typeof getPayload>>) {
 }
 
 async function main() {
-  if (!process.env.POSTGRES_URL) throw new Error('POSTGRES_URL is required in apps/cms/.env')
+  if (!process.env.POSTGRES_URL && !process.env.DATABASE_URL) {
+    throw new Error('POSTGRES_URL (or DATABASE_URL) is required in apps/cms/.env')
+  }
   if (!process.env.PAYLOAD_SECRET) throw new Error('PAYLOAD_SECRET is required in apps/cms/.env')
+  process.env.POSTGRES_URL ||= process.env.DATABASE_URL || ''
 
   const payload = await getPayload({ config })
   await ensureAdmin(payload)
