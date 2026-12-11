@@ -13,14 +13,16 @@ import fs from 'node:fs'
 import path from 'node:path'
 import { fileURLToPath } from 'node:url'
 import dotenv from 'dotenv'
-import { getPayload } from 'payload'
-import config from '../payload.config'
 
 const __dirname = path.dirname(fileURLToPath(import.meta.url))
-const CMS_ROOT = path.resolve(__dirname, '../..')
+const CMS_ROOT = path.resolve(__dirname, '..')
 const WEB_ROOT = path.resolve(CMS_ROOT, '../web')
 
+// Load env before Payload config is imported (config reads PAYLOAD_SECRET / POSTGRES_URL at init).
 dotenv.config({ path: path.join(CMS_ROOT, '.env') })
+
+const { getPayload } = await import('payload')
+const { default: config } = await import('../src/payload.config')
 
 const OVERWRITE = process.env.SEED_OVERWRITE !== '0'
 
