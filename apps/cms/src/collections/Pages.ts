@@ -38,13 +38,37 @@ export const Pages: CollectionConfig = {
       admin: { description: 'Public URL path, e.g. /about-us/ (home is /)' },
     },
     {
+      name: 'visualEditor',
+      type: 'ui',
+      admin: {
+        components: {
+          Field: '@/components/OpenEditor#OpenEditor',
+        },
+      },
+    },
+    {
       name: 'body',
       type: 'json',
       required: true,
       admin: {
         description:
-          'Nested layout/widget tree (section, column, heading, …). Same shape as the old Storyblok bloks.',
+          'Nested layout used until a GrapesJS design is saved. After that, the visual editor HTML is what the site renders.',
       },
+    },
+    {
+      name: 'editorHtml',
+      type: 'textarea',
+      admin: { hidden: true, description: 'HTML saved by the GrapesJS editor. Empty keeps the original layout.' },
+    },
+    {
+      name: 'editorCss',
+      type: 'textarea',
+      admin: { hidden: true, description: 'CSS saved by the GrapesJS editor.' },
+    },
+    {
+      name: 'editorProject',
+      type: 'json',
+      admin: { hidden: true, description: 'GrapesJS project data so the visual editor reopens the same canvas.' },
     },
     {
       type: 'tabs',

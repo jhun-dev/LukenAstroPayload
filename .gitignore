@@ -11,6 +11,5 @@ dist-preview
 .cert
 *.log
 .turbo
-apps/cms/src/payload-types.ts
 apps/cms/media
 apps/cms/public/media
