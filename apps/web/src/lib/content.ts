@@ -95,6 +95,9 @@ export interface PageEntry {
   popups: string[];
   searchTitleOnly: boolean;
   content: Blok;
+  /** GrapesJS HTML. When set, this replaces the block-tree render. */
+  editorHtml?: string;
+  editorCss?: string;
 }
 
 /** Applies the optional SEO overrides of a page to its head tags. */
@@ -177,6 +180,8 @@ function toPageEntryFromPayload(doc: PayloadDoc): PageEntry {
       .filter(Boolean),
     searchTitleOnly: !!doc.searchTitleOnly,
     content,
+    editorHtml: typeof doc.editorHtml === 'string' && doc.editorHtml.trim() ? doc.editorHtml : undefined,
+    editorCss: typeof doc.editorCss === 'string' ? doc.editorCss : undefined,
   };
 }
 
@@ -212,7 +217,13 @@ export async function getPage(slug: string): Promise<PageEntry | undefined> {
   return doc ? toPageEntryFromPayload(doc) : undefined;
 }
 
-export const renderPage = (p: PageEntry) => renderDocument(p.content, renderOpts);
+export const renderPage = (p: PageEntry) => {
+  if (p.editorHtml) {
+    const css = p.editorCss?.trim() ? `<style>${p.editorCss}</style>` : '';
+    return css + p.editorHtml;
+  }
+  return renderDocument(p.content, renderOpts);
+};
 
 /* ---------------------------------------------------------------- Header, footer, popups, scripts */
 export interface LayoutEntry {
