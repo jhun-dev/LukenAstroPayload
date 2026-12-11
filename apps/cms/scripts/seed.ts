@@ -19,7 +19,7 @@ const CMS_ROOT = path.resolve(__dirname, '..')
 const WEB_ROOT = path.resolve(CMS_ROOT, '../web')
 
 // Load env before Payload config is imported (config reads PAYLOAD_SECRET / POSTGRES_URL at init).
-dotenv.config({ path: path.join(CMS_ROOT, '.env') })
+dotenv.config({ path: path.join(CMS_ROOT, '.env'), override: true })
 
 const { getPayload } = await import('payload')
 const { default: config } = await import('../src/payload.config')
