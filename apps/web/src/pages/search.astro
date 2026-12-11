@@ -1,0 +1,68 @@
+---
+// Search results (/search/?s=...), in the WordPress theme's search-results layout.
+import WpLayout from '../layouts/WpLayout.astro';
+import { special, tpl } from '../lib/wp';
+const c = special.category;
+const head = '<title>Search - Luken Digital</title>\n<meta name="robots" content="noindex, follow"/>';
+---
+<WpLayout head={head} bodyClass={`lk-wp-search lk-wp-search-results ${c.bodyClass.replace(/(^|\s)lk-wp-(archive|category)(?=\s|$)/g, ' ')}`} css={c.css}>
+  <main id="content" class="lk-wp-site-main">
+    <div class="lk-wp-page-header">
+      <h1 class="lk-wp-entry-title">Search results for: <span id="ld-q"></span></h1>
+    </div>
+    <div class="lk-wp-page-content" id="ld-results"></div>
+    <nav class="lk-wp-pagination" id="ld-pagination" hidden>
+      <div class="lk-wp-nav-previous"></div>
+      <div class="lk-wp-nav-next"></div>
+    </nav>
+  </main>
+  <template id="ld-article" set:html={tpl['category-article']} />
+</WpLayout>
+
+<script>
+  type Item = { t: string; u: string; i: string; a: string; d: string; x: string; c: string };
+  const params = new URLSearchParams(location.search);
+  const q = (params.get('s') || '').trim();
+  const page = Math.max(1, Number(params.get('page') || 1));
+  const PER_PAGE = 3; // same as the WordPress reading setting
+  const esc = (s: string) => s.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
+  document.getElementById('ld-q')!.textContent = q;
+  document.title = q ? `You searched for ${q} - Luken Digital` : 'Search - Luken Digital';
+  document.querySelectorAll<HTMLInputElement>('input[name="s"]').forEach(i => (i.value = q));
+
+  const results = document.getElementById('ld-results')!;
+  const tplHtml = (document.getElementById('ld-article') as HTMLTemplateElement).innerHTML;
+  const render = (it: Item) => tplHtml
+    .replace(/\{\{URL\}\}/g, it.u)
+    .replace(/\{\{TITLE\}\}/g, esc(it.t))
+    .replace('{{IMAGE}}', it.i ? `<img src="${it.i}" class="lk-wp-attachment-large lk-wp-size-large lk-wp-post-image" alt="${esc(it.a)}" decoding="async">` : '')
+    .replace('{{EXCERPT}}', `${esc(it.x)} [&hellip;]`)
+    // Pages have no featured image link on WordPress either
+    .replace(/<a href="[^"]*">\s*<\/a>/, '');
+
+  (async () => {
+    if (!q) { results.innerHTML = '<p>It seems we can’t find what you’re looking for.</p>'; return; }
+    const items: Item[] = await fetch('/search-index.json').then(r => r.json());
+    const terms = q.toLowerCase().split(/\s+/).filter(Boolean);
+    const phrase = q.toLowerCase();
+    const hits = items
+      .map(it => {
+        const title = it.t.toLowerCase();
+        if (!terms.every(t => `${title} ${it.c.toLowerCase()}`.includes(t))) return null;
+        // WordPress relevance: whole phrase in title > all words in title > any word in title > content only; then newest first
+        const score = title.includes(phrase) ? 3 : terms.every(t => title.includes(t)) ? 2 : terms.some(t => title.includes(t)) ? 1 : 0;
+        return { it, score };
+      })
+      .filter(Boolean) as { it: Item; score: number }[];
+    hits.sort((a, b) => b.score - a.score || (b.it.d || '').localeCompare(a.it.d || ''));
+    const pageHits = hits.slice((page - 1) * PER_PAGE, page * PER_PAGE);
+    results.innerHTML = pageHits.length ? pageHits.map(h => render(h.it)).join('') : '<p>It seems we can’t find what you’re looking for.</p>';
+    const nav = document.getElementById('ld-pagination')!;
+    if (hits.length > PER_PAGE) {
+      nav.hidden = false;
+      const link = (p: number, label: string) => `<a href="/search/?s=${encodeURIComponent(q)}&page=${p}">${label}</a>`;
+      if (page > 1) nav.querySelector('.lk-wp-nav-previous')!.innerHTML = link(page - 1, '<span class="lk-wp-meta-nav">&larr;</span> Previous');
+      if (page * PER_PAGE < hits.length) nav.querySelector('.lk-wp-nav-next')!.innerHTML = link(page + 1, 'Next <span class="lk-wp-meta-nav">&rarr;</span>');
+    }
+  })();
+</script>

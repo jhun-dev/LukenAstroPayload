@@ -1,0 +1,13 @@
+---
+// Shown after a form is submitted with JavaScript disabled.
+import WpLayout from '../layouts/WpLayout.astro';
+import { special } from '../lib/wp';
+const m = special.notFound;
+const head = '<title>Thank You | Luken Digital, LLC</title>\n<meta name="robots" content="noindex, follow"/>';
+---
+<WpLayout head={head} bodyClass={m.bodyClass} css={m.css}>
+  <main id="content" class="lk-wp-site-main">
+    <div class="lk-wp-page-header"><h1 class="lk-wp-entry-title">Thank you!</h1></div>
+    <div class="lk-wp-page-content"><p>Your message has been sent. We’ll be in touch shortly. Need us sooner? Call <a href="tel:936-446-7629">936-446-7629</a>.</p></div>
+  </main>
+</WpLayout>

@@ -1,0 +1,411 @@
+{
+ "need": {
+  "/wp-content/uploads/2023/01/LUKEN-LOGO_LUKEN_HORIZONTAL-half-tone-1.png": {
+   "w": 616,
+   "h": 158,
+   "kinds": [
+    "img"
+   ]
+  },
+  "/wp-content/uploads/2023/05/LUKEN-BLOG.png": {
+   "w": 1520,
+   "h": 855,
+   "kinds": [
+    "img"
+   ]
+  },
+  "/wp-content/uploads/2026/10/Google-AI-Overview-Business-Signals.png": {
+   "w": 1520,
+   "h": 856,
+   "kinds": [
+    "img"
+   ]
+  },
+  "/wp-content/uploads/2026/10/ChatGPT-Image-Oct-2-2026-03_33_32-PM.png": {
+   "w": 1520,
+   "h": 727,
+   "kinds": [
+    "img"
+   ]
+  },
+  "/wp-content/uploads/2026/10/AI-Visibility.png": {
+   "w": 1520,
+   "h": 1014,
+   "kinds": [
+    "img"
+   ]
+  },
+  "/wp-content/uploads/2023/01/LUKEN-LOGO_LUKEN_HORIZONTAL-white.png": {
+   "w": 666,
+   "h": 214,
+   "kinds": [
+    "img"
+   ]
+  },
+  "/wp-content/uploads/2025/10/Kailee-Headshot-new.png": {
+   "w": 440,
+   "h": 440,
+   "kinds": [
+    "img"
+   ]
+  },
+  "/wp-content/uploads/2025/10/Tanya.png": {
+   "w": 440,
+   "h": 440,
+   "kinds": [
+    "img"
+   ]
+  },
+  "/wp-content/uploads/2026/09/emily.png": {
+   "w": 440,
+   "h": 440,
+   "kinds": [
+    "img"
+   ]
+  },
+  "/wp-content/uploads/2023/02/Website-Design-_-Lounge-Lizard-2-1.webp": {
+   "w": 1640,
+   "h": 1337,
+   "kinds": [
+    "img",
+    "bg:cover"
+   ]
+  },
+  "/wp-content/uploads/2024/05/analytics3-1.jpg": {
+   "w": 1480,
+   "h": 988,
+   "kinds": [
+    "img"
+   ]
+  },
+  "/wp-content/uploads/2024/05/analytics4.jpg": {
+   "w": 1480,
+   "h": 982,
+   "kinds": [
+    "img"
+   ]
+  },
+  "/wp-content/uploads/2023/10/The-NET-01-150x150.png": {
+   "w": 300,
+   "h": 300,
+   "kinds": [
+    "img"
+   ]
+  },
+  "/wp-content/uploads/2024/10/24wce-member-2023-badge-150x150.webp": {
+   "w": 300,
+   "h": 300,
+   "kinds": [
+    "img"
+   ]
+  },
+  "/wp-content/uploads/2024/03/fe81ba1aeca3b134d35382088660c936a86eac29-2163x206-1.svg": {
+   "w": 527,
+   "h": 188,
+   "kinds": [
+    "img"
+   ]
+  },
+  "/wp-content/uploads/2024/05/analyticsnew3.png": {
+   "w": 390,
+   "h": 225,
+   "kinds": [
+    "img"
+   ]
+  },
+  "/wp-content/uploads/2024/05/analyticsnew.png": {
+   "w": 486,
+   "h": 420,
+   "kinds": [
+    "img"
+   ]
+  },
+  "/wp-content/uploads/2023/02/hero_bg2-1.png": {
+   "w": 1640,
+   "h": 2301,
+   "kinds": [
+    "bg:cover"
+   ]
+  },
+  "/wp-content/uploads/2026/10/Cited-by-AI-Brands-1024x683.png": {
+   "w": 1024,
+   "h": 683,
+   "kinds": [
+    "img"
+   ]
+  },
+  "/wp-content/uploads/2025/10/Screenshot-at-Oct-02-15-35-26-scaled.png": {
+   "w": 1520,
+   "h": 851,
+   "kinds": [
+    "img"
+   ]
+  },
+  "/wp-content/uploads/2025/04/LUKEN-BLOG-GHL.png": {
+   "w": 1520,
+   "h": 855,
+   "kinds": [
+    "img"
+   ]
+  },
+  "/wp-content/uploads/2025/01/Untitled-design-1.png": {
+   "w": 1520,
+   "h": 855,
+   "kinds": [
+    "img"
+   ]
+  },
+  "/wp-content/uploads/2024/12/Digital-presence.png": {
+   "w": 1520,
+   "h": 855,
+   "kinds": [
+    "img"
+   ]
+  },
+  "/wp-content/uploads/2024/11/Untitled-design-2.png": {
+   "w": 1520,
+   "h": 855,
+   "kinds": [
+    "img"
+   ]
+  },
+  "/wp-content/uploads/2024/11/Untitled-design-3.png": {
+   "w": 1520,
+   "h": 855,
+   "kinds": [
+    "img"
+   ]
+  },
+  "/wp-content/uploads/2023/03/LUKEN-DIGITAL-LLC.png": {
+   "w": 1520,
+   "h": 857,
+   "kinds": [
+    "img"
+   ]
+  },
+  "/wp-content/uploads/2023/03/3.png": {
+   "w": 1520,
+   "h": 857,
+   "kinds": [
+    "img"
+   ]
+  },
+  "/wp-content/uploads/2023/02/pexels-pixabay-265087-scaled.jpg": {
+   "w": 1480,
+   "h": 987,
+   "kinds": [
+    "img"
+   ]
+  },
+  "/wp-content/uploads/2023/01/meta-1.webp": {
+   "w": 280,
+   "h": 161,
+   "kinds": [
+    "img"
+   ]
+  },
+  "/wp-content/uploads/2026/11/winners-badge-conroe-2026-gold-graphic-design.png": {
+   "w": 462,
+   "h": 487,
+   "kinds": [
+    "img"
+   ]
+  },
+  "/wp-content/uploads/2026/11/winners-badge-conroe-2025-platinum-graphic-design.png": {
+   "w": 462,
+   "h": 487,
+   "kinds": [
+    "img"
+   ]
+  },
+  "/wp-content/uploads/2024/11/winners-badge-conroe-2024-platinum-graphic-design.png": {
+   "w": 462,
+   "h": 462,
+   "kinds": [
+    "img"
+   ]
+  },
+  "/wp-content/uploads/2023/01/badge-1.png": {
+   "w": 160,
+   "h": 160,
+   "kinds": [
+    "img"
+   ]
+  },
+  "/wp-content/uploads/2026/11/winners-badge-conroe-2026-platinum-social-media-marketing.png": {
+   "w": 462,
+   "h": 487,
+   "kinds": [
+    "img"
+   ]
+  },
+  "/wp-content/uploads/2026/11/winners-badge-conroe-2026-platinum-web-design.png": {
+   "w": 403,
+   "h": 425,
+   "kinds": [
+    "img"
+   ]
+  },
+  "/wp-content/uploads/2026/11/winners-badge-conroe-2026-gold-digital-marketing.png": {
+   "w": 403,
+   "h": 425,
+   "kinds": [
+    "img"
+   ]
+  },
+  "/wp-content/uploads/2026/11/winners-badge-conroe-2026-gold-marketing-and-advertisement.png": {
+   "w": 403,
+   "h": 425,
+   "kinds": [
+    "img"
+   ]
+  },
+  "/wp-content/uploads/2026/11/winners-badge-conroe-2026-gold-advertising.png": {
+   "w": 403,
+   "h": 425,
+   "kinds": [
+    "img"
+   ]
+  },
+  "/wp-content/uploads/2024/05/analytics3.jpg": {
+   "w": 1480,
+   "h": 988,
+   "kinds": [
+    "img"
+   ]
+  },
+  "/wp-content/uploads/2023/01/accurate.png": {
+   "w": 100,
+   "h": 98,
+   "kinds": [
+    "img"
+   ]
+  },
+  "/wp-content/uploads/2023/01/client.png": {
+   "w": 108,
+   "h": 112,
+   "kinds": [
+    "img"
+   ]
+  },
+  "/wp-content/uploads/2023/01/global.png": {
+   "w": 104,
+   "h": 112,
+   "kinds": [
+    "img"
+   ]
+  },
+  "/wp-content/uploads/2023/02/8-Tools-That-Support-a-Great-Needs-Analysis-scaled.webp": {
+   "w": 824,
+   "h": 2038,
+   "kinds": [
+    "bg:cover"
+   ]
+  },
+  "/wp-content/uploads/2023/02/SEO-Optimization-Image.png": {
+   "w": 1480,
+   "h": 802,
+   "kinds": [
+    "img"
+   ]
+  },
+  "/wp-content/uploads/2023/02/pexels-pixabay-265087-1536x1024.jpg": {
+   "w": 580,
+   "h": 387,
+   "kinds": [
+    "img"
+   ]
+  },
+  "/wp-content/uploads/2023/02/Link-Building-Icon.png": {
+   "w": 154,
+   "h": 154,
+   "kinds": [
+    "img"
+   ]
+  },
+  "/wp-content/uploads/2023/02/Keyword-Research-Icon-2.png": {
+   "w": 154,
+   "h": 154,
+   "kinds": [
+    "img"
+   ]
+  },
+  "/wp-content/uploads/2023/02/Traffic-Analytics-Icon.png": {
+   "w": 154,
+   "h": 154,
+   "kinds": [
+    "img"
+   ]
+  },
+  "/wp-content/uploads/2023/02/Rank-Tracking-Icon.png": {
+   "w": 154,
+   "h": 154,
+   "kinds": [
+    "img"
+   ]
+  },
+  "/wp-content/uploads/2023/02/Content-Creation-Icon.png": {
+   "w": 154,
+   "h": 154,
+   "kinds": [
+    "img"
+   ]
+  },
+  "/wp-content/uploads/2023/02/Back-Link-Building-Icon.png": {
+   "w": 154,
+   "h": 154,
+   "kinds": [
+    "img"
+   ]
+  },
+  "/wp-content/uploads/2023/01/hero_section-bg-scaled.jpg": {
+   "w": 1640,
+   "h": 1198,
+   "kinds": [
+    "bg:cover"
+   ]
+  },
+  "/wp-content/uploads/2026/11/winners-badge-conroe-2025-platinum-social-media-marketing.png": {
+   "w": 462,
+   "h": 487,
+   "kinds": [
+    "img"
+   ]
+  },
+  "/wp-content/uploads/2024/11/winners-badge-conroe-2024-gold-social-media-marketing.png": {
+   "w": 462,
+   "h": 462,
+   "kinds": [
+    "img"
+   ]
+  },
+  "/wp-content/uploads/2023/03/LUKEN-ICONS-02.png": {
+   "w": 1440,
+   "h": 926,
+   "kinds": [
+    "img"
+   ]
+  },
+  "/wp-content/uploads/2023/02/pexels-pixabay-265087-1024x683.jpg": {
+   "w": 744,
+   "h": 497,
+   "kinds": [
+    "img"
+   ]
+  },
+  "/wp-content/uploads/2026/10/Cited-by-AI-Brands.png": {
+   "w": 1480,
+   "h": 987,
+   "kinds": [
+    "img"
+   ]
+  },
+  "/wp-content/uploads/2023/02/pexels-pixabay-265087-2048x1365.jpg": {
+   "w": 1480,
+   "h": 987,
+   "kinds": [
+    "img"
+   ]
+  }
+ }
+}

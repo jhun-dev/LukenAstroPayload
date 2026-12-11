@@ -1,0 +1,25 @@
+{
+ "name": "Page not found",
+ "slug": "404",
+ "path": "/404/",
+ "content": {
+  "_uid": "4822b9dd-9ad2-42b7-a05d-93b9dd4c1cb7",
+  "component": "page",
+  "title": "Page not found",
+  "path": "/404/",
+  "date": "",
+  "seo_head": "<title>Page not found | Luken Digital, LLC</title>\n<meta name=\"robots\" content=\"noindex, follow\"/>",
+  "body_class": "lk-error404 lk-wp-custom-logo lk-wp-embed-responsive lk-wp-theme-hello-elementor lk-wp-ally-default lk-wp-hello-elementor-default lk-default lk-kit-6103",
+  "css": "/wp-css/bee42d21c5.css",
+  "popups": "",
+  "search_title_only": false,
+  "wrappers": "",
+  "body": [
+   {
+    "_uid": "58ce6e4a-025a-4af6-a389-c32ae4a599ca",
+    "component": "raw_html",
+    "html": "<main id=\"content\" class=\"lk-wp-site-main\">\n\n\t\t\t<div class=\"lk-wp-page-header\">\n\t\t\t<h1 class=\"lk-wp-entry-title\">The page can’t be found.</h1>\n\t\t</div>\n\t\n\t<div class=\"lk-wp-page-content\">\n\t\t<p>It looks like nothing was found at this location.</p>\n\t</div>\n\n</main>"
+   }
+  ]
+ }
+}

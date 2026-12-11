@@ -1,0 +1,91 @@
+{
+ "name": "Blog",
+ "slug": "blog",
+ "path": "/blog/",
+ "content": {
+  "_uid": "78549460-1876-4bb2-ab58-771f9f4a610d",
+  "component": "page",
+  "title": "Blog",
+  "path": "/blog/",
+  "date": "2023-03-14T20:07:20Z",
+  "seo_head": "<title>Digital Marketing Tips | Luken Digital, LLC | Blog</title>\n<meta name=\"description\" content=\"The Luken Digital team provides valuable insights and actionable digital marketing tips with our blog. Read to stay up to date on trends.\">\n<meta name=\"robots\" content=\"follow, index, max-snippet:-1, max-video-preview:-1, max-image-preview:large\">\n<meta property=\"og:locale\" content=\"en_US\">\n<meta property=\"og:type\" content=\"article\">\n<meta property=\"og:title\" content=\"Digital Marketing Tips | Luken Digital, LLC | Blog\">\n<meta property=\"og:description\" content=\"The Luken Digital team provides valuable insights and actionable digital marketing tips with our blog. Read to stay up to date on trends.\">\n<meta property=\"og:url\" content=\"https://lukendigital.com/blog/\">\n<meta property=\"og:site_name\" content=\"Luken Digital, LLC\">\n<meta property=\"og:updated_time\" content=\"2026-11-21T23:10:39-06:00\">\n<meta property=\"og:image\" content=\"https://lukendigital.com/wp-content/uploads/2026/10/Google-AI-Overview-Business-Signals.png\">\n<meta property=\"og:image:secure_url\" content=\"https://lukendigital.com/wp-content/uploads/2026/10/Google-AI-Overview-Business-Signals.png\">\n<meta property=\"og:image:width\" content=\"1672\">\n<meta property=\"og:image:height\" content=\"941\">\n<meta property=\"og:image:alt\" content=\"Google AI Overviews showing the key factors that help businesses get featured, including clear answers, topical authority, structured data, consistent information, and technical website health.\">\n<meta property=\"og:image:type\" content=\"image/png\">\n<meta property=\"article:published_time\" content=\"2023-03-14T20:07:20-06:00\">\n<meta property=\"article:modified_time\" content=\"2026-11-21T23:10:39-06:00\">\n<meta name=\"twitter:card\" content=\"summary_large_image\">\n<meta name=\"twitter:title\" content=\"Digital Marketing Tips | Luken Digital, LLC | Blog\">\n<meta name=\"twitter:description\" content=\"The Luken Digital team provides valuable insights and actionable digital marketing tips with our blog. Read to stay up to date on trends.\">\n<meta name=\"twitter:image\" content=\"https://lukendigital.com/wp-content/uploads/2026/10/Google-AI-Overview-Business-Signals.png\">\n<meta name=\"twitter:label1\" content=\"Time to read\">\n<meta name=\"twitter:data1\" content=\"2 minutes\">\n<link rel=\"canonical\" href=\"https://lukendigital.com/blog/\">",
+  "body_class": "lk-wp-page-template-default lk-wp-page lk-wp-custom-logo lk-wp-embed-responsive lk-wp-theme-hello-elementor lk-wp-ally-default lk-wp-hello-elementor-default lk-default lk-kit-6103 lk-page lk-page-10190",
+  "css": "/wp-css/b56f87b77a.css",
+  "popups": "",
+  "search_title_only": false,
+  "wrappers": "[{\"tag\":\"main\",\"class\":\"lk-wp-site-main lk-wp-post-10190 lk-wp-page lk-wp-type-page lk-wp-status-publish lk-wp-hentry\",\"attrs\":{\"id\":\"content\"}},{\"tag\":\"div\",\"class\":\"lk-wp-page-content\"},{\"tag\":\"div\",\"class\":\"lk lk-doc-10190\",\"attrs\":{\"data-elementor-type\":\"wp-page\",\"data-elementor-id\":\"10190\",\"data-elementor-post-type\":\"page\"}}]",
+  "body": [
+   {
+    "_uid": "9c0c69d9-6d17-40d2-a0f0-3b20351ccf8c",
+    "component": "section",
+    "tag": "section",
+    "el_id": "35b23fb",
+    "css_class": "lk-section lk-top-section lk-el lk-el-35b23fb lk-section-height-min-height lk-section-boxed lk-section-height-default lk-section-items-middle",
+    "attrs": "{\"data-id\":\"35b23fb\",\"data-element_type\":\"section\",\"data-e-type\":\"section\",\"data-settings\":\"{\\\"background_background\\\":\\\"classic\\\"}\"}",
+    "wrappers": "[{\"tag\":\"div\",\"class\":\"lk-container lk-column-gap-default\"}]",
+    "body": [
+     {
+      "_uid": "e488a8cf-5a8a-493d-af88-080e2c2d7921",
+      "component": "column",
+      "tag": "div",
+      "el_id": "b412d2d",
+      "css_class": "lk-column lk-col-100 lk-top-column lk-el lk-el-b412d2d",
+      "attrs": "{\"data-id\":\"b412d2d\",\"data-element_type\":\"column\",\"data-e-type\":\"column\"}",
+      "wrappers": "[{\"tag\":\"div\",\"class\":\"lk-w-wrap lk-el-populated\"}]",
+      "body": [
+       {
+        "_uid": "32977037-f399-4092-abae-7baf4407e5ac",
+        "el_id": "a7e1704",
+        "widget_type": "animated-headline",
+        "css_class": "lk-el lk-el-a7e1704 lk-headline--style-highlight lk-invisible lk-widget lk-w-animated-headline",
+        "attrs": "{\"data-id\":\"a7e1704\",\"data-element_type\":\"widget\",\"data-e-type\":\"widget\",\"data-settings\":\"{\\\"marker\\\":\\\"underline\\\",\\\"highlighted_text\\\":\\\"BLOG POST\\\",\\\"_animation\\\":\\\"fadeInUp\\\",\\\"headline_style\\\":\\\"highlight\\\",\\\"loop\\\":\\\"yes\\\",\\\"highlight_animation_duration\\\":1200,\\\"highlight_iteration_delay\\\":8000}\",\"data-widget_type\":\"animated-headline.default\"}",
+        "component": "widget",
+        "html": "\n\t\t\t\t<div class=\"lk-w-container\">\n\t\t\t\t\t\t\t<h1 class=\"lk-headline\">\n\t\t\t\t\t<span class=\"lk-headline-plain-text lk-headline-text-wrapper\">LATEST</span>\n\t\t\t\t<span class=\"lk-headline-dynamic-wrapper lk-headline-text-wrapper\">\n\t\t\t\t\t<span class=\"lk-headline-dynamic-text lk-headline-text-active\">BLOG POST</span>\n\t\t\t\t</span>\n\t\t\t\t</h1>\n\t\t\t\t\t\t</div>\n\t\t\t\t"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "_uid": "6b5438be-4006-4c0f-a9f7-627d409b7c32",
+    "component": "section",
+    "tag": "section",
+    "el_id": "9b9c6b6",
+    "css_class": "lk-section lk-top-section lk-el lk-el-9b9c6b6 lk-section-boxed lk-section-height-default lk-section-height-default",
+    "attrs": "{\"data-id\":\"9b9c6b6\",\"data-element_type\":\"section\",\"data-e-type\":\"section\",\"data-settings\":\"{\\\"background_background\\\":\\\"classic\\\"}\"}",
+    "wrappers": "[{\"tag\":\"div\",\"class\":\"lk-container lk-column-gap-default\"}]",
+    "body": [
+     {
+      "_uid": "602a44ac-9713-4321-a935-a5ccb0604e91",
+      "component": "column",
+      "tag": "div",
+      "el_id": "a3284c3",
+      "css_class": "lk-column lk-col-100 lk-top-column lk-el lk-el-a3284c3",
+      "attrs": "{\"data-id\":\"a3284c3\",\"data-element_type\":\"column\",\"data-e-type\":\"column\"}",
+      "wrappers": "[{\"tag\":\"div\",\"class\":\"lk-w-wrap lk-el-populated\"}]",
+      "body": [
+       {
+        "_uid": "e47c6574-f9e0-4b82-ae3c-62f305903aa9",
+        "el_id": "ff06439",
+        "widget_type": "eael-post-grid",
+        "css_class": "lk-el lk-el-ff06439 lk-grid-eael-col-3 lk-blog_content_wrapper lk-hidden-desktop lk-hidden-tablet lk-hidden-mobile lk-grid-tablet-eael-col-2 lk-grid-mobile-eael-col-1 lk-widget lk-w-ea-post-grid",
+        "attrs": "{\"data-id\":\"ff06439\",\"data-element_type\":\"widget\",\"data-e-type\":\"widget\",\"data-settings\":\"{\\\"eael_post_grid_columns\\\":\\\"eael-col-3\\\",\\\"eael_post_grid_columns_tablet\\\":\\\"eael-col-2\\\",\\\"eael_post_grid_columns_mobile\\\":\\\"eael-col-1\\\"}\",\"data-widget_type\":\"eael-post-grid.default\"}",
+        "component": "widget",
+        "html": "\n\t\t\t\t<div class=\"lk-w-container\">\n\t\t\t\t\t<div id=\"lk-ea-post-grid-ff06439\" class=\"lk-ea-post-grid-container\">\n            <div class=\"lk-ea-post-grid lk-ea-post-appender lk-ea-post-appender-ff06439 lk-ea-post-grid-style-three\" data-layout-mode=\"grid\">{{POSTS_GRID}}</div>\n            <div class=\"lk-g-clearfix\"></div>\n        </div>            <div class=\"lk-ea-load-more-button-wrap lk-ea-force-hide\">\n                <button class=\"lk-ea-load-more-button\" id=\"lk-ea-load-more-btn-ff06439\" data-widget-id=\"ff06439\" data-widget=\"ff06439\" data-page-id=\"10190\" data-template=\"{&quot;dir&quot;:&quot;lite&quot;,&quot;file_name&quot;:&quot;three.php&quot;,&quot;name&quot;:&quot;Post-Grid&quot;}\" data-class=\"Essential_Addons_Elementor\\Elements\\Post_Grid\" data-layout=\"grid\" data-page=\"1\" data-args=\"orderby=date&amp;order=desc&amp;ignore_sticky_posts=1&amp;post_status=publish&amp;posts_per_page=6&amp;offset=0&amp;post_type=post&amp;eael_args_sig=672c7a0c0f6dbd1655b922b4d69724f08f2f14cb762e475803cd741a1f20a1b7\" data-max-page=\"3\">\n                    <span class=\"lk-ea-btn-loader lk-button__loader\"></span>\n                    <span class=\"lk-eael_load_more_text\">Load More</span>\n                </button>\n            </div>\n            \t\t\t\t</div>\n\t\t\t\t"
+       },
+       {
+        "_uid": "f0161ae3-d957-4825-accd-ac361e402f33",
+        "el_id": "bdca7cc",
+        "widget_type": "eael-post-block",
+        "css_class": "lk-el lk-el-bdca7cc lk-blog_content_wrapper lk-widget lk-w-ea-post-block",
+        "attrs": "{\"data-id\":\"bdca7cc\",\"data-element_type\":\"widget\",\"data-e-type\":\"widget\",\"data-widget_type\":\"eael-post-block.default\"}",
+        "component": "widget",
+        "html": "\n\t\t\t\t<div class=\"lk-w-container\">\n\t\t\t\t\t<div id=\"lk-ea-post-block-bdca7cc\" class=\"lk-ea-post-block lk-wp-post-block-style-default \">\n            <div class=\"lk-ea-post-block-grid lk-ea-post-appender lk-ea-post-appender-bdca7cc  \">{{POSTS_BLOCK}}</div>\n\t\t</div>            <div class=\"lk-ea-load-more-button-wrap lk-ea-force-hide\">\n                <button class=\"lk-ea-load-more-button\" id=\"lk-ea-load-more-btn-bdca7cc\" data-widget-id=\"bdca7cc\" data-widget=\"bdca7cc\" data-page-id=\"10190\" data-template=\"{&quot;dir&quot;:&quot;pro&quot;,&quot;file_name&quot;:&quot;default.php&quot;,&quot;name&quot;:&quot;Post-Block&quot;}\" data-class=\"Essential_Addons_Elementor\\Pro\\Elements\\Post_Block\" data-layout=\"\" data-page=\"1\" data-args=\"orderby=date&amp;order=desc&amp;ignore_sticky_posts=1&amp;post_status=publish&amp;posts_per_page=10&amp;offset=0&amp;post_type=post&amp;eael_args_sig=517ed0e7bd0443e43a3c44244dd260c1e62e2acf11c3051f3e04ed5923bc641f\" data-max-page=\"2\">\n                    <span class=\"lk-ea-btn-loader lk-button__loader\"></span>\n                    <span class=\"lk-eael_load_more_text\"></span>\n                </button>\n            </div>\n            \t\t\t\t</div>\n\t\t\t\t"
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}

@@ -1,0 +1,5 @@
+{
+ "_note": "Font Awesome glyphs the site uses (search, link, envelope, circle). postbuild.mjs serves these from a tiny *.subset.woff2 and keeps the full font for any other icon. Regenerate the subset with: pyftsubset fa-solid-900.woff2 --unicodes=U+F002,U+F0C1,U+F0E0,U+F111 --flavor=woff2 --layout-features='*' --output-file=fa-solid-900.subset.woff2",
+ "/wp-content/plugins/elementor/assets/lib/font-awesome/webfonts/fa-solid-900": ["F002", "F0C1", "F0E0", "F111"],
+ "/wp-content/plugins/elementor/assets/lib/font-awesome/webfonts/fa-regular-400": ["F002", "F0C1", "F0E0", "F111"]
+}

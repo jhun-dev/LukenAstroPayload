@@ -1,0 +1,9 @@
+---
+// Home page: the "home" page (Payload, or src/content/stories/pages/home.json)
+import WpLayout from '../layouts/WpLayout.astro';
+import { getPage, renderPage, lazyEmbeds } from '../lib/wp';
+const m = (await getPage('home'))!;
+---
+<WpLayout head={m.head} bodyClass={m.bodyClass} css={m.css} popups={m.popups}>
+  <Fragment set:html={lazyEmbeds(renderPage(m))} />
+</WpLayout>

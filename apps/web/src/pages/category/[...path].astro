@@ -1,0 +1,52 @@
+---
+// Category archives with WordPress-style pagination (3 posts per page, like the old site):
+//   /category/digital-marketing/   /category/digital-marketing/page/2/
+import WpLayout from '../../layouts/WpLayout.astro';
+import { getPosts, special, tpl, fill, categoryArticles, slugify, SITE } from '../../lib/wp';
+
+export async function getStaticPaths() {
+  const PER_PAGE = 3;
+  const posts = await getPosts();
+  const names = [...new Set(posts.flatMap(p => p.data.categories))];
+  return names.flatMap(name => {
+    const list = posts.filter(p => p.data.categories.includes(name));
+    const pages = Math.max(1, Math.ceil(list.length / PER_PAGE));
+    return Array.from({ length: pages }, (_, i) => ({
+      params: { path: i === 0 ? slugify(name) : `${slugify(name)}/page/${i + 1}` },
+      props: { name, posts: list.slice(i * PER_PAGE, (i + 1) * PER_PAGE), page: i + 1, pages },
+    }));
+  });
+}
+type Props = { name: string; posts: Awaited<ReturnType<typeof getPosts>>; page: number; pages: number };
+let props = Astro.props as Props;
+// Online preview (rendered on request, no getStaticPaths): find the archive page for this URL
+if (!props.name) {
+  const path = (Astro.params.path ?? '').replace(/^\/|\/$/g, '');
+  const match = (await getStaticPaths()).find(p => p.params.path === path);
+  if (!match) return Astro.rewrite('/404/');
+  props = match.props as Props;
+}
+const { name, posts, page, pages } = props;
+const slug = slugify(name);
+const base = `/category/${slug}/`;
+const url = (n: number) => (n === 1 ? base : `${base}page/${n}/`);
+const c = special.category;
+const title = `${name} Archives${page > 1 ? ` - Page ${page} of ${pages}` : ''} - Luken Digital`;
+const head = [
+  `<title>${title}</title>`,
+  '<meta name="robots" content="index, follow, max-snippet:-1, max-video-preview:-1, max-image-preview:large"/>',
+  `<link rel="canonical" href="${SITE}${url(page)}" />`,
+  page > 1 ? `<link rel="prev" href="${SITE}${url(page - 1)}" />` : '',
+  page < pages ? `<link rel="next" href="${SITE}${url(page + 1)}" />` : '',
+  '<meta property="og:locale" content="en_US" />', '<meta property="og:type" content="website" />',
+  `<meta property="og:title" content="${title}" />`, `<meta property="og:url" content="${SITE}${url(page)}" />`,
+  '<meta property="og:site_name" content="Luken Digital" />',
+].filter(Boolean).join('\n');
+const nav = pages > 1
+  ? `<nav class="lk-wp-pagination"> <div class="lk-wp-nav-previous">${page > 1 ? `<a href="${url(page - 1)}"><span class="lk-wp-meta-nav">&larr;</span> Previous</a>` : ''}</div> <div class="lk-wp-nav-next">${page < pages ? `<a href="${url(page + 1)}">Next <span class="lk-wp-meta-nav">&rarr;</span></a>` : ''}</div> </nav>`
+  : '';
+const html = fill(tpl.category, { NAME: name, ARTICLES: categoryArticles(posts) }).replace(/<\/main>\s*$/, `${nav}</main>`);
+---
+<WpLayout head={head} bodyClass={`lk-wp-archive lk-wp-category lk-wp-category-${slug} ${c.bodyClass}`} css={c.css}>
+  <Fragment set:html={html} />
+</WpLayout>

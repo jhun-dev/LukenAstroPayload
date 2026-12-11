@@ -1,0 +1,826 @@
+{
+ "name": "About Us",
+ "slug": "about-us",
+ "path": "/about-us/",
+ "content": {
+  "_uid": "b95bbb09-5c51-4c46-a7f5-a983f7c28ad7",
+  "component": "page",
+  "title": "About Us",
+  "path": "/about-us/",
+  "date": "2023-01-26T05:52:27Z",
+  "seo_head": "<title>Luken Digital | Who We Are | Digital Marketing Company</title>\n<meta name=\"description\" content=\"Grow your online presence with Luken Digital, a top-rated digital marketing company specializing in SEO, PPC, website development, and more.\">\n<meta name=\"robots\" content=\"follow, index, max-snippet:-1, max-video-preview:-1, max-image-preview:large\">\n<meta property=\"og:locale\" content=\"en_US\">\n<meta property=\"og:type\" content=\"article\">\n<meta property=\"og:title\" content=\"Luken Digital | Who We Are | Digital Marketing Company\">\n<meta property=\"og:description\" content=\"Grow your online presence with Luken Digital, a top-rated digital marketing company specializing in SEO, PPC, website development, and more.\">\n<meta property=\"og:url\" content=\"https://lukendigital.com/about-us/\">\n<meta property=\"og:site_name\" content=\"Luken Digital, LLC\">\n<meta property=\"og:updated_time\" content=\"2026-11-21T23:27:47-06:00\">\n<meta property=\"og:image\" content=\"https://lukendigital.com/wp-content/uploads/2025/10/Kailee-Headshot-new.png\">\n<meta property=\"og:image:secure_url\" content=\"https://lukendigital.com/wp-content/uploads/2025/10/Kailee-Headshot-new.png\">\n<meta property=\"og:image:width\" content=\"1080\">\n<meta property=\"og:image:height\" content=\"1080\">\n<meta property=\"og:image:alt\" content=\"Kailee Ingram\">\n<meta property=\"og:image:type\" content=\"image/png\">\n<meta property=\"article:published_time\" content=\"2023-01-26T05:52:27-06:00\">\n<meta property=\"article:modified_time\" content=\"2026-11-21T23:27:47-06:00\">\n<meta name=\"twitter:card\" content=\"summary_large_image\">\n<meta name=\"twitter:title\" content=\"Luken Digital | Who We Are | Digital Marketing Company\">\n<meta name=\"twitter:description\" content=\"Grow your online presence with Luken Digital, a top-rated digital marketing company specializing in SEO, PPC, website development, and more.\">\n<meta name=\"twitter:image\" content=\"https://lukendigital.com/wp-content/uploads/2025/10/Kailee-Headshot-new.png\">\n<meta name=\"twitter:label1\" content=\"Time to read\">\n<meta name=\"twitter:data1\" content=\"2 minutes\">\n<link rel=\"canonical\" href=\"https://lukendigital.com/about-us/\">",
+  "body_class": "lk-wp-page-template-default lk-wp-page lk-wp-custom-logo lk-wp-embed-responsive lk-wp-theme-hello-elementor lk-wp-ally-default lk-wp-hello-elementor-default lk-default lk-kit-6103 lk-page lk-page-6470",
+  "css": "/wp-css/034e3e497a.css",
+  "popups": "",
+  "search_title_only": false,
+  "wrappers": "[{\"tag\":\"main\",\"class\":\"lk-wp-site-main lk-wp-post-6470 lk-wp-page lk-wp-type-page lk-wp-status-publish lk-wp-hentry\",\"attrs\":{\"id\":\"content\"}},{\"tag\":\"div\",\"class\":\"lk-wp-page-content\"},{\"tag\":\"div\",\"class\":\"lk lk-doc-6470\",\"attrs\":{\"data-elementor-type\":\"wp-page\",\"data-elementor-id\":\"6470\",\"data-elementor-post-type\":\"page\"}}]",
+  "body": [
+   {
+    "_uid": "a603c0f6-cc70-4a34-a9ba-b2ac5784e8bb",
+    "component": "section",
+    "tag": "section",
+    "el_id": "7207b62",
+    "css_class": "lk-section lk-top-section lk-el lk-el-7207b62 lk-section-height-min-height lk-section-boxed lk-section-height-default lk-section-items-middle",
+    "attrs": "{\"data-id\":\"7207b62\",\"data-element_type\":\"section\",\"data-e-type\":\"section\",\"data-settings\":\"{\\\"background_background\\\":\\\"classic\\\"}\"}",
+    "wrappers": "[{\"tag\":\"div\",\"class\":\"lk-container lk-column-gap-default\"}]",
+    "body": [
+     {
+      "_uid": "7088e712-e7f0-48ff-a688-0d2f5d59a293",
+      "component": "column",
+      "tag": "div",
+      "el_id": "43456e1",
+      "css_class": "lk-column lk-col-100 lk-top-column lk-el lk-el-43456e1",
+      "attrs": "{\"data-id\":\"43456e1\",\"data-element_type\":\"column\",\"data-e-type\":\"column\"}",
+      "wrappers": "[{\"tag\":\"div\",\"class\":\"lk-w-wrap lk-el-populated\"}]",
+      "body": [
+       {
+        "_uid": "eac8285b-e6b2-43f4-a862-963b27b6d65e",
+        "el_id": "c7023b8",
+        "widget_type": "animated-headline",
+        "css_class": "lk-el lk-el-c7023b8 lk-headline--style-highlight lk-invisible lk-widget lk-w-animated-headline",
+        "attrs": "{\"data-id\":\"c7023b8\",\"data-element_type\":\"widget\",\"data-e-type\":\"widget\",\"data-settings\":\"{\\\"marker\\\":\\\"underline\\\",\\\"highlighted_text\\\":\\\"Luken Digital\\\",\\\"_animation\\\":\\\"fadeInUp\\\",\\\"headline_style\\\":\\\"highlight\\\",\\\"loop\\\":\\\"yes\\\",\\\"highlight_animation_duration\\\":1200,\\\"highlight_iteration_delay\\\":8000}\",\"data-widget_type\":\"animated-headline.default\"}",
+        "component": "widget",
+        "html": "\n\t\t\t\t<div class=\"lk-w-container\">\n\t\t\t\t\t\t\t<h1 class=\"lk-headline\">\n\t\t\t\t\t<span class=\"lk-headline-plain-text lk-headline-text-wrapper\">About</span>\n\t\t\t\t<span class=\"lk-headline-dynamic-wrapper lk-headline-text-wrapper\">\n\t\t\t\t\t<span class=\"lk-headline-dynamic-text lk-headline-text-active\">Luken Digital</span>\n\t\t\t\t</span>\n\t\t\t\t</h1>\n\t\t\t\t\t\t</div>\n\t\t\t\t"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "_uid": "7938ec1e-c561-4d4e-a458-bacd35aedf10",
+    "component": "section",
+    "tag": "section",
+    "el_id": "871cf36",
+    "css_class": "lk-section lk-top-section lk-el lk-el-871cf36 lk-section-boxed lk-section-height-default lk-section-height-default",
+    "attrs": "{\"data-id\":\"871cf36\",\"data-element_type\":\"section\",\"data-e-type\":\"section\",\"data-settings\":\"{\\\"background_background\\\":\\\"classic\\\"}\"}",
+    "wrappers": "[{\"tag\":\"div\",\"class\":\"lk-container lk-column-gap-default\"}]",
+    "body": [
+     {
+      "_uid": "2371028f-a54e-4422-a548-27e9213a1c7c",
+      "component": "column",
+      "tag": "div",
+      "el_id": "af633cc",
+      "css_class": "lk-column lk-col-100 lk-top-column lk-el lk-el-af633cc",
+      "attrs": "{\"data-id\":\"af633cc\",\"data-element_type\":\"column\",\"data-e-type\":\"column\"}",
+      "wrappers": "[{\"tag\":\"div\",\"class\":\"lk-w-wrap lk-el-populated\"}]",
+      "body": [
+       {
+        "_uid": "eaae96ba-1d43-4c52-a4d6-c17a5bed54e8",
+        "el_id": "fb9ad6a",
+        "widget_type": "heading",
+        "css_class": "lk-el lk-el-fb9ad6a lk-invisible lk-widget lk-w-heading",
+        "attrs": "{\"data-id\":\"fb9ad6a\",\"data-element_type\":\"widget\",\"data-e-type\":\"widget\",\"data-settings\":\"{\\\"_animation\\\":\\\"fadeInDown\\\"}\",\"data-widget_type\":\"heading.default\"}",
+        "component": "heading",
+        "title": "The <span class=\"lk-color\">Luken Digital </span> Team",
+        "link": "",
+        "template": "\n\t\t\t\t<div class=\"lk-w-container\">\n\t\t\t\t\t<h2 class=\"lk-heading-title lk-size-default\">{{lk:title}}</h2>\t\t\t\t</div>\n\t\t\t\t"
+       },
+       {
+        "_uid": "891d51df-f58b-4098-a1e4-f0e862a2572b",
+        "el_id": "c0f1c0f",
+        "widget_type": "text-editor",
+        "css_class": "lk-el lk-el-c0f1c0f lk-widget__width-initial lk-w-mobile__width-inherit lk-invisible lk-widget lk-w-text-editor",
+        "attrs": "{\"data-id\":\"c0f1c0f\",\"data-element_type\":\"widget\",\"data-e-type\":\"widget\",\"data-settings\":\"{\\\"_animation\\\":\\\"fadeInDown\\\"}\",\"data-widget_type\":\"text-editor.default\"}",
+        "component": "text_editor",
+        "content": "We are proud to be a family owned and operated business that put the work in to add value to your business. We are dedicated to creating unique ideas and strategies to help your company’s success.",
+        "template": "\n\t\t\t\t<div class=\"lk-w-container\">\n\t\t\t\t\t\t\t\t\t{{lk:content}}\t\t\t\t\t\t\t\t</div>\n\t\t\t\t"
+       },
+       {
+        "_uid": "6469cf21-17ed-4f67-a775-443c1ed0a201",
+        "el_id": "4f9e8c9",
+        "widget_type": "eael-team-member-carousel",
+        "css_class": "lk-el lk-el-4f9e8c9 animated-slow lk-invisible lk-widget lk-w-ea-team-member-carousel",
+        "attrs": "{\"data-id\":\"4f9e8c9\",\"data-element_type\":\"widget\",\"data-e-type\":\"widget\",\"data-settings\":\"{\\\"_animation\\\":\\\"zoomInUp\\\"}\",\"data-widget_type\":\"eael-team-member-carousel.default\"}",
+        "component": "widget",
+        "html": "\n\t\t\t\t<div class=\"lk-w-container\">\n\t\t\t\t\t        <div class=\"lk-swiper-container-wrap lk-ea-team-member-carousel-wrap lk-swiper-container-wrap-dots-outside\">\n            <div class=\"lk-swiper-container lk-swiper-8-lower lk-ea-tm-wrapper lk-ea-tm-carousel lk-ea-tm-carousel-dots-outside\" id=\"swiper-container-4f9e8c9\" data-pagination=\".lk-swiper-pagination-4f9e8c9\" data-arrow-next=\".swiper-button-next-4f9e8c9\" data-arrow-prev=\".swiper-button-prev-4f9e8c9\" data-id=\"swiper-container-4f9e8c9\" data-items=\"3\" data-margin=\"10\" data-items-mobile=\"1\" data-margin-mobile=\"10\" data-items-tablet=\"2\" data-margin-tablet=\"10\" data-speed=\"400\" data-autoplay=\"0\" data-dots=\"1\">\n                <div class=\"lk-swiper-wrapper\">\n\t\t\t\t\t                        <div class=\"lk-swiper-slide\">\n                            <div class=\"lk-ea-tm\">\n                                <div class=\"lk-ea-tm-image\">\n\t\t\t\t\t\t\t\t\t<img decoding=\"async\" src=\"/wp-content/uploads/2025/10/Kailee-Headshot-new.png.webp\" alt=\"Kailee Ingram\">\t\t\t\t\t\t\t\t\t                                        <div class=\"lk-ea-tm-overlay-content-wrap\">\n                                            <div class=\"lk-ea-tm-content\">\n\t\t\t\t\t\t\t\t\t\t\t\t        <div class=\"lk-ea-tm-social-links-wrap\">\n            <ul class=\"lk-ea-tm-social-links\">\n\t\t\t\t<li><a href=\"mailto:kailee@lukendigital.com\"><span class=\"lk-ea-tm-social-icon-wrap\"><span class=\"lk-ea-tm-social-icon fa fa-envelope\"></span></span></a></li>            </ul>\n        </div>\n\t\t                                            </div>\n                                        </div>\n\t\t\t\t\t\t\t\t\t                                </div>\n\n                                <div class=\"lk-ea-tm-content lk-ea-tm-content-normal\">\n\t\t\t\t\t\t\t\t\t<h4 class=\"lk-ea-tm-name\">Kailee Ingram</h4>\t\t<div class=\"lk-ea-tm-position\">Owner &amp; Lead Developer</div>\t\t\t\t                                </div>\n                            </div><!-- .eael-tm -->\n                        </div><!-- .swiper-slide -->\n\t\t\t\t\t                        <div class=\"lk-swiper-slide\">\n                            <div class=\"lk-ea-tm\">\n                                <div class=\"lk-ea-tm-image\">\n\t\t\t\t\t\t\t\t\t<img decoding=\"async\" src=\"/wp-content/uploads/2025/10/Tanya.png.webp\" alt=\"Tanya\">\t\t\t\t\t\t\t\t\t                                        <div class=\"lk-ea-tm-overlay-content-wrap\">\n                                            <div class=\"lk-ea-tm-content\">\n\t\t\t\t\t\t\t\t\t\t\t\t        <div class=\"lk-ea-tm-social-links-wrap\">\n            <ul class=\"lk-ea-tm-social-links\">\n\t\t\t\t<li><a href=\"mailto:tanya@lukendigital.com\"><span class=\"lk-ea-tm-social-icon-wrap\"><span class=\"lk-ea-tm-social-icon fa fa-envelope\"></span></span></a></li>            </ul>\n        </div>\n\t\t                                            </div>\n                                        </div>\n\t\t\t\t\t\t\t\t\t                                </div>\n\n                                <div class=\"lk-ea-tm-content lk-ea-tm-content-normal\">\n\t\t\t\t\t\t\t\t\t<h4 class=\"lk-ea-tm-name\">Tanya Ingram</h4>\t\t<div class=\"lk-ea-tm-position\">Social Media Director</div>\t\t\t\t                                </div>\n                            </div><!-- .eael-tm -->\n                        </div><!-- .swiper-slide -->\n\t\t\t\t\t                        <div class=\"lk-swiper-slide\">\n                            <div class=\"lk-ea-tm\">\n                                <div class=\"lk-ea-tm-image\">\n\t\t\t\t\t\t\t\t\t<img decoding=\"async\" src=\"/wp-content/uploads/2026/09/emily.png.webp\" alt=\"\">\t\t\t\t\t\t\t\t\t                                        <div class=\"lk-ea-tm-overlay-content-wrap\">\n                                            <div class=\"lk-ea-tm-content\">\n\t\t\t\t\t\t\t\t\t\t\t\t        <div class=\"lk-ea-tm-social-links-wrap\">\n            <ul class=\"lk-ea-tm-social-links\">\n\t\t\t\t<li><a href=\"mailto:emily@lukendigital.com\"><span class=\"lk-ea-tm-social-icon-wrap\"><span class=\"lk-ea-tm-social-icon fa fa-envelope\"></span></span></a></li>            </ul>\n        </div>\n\t\t                                            </div>\n                                        </div>\n\t\t\t\t\t\t\t\t\t                                </div>\n\n                                <div class=\"lk-ea-tm-content lk-ea-tm-content-normal\">\n\t\t\t\t\t\t\t\t\t<h4 class=\"lk-ea-tm-name\">Emily Artificavitch</h4>\t\t<div class=\"lk-ea-tm-position\">Strategic Relationships &amp; Digital Services Manager</div>\t\t\t\t                                </div>\n                            </div><!-- .eael-tm -->\n                        </div><!-- .swiper-slide -->\n\t\t\t\t\t                </div>\n            </div>\n\t\t\t            <!-- Add Pagination -->\n            <div class=\"lk-swiper-pagination lk-swiper-pagination-4f9e8c9\"></div>\n\t\t        </div>\n\t\t\t\t\t\t</div>\n\t\t\t\t"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "_uid": "fdf40b45-357b-47a6-ab03-ea9278395ff6",
+    "component": "section",
+    "tag": "section",
+    "el_id": "b5000a2",
+    "css_class": "lk-section lk-top-section lk-el lk-el-b5000a2 lk-section-content-middle lk-section-boxed lk-section-height-default lk-section-height-default",
+    "attrs": "{\"data-id\":\"b5000a2\",\"data-element_type\":\"section\",\"data-e-type\":\"section\"}",
+    "wrappers": "[{\"tag\":\"div\",\"class\":\"lk-container lk-column-gap-default\"}]",
+    "body": [
+     {
+      "_uid": "401e05c7-53b1-48ef-a57d-fe096f7f8287",
+      "component": "column",
+      "tag": "div",
+      "el_id": "2ac2f34",
+      "css_class": "lk-column lk-col-50 lk-top-column lk-el lk-el-2ac2f34",
+      "attrs": "{\"data-id\":\"2ac2f34\",\"data-element_type\":\"column\",\"data-e-type\":\"column\"}",
+      "wrappers": "[{\"tag\":\"div\",\"class\":\"lk-w-wrap lk-el-populated\"}]",
+      "body": [
+       {
+        "_uid": "507fbeaf-9275-4067-a831-c31fdebb30f2",
+        "el_id": "3f8ad54",
+        "widget_type": "image",
+        "css_class": "lk-el lk-el-3f8ad54 animated-slow lk-w-tablet__width-inherit lk-invisible lk-widget lk-w-image",
+        "attrs": "{\"data-id\":\"3f8ad54\",\"data-element_type\":\"widget\",\"data-e-type\":\"widget\",\"data-settings\":\"{\\\"motion_fx_motion_fx_scrolling\\\":\\\"yes\\\",\\\"motion_fx_translateX_effect\\\":\\\"yes\\\",\\\"motion_fx_translateX_speed\\\":{\\\"unit\\\":\\\"px\\\",\\\"size\\\":1,\\\"sizes\\\":[]},\\\"_animation\\\":\\\"fadeInLeft\\\",\\\"motion_fx_devices\\\":[\\\"desktop\\\"],\\\"motion_fx_translateX_affectedRange\\\":{\\\"unit\\\":\\\"%\\\",\\\"size\\\":\\\"\\\",\\\"sizes\\\":{\\\"start\\\":0,\\\"end\\\":100}}}\",\"data-widget_type\":\"image.default\"}",
+        "component": "image",
+        "image": {
+         "filename": "/wp-content/uploads/2023/02/Website-Design-_-Lounge-Lizard-2-1.opt.webp",
+         "alt": "Website-Design-_-Lounge-Lizard",
+         "fieldtype": "asset"
+        },
+        "image_original": "/wp-content/uploads/2023/02/Website-Design-_-Lounge-Lizard-2-1.opt.webp",
+        "alt": "Website-Design-_-Lounge-Lizard",
+        "link": "",
+        "template": "\n\t\t\t\t<div class=\"lk-w-container\">\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t<img decoding=\"async\" width=\"800\" height=\"495\" src=\"{{lk:image}}\" class=\"lk-wp-attachment-full lk-wp-size-full lk-wp-image-8091\" alt=\"{{lk:alt}}\" srcset=\"/wp-content/uploads/2023/02/Website-Design-_-Lounge-Lizard-2-1.opt.webp 800w, /wp-content/uploads/2023/02/Website-Design-_-Lounge-Lizard-2-1-300x186.opt.webp 300w, /wp-content/uploads/2023/02/Website-Design-_-Lounge-Lizard-2-1-768x475.opt.webp 768w\" sizes=\"(max-width: 800px) 100vw, 800px\">\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t</div>\n\t\t\t\t"
+       }
+      ]
+     },
+     {
+      "_uid": "d9e24e1d-9eea-4a38-aff7-5ac038175a5c",
+      "component": "column",
+      "tag": "div",
+      "el_id": "4bc0feb",
+      "css_class": "lk-column lk-col-50 lk-top-column lk-el lk-el-4bc0feb",
+      "attrs": "{\"data-id\":\"4bc0feb\",\"data-element_type\":\"column\",\"data-e-type\":\"column\",\"data-settings\":\"{\\\"background_background\\\":\\\"classic\\\"}\"}",
+      "wrappers": "[{\"tag\":\"div\",\"class\":\"lk-w-wrap lk-el-populated\"}]",
+      "body": [
+       {
+        "_uid": "a64d1948-3645-46c7-ac46-d4824ee82a4e",
+        "el_id": "81a5fc3",
+        "widget_type": "heading",
+        "css_class": "lk-el lk-el-81a5fc3 lk-invisible lk-widget lk-w-heading",
+        "attrs": "{\"data-id\":\"81a5fc3\",\"data-element_type\":\"widget\",\"data-e-type\":\"widget\",\"data-settings\":\"{\\\"_animation\\\":\\\"fadeInLeft\\\"}\",\"data-widget_type\":\"heading.default\"}",
+        "component": "heading",
+        "title": "Welcome to <span class=\"lk-color\">Luken Digital, LLC </span>",
+        "link": "",
+        "template": "\n\t\t\t\t<div class=\"lk-w-container\">\n\t\t\t\t\t<h2 class=\"lk-heading-title lk-size-default\">{{lk:title}}</h2>\t\t\t\t</div>\n\t\t\t\t"
+       },
+       {
+        "_uid": "3ef44f70-02af-408d-a7a9-dee516703446",
+        "el_id": "8e7e649",
+        "widget_type": "text-editor",
+        "css_class": "lk-el lk-el-8e7e649 lk-invisible lk-widget lk-w-text-editor",
+        "attrs": "{\"data-id\":\"8e7e649\",\"data-element_type\":\"widget\",\"data-e-type\":\"widget\",\"data-settings\":\"{\\\"_animation\\\":\\\"fadeInLeft\\\"}\",\"data-widget_type\":\"text-editor.default\"}",
+        "component": "text_editor",
+        "content": "A digital marketing agency committed to helping businesses thrive online. Our team of passionate and experienced digital marketers specializes in <a href=\"/search-engine-optimization/\"><span class=\"lk-web\">search engine optimization</span></a>, <a href=\"/website-development/\"><span class=\"lk-web\">website development</span></a>, <a href=\"/graphic-design/\"><span class=\"lk-web\">graphic design</span></a>, and other essential <a href=\"/digital-marketing/\"><span class=\"lk-web\">digital marketing services</span></a>.",
+        "template": "\n\t\t\t\t<div class=\"lk-w-container\">\n\t\t\t\t\t\t\t\t\t{{lk:content}}\t\t\t\t\t\t\t\t</div>\n\t\t\t\t"
+       },
+       {
+        "_uid": "e1833577-047c-4333-af84-4245943c423b",
+        "el_id": "be799bd",
+        "widget_type": "text-editor",
+        "css_class": "lk-el lk-el-be799bd lk-invisible lk-widget lk-w-text-editor",
+        "attrs": "{\"data-id\":\"be799bd\",\"data-element_type\":\"widget\",\"data-e-type\":\"widget\",\"data-settings\":\"{\\\"_animation\\\":\\\"fadeInLeft\\\"}\",\"data-widget_type\":\"text-editor.default\"}",
+        "component": "text_editor",
+        "content": "<span class=\"lk-web\">Our mission</span> is to help businesses of all sizes succeed online by providing them with the tools, strategies, and expertise needed to stand out in a crowded digital marketplace. Whether you’re just starting out or looking to take your digital presence to the next level, we’re here to help.",
+        "template": "\n\t\t\t\t<div class=\"lk-w-container\">\n\t\t\t\t\t\t\t\t\t{{lk:content}}\t\t\t\t\t\t\t\t</div>\n\t\t\t\t"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "_uid": "4d934308-9e66-4a6c-ab78-01038527d90c",
+    "component": "section",
+    "tag": "section",
+    "el_id": "26f129b",
+    "css_class": "lk-section lk-top-section lk-el lk-el-26f129b lk-section-content-middle lk-section-boxed lk-section-height-default lk-section-height-default",
+    "attrs": "{\"data-id\":\"26f129b\",\"data-element_type\":\"section\",\"data-e-type\":\"section\"}",
+    "wrappers": "[{\"tag\":\"div\",\"class\":\"lk-container lk-column-gap-default\"}]",
+    "body": [
+     {
+      "_uid": "07d4347e-f988-4f7d-a98a-bcc0e6fdce6d",
+      "component": "column",
+      "tag": "div",
+      "el_id": "9917a4a",
+      "css_class": "lk-column lk-col-50 lk-top-column lk-el lk-el-9917a4a",
+      "attrs": "{\"data-id\":\"9917a4a\",\"data-element_type\":\"column\",\"data-e-type\":\"column\",\"data-settings\":\"{\\\"background_background\\\":\\\"classic\\\"}\"}",
+      "wrappers": "[{\"tag\":\"div\",\"class\":\"lk-w-wrap lk-el-populated\"}]",
+      "body": [
+       {
+        "_uid": "8d7b5390-c91a-4f4a-a247-8647307e031d",
+        "el_id": "92da946",
+        "widget_type": "heading",
+        "css_class": "lk-el lk-el-92da946 lk-widget lk-w-heading",
+        "attrs": "{\"data-id\":\"92da946\",\"data-element_type\":\"widget\",\"data-e-type\":\"widget\",\"data-widget_type\":\"heading.default\"}",
+        "component": "heading",
+        "title": "WE BRING LIGHT TO YOUR DIGITAL NEEDS",
+        "link": "",
+        "template": "\n\t\t\t\t<div class=\"lk-w-container\">\n\t\t\t\t\t<h4 class=\"lk-heading-title lk-size-default\">{{lk:title}}</h4>\t\t\t\t</div>\n\t\t\t\t"
+       },
+       {
+        "_uid": "f021630b-77a1-4c49-af76-0303e2cf4f62",
+        "el_id": "2ff8f40",
+        "widget_type": "heading",
+        "css_class": "lk-el lk-el-2ff8f40 lk-invisible lk-widget lk-w-heading",
+        "attrs": "{\"data-id\":\"2ff8f40\",\"data-element_type\":\"widget\",\"data-e-type\":\"widget\",\"data-settings\":\"{\\\"_animation\\\":\\\"fadeInLeft\\\"}\",\"data-widget_type\":\"heading.default\"}",
+        "component": "heading",
+        "title": "At  <span class=\"lk-color\">Luken Digital, LLC </span>",
+        "link": "",
+        "template": "\n\t\t\t\t<div class=\"lk-w-container\">\n\t\t\t\t\t<h2 class=\"lk-heading-title lk-size-default\">{{lk:title}}</h2>\t\t\t\t</div>\n\t\t\t\t"
+       },
+       {
+        "_uid": "5c739504-4d98-4266-abb0-daa926ea05d5",
+        "el_id": "53f15bd",
+        "widget_type": "text-editor",
+        "css_class": "lk-el lk-el-53f15bd lk-invisible lk-widget lk-w-text-editor",
+        "attrs": "{\"data-id\":\"53f15bd\",\"data-element_type\":\"widget\",\"data-e-type\":\"widget\",\"data-settings\":\"{\\\"_animation\\\":\\\"fadeInLeft\\\"}\",\"data-widget_type\":\"text-editor.default\"}",
+        "component": "text_editor",
+        "content": "We believe in taking a holistic approach to digital marketing, combining creativity, technology, and data to deliver outstanding results for our clients.",
+        "template": "\n\t\t\t\t<div class=\"lk-w-container\">\n\t\t\t\t\t\t\t\t\t{{lk:content}}\t\t\t\t\t\t\t\t</div>\n\t\t\t\t"
+       },
+       {
+        "_uid": "69551151-bd57-4425-ad6a-2e82cb9aa0e1",
+        "el_id": "bef489d",
+        "widget_type": "text-editor",
+        "css_class": "lk-el lk-el-bef489d lk-invisible lk-widget lk-w-text-editor",
+        "attrs": "{\"data-id\":\"bef489d\",\"data-element_type\":\"widget\",\"data-e-type\":\"widget\",\"data-settings\":\"{\\\"_animation\\\":\\\"fadeInRight\\\"}\",\"data-widget_type\":\"text-editor.default\"}",
+        "component": "text_editor",
+        "content": "<p>We pride ourselves on delivering exceptional customer service and building long-lasting relationships with our clients. We believe that transparency, honesty, and integrity are essential to our success, and we strive to embody these values in everything we do.</p>",
+        "template": "\n\t\t\t\t<div class=\"lk-w-container\">\n\t\t\t\t\t\t\t\t\t{{lk:content}}\t\t\t\t\t\t\t\t</div>\n\t\t\t\t"
+       }
+      ]
+     },
+     {
+      "_uid": "eb17cf7c-a493-4da4-a89e-7564f82971ec",
+      "component": "column",
+      "tag": "div",
+      "el_id": "2acb492",
+      "css_class": "lk-column lk-col-50 lk-top-column lk-el lk-el-2acb492",
+      "attrs": "{\"data-id\":\"2acb492\",\"data-element_type\":\"column\",\"data-e-type\":\"column\"}",
+      "wrappers": "[{\"tag\":\"div\",\"class\":\"lk-w-wrap lk-el-populated\"}]",
+      "body": [
+       {
+        "_uid": "abbc18ab-5f81-43b2-acf0-1d418d4098d6",
+        "el_id": "e39965d",
+        "widget_type": "image",
+        "css_class": "lk-el lk-el-e39965d animated-slow lk-w-tablet__width-inherit lk-invisible lk-widget lk-w-image",
+        "attrs": "{\"data-id\":\"e39965d\",\"data-element_type\":\"widget\",\"data-e-type\":\"widget\",\"data-settings\":\"{\\\"motion_fx_motion_fx_scrolling\\\":\\\"yes\\\",\\\"motion_fx_translateX_effect\\\":\\\"yes\\\",\\\"motion_fx_translateX_speed\\\":{\\\"unit\\\":\\\"px\\\",\\\"size\\\":1,\\\"sizes\\\":[]},\\\"_animation\\\":\\\"fadeInLeft\\\",\\\"motion_fx_devices\\\":[\\\"desktop\\\"],\\\"motion_fx_translateX_affectedRange\\\":{\\\"unit\\\":\\\"%\\\",\\\"size\\\":\\\"\\\",\\\"sizes\\\":{\\\"start\\\":0,\\\"end\\\":100}}}\",\"data-widget_type\":\"image.default\"}",
+        "component": "image",
+        "image": {
+         "filename": "/wp-content/uploads/2024/05/analytics3-1.jpg.webp",
+         "alt": "website analytics",
+         "fieldtype": "asset"
+        },
+        "image_original": "/wp-content/uploads/2024/05/analytics3-1.jpg.webp",
+        "alt": "website analytics",
+        "link": "",
+        "template": "\n\t\t\t\t<div class=\"lk-w-container\">\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t<img loading=\"lazy\" decoding=\"async\" width=\"1000\" height=\"667\" src=\"{{lk:image}}\" class=\"lk-wp-attachment-full lk-wp-size-full lk-wp-image-10683\" alt=\"{{lk:alt}}\" srcset=\"/wp-content/uploads/2024/05/analytics3-1.jpg.webp 1000w, /wp-content/uploads/2024/05/analytics3-1-300x200.jpg.webp 300w, /wp-content/uploads/2024/05/analytics3-1-768x512.jpg.webp 768w\" sizes=\"(max-width: 1000px) 100vw, 1000px\">\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t</div>\n\t\t\t\t"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "_uid": "7475d19b-596b-4d3c-aa19-01d35770cd12",
+    "component": "section",
+    "tag": "section",
+    "el_id": "65066a7",
+    "css_class": "lk-section lk-top-section lk-el lk-el-65066a7 lk-section-content-middle lk-section-boxed lk-section-height-default lk-section-height-default",
+    "attrs": "{\"data-id\":\"65066a7\",\"data-element_type\":\"section\",\"data-e-type\":\"section\"}",
+    "wrappers": "[{\"tag\":\"div\",\"class\":\"lk-container lk-column-gap-default\"}]",
+    "body": [
+     {
+      "_uid": "e4984274-4b53-40a4-a49d-55e05c31d5bb",
+      "component": "column",
+      "tag": "div",
+      "el_id": "6a17000",
+      "css_class": "lk-column lk-col-50 lk-top-column lk-el lk-el-6a17000",
+      "attrs": "{\"data-id\":\"6a17000\",\"data-element_type\":\"column\",\"data-e-type\":\"column\"}",
+      "wrappers": "[{\"tag\":\"div\",\"class\":\"lk-w-wrap lk-el-populated\"}]",
+      "body": [
+       {
+        "_uid": "919cb2de-0e74-4a77-a870-8be3e3d072df",
+        "el_id": "ef123fc",
+        "widget_type": "image",
+        "css_class": "lk-el lk-el-ef123fc animated-slow lk-w-tablet__width-inherit lk-invisible lk-widget lk-w-image",
+        "attrs": "{\"data-id\":\"ef123fc\",\"data-element_type\":\"widget\",\"data-e-type\":\"widget\",\"data-settings\":\"{\\\"motion_fx_motion_fx_scrolling\\\":\\\"yes\\\",\\\"motion_fx_translateX_effect\\\":\\\"yes\\\",\\\"motion_fx_translateX_speed\\\":{\\\"unit\\\":\\\"px\\\",\\\"size\\\":1,\\\"sizes\\\":[]},\\\"_animation\\\":\\\"fadeInLeft\\\",\\\"motion_fx_devices\\\":[\\\"desktop\\\"],\\\"motion_fx_translateX_affectedRange\\\":{\\\"unit\\\":\\\"%\\\",\\\"size\\\":\\\"\\\",\\\"sizes\\\":{\\\"start\\\":0,\\\"end\\\":100}}}\",\"data-widget_type\":\"image.default\"}",
+        "component": "image",
+        "image": {
+         "filename": "/wp-content/uploads/2024/05/analytics4.jpg.webp",
+         "alt": "Analytics",
+         "fieldtype": "asset"
+        },
+        "image_original": "/wp-content/uploads/2024/05/analytics4.jpg.webp",
+        "alt": "Analytics",
+        "link": "",
+        "template": "\n\t\t\t\t<div class=\"lk-w-container\">\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t<img loading=\"lazy\" decoding=\"async\" width=\"1000\" height=\"663\" src=\"{{lk:image}}\" class=\"lk-wp-attachment-full lk-wp-size-full lk-wp-image-10667\" alt=\"{{lk:alt}}\" srcset=\"/wp-content/uploads/2024/05/analytics4.jpg.webp 1000w, /wp-content/uploads/2024/05/analytics4-300x199.jpg.webp 300w, /wp-content/uploads/2024/05/analytics4-768x509.jpg.webp 768w\" sizes=\"(max-width: 1000px) 100vw, 1000px\">\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t</div>\n\t\t\t\t"
+       }
+      ]
+     },
+     {
+      "_uid": "d4ee1b77-2929-4fce-ae07-066321f938d7",
+      "component": "column",
+      "tag": "div",
+      "el_id": "0d8edd1",
+      "css_class": "lk-column lk-col-50 lk-top-column lk-el lk-el-0d8edd1",
+      "attrs": "{\"data-id\":\"0d8edd1\",\"data-element_type\":\"column\",\"data-e-type\":\"column\",\"data-settings\":\"{\\\"background_background\\\":\\\"classic\\\"}\"}",
+      "wrappers": "[{\"tag\":\"div\",\"class\":\"lk-w-wrap lk-el-populated\"}]",
+      "body": [
+       {
+        "_uid": "085ec79e-5da5-42bb-a229-a371cda56175",
+        "el_id": "d3da3fb",
+        "widget_type": "heading",
+        "css_class": "lk-el lk-el-d3da3fb lk-widget lk-w-heading",
+        "attrs": "{\"data-id\":\"d3da3fb\",\"data-element_type\":\"widget\",\"data-e-type\":\"widget\",\"data-widget_type\":\"heading.default\"}",
+        "component": "heading",
+        "title": "WE BRING LIGHT TO YOUR DIGITAL NEEDS",
+        "link": "",
+        "template": "\n\t\t\t\t<div class=\"lk-w-container\">\n\t\t\t\t\t<h4 class=\"lk-heading-title lk-size-default\">{{lk:title}}</h4>\t\t\t\t</div>\n\t\t\t\t"
+       },
+       {
+        "_uid": "c96bfc17-e9e6-4f77-a7b7-66f7acbd22c7",
+        "el_id": "58359d7",
+        "widget_type": "heading",
+        "css_class": "lk-el lk-el-58359d7 lk-invisible lk-widget lk-w-heading",
+        "attrs": "{\"data-id\":\"58359d7\",\"data-element_type\":\"widget\",\"data-e-type\":\"widget\",\"data-settings\":\"{\\\"_animation\\\":\\\"fadeInLeft\\\"}\",\"data-widget_type\":\"heading.default\"}",
+        "component": "heading",
+        "title": "We Are a Dynamic Team of\nProfessional <span class=\"lk-color\">Digital Marketers</span>",
+        "link": "",
+        "template": "\n\t\t\t\t<div class=\"lk-w-container\">\n\t\t\t\t\t<h2 class=\"lk-heading-title lk-size-default\">{{lk:title}}</h2>\t\t\t\t</div>\n\t\t\t\t"
+       },
+       {
+        "_uid": "7de65936-231c-48ef-ae74-178b1ef24497",
+        "el_id": "3d32a47",
+        "widget_type": "text-editor",
+        "css_class": "lk-el lk-el-3d32a47 lk-invisible lk-widget lk-w-text-editor",
+        "attrs": "{\"data-id\":\"3d32a47\",\"data-element_type\":\"widget\",\"data-e-type\":\"widget\",\"data-settings\":\"{\\\"_animation\\\":\\\"fadeInLeft\\\"}\",\"data-widget_type\":\"text-editor.default\"}",
+        "component": "text_editor",
+        "content": "<p><a href=\"/\"><span class=\"lk-web\">Luken Digital</span></a> prides itself on becoming an extension of your business. We immerse ourselves in your field, which allows us to fully optimize you through your website, social media, and advertising. We’ve built a strong portfolio within the United States. We’ve enjoyed working and helping grow their businesses to the best of our ability and we look forward to getting started on your project!</p>",
+        "template": "\n\t\t\t\t<div class=\"lk-w-container\">\n\t\t\t\t\t\t\t\t\t{{lk:content}}\t\t\t\t\t\t\t\t</div>\n\t\t\t\t"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "_uid": "3efd9531-5712-42e1-a16d-b444c43cd482",
+    "component": "section",
+    "tag": "section",
+    "el_id": "022f26b",
+    "css_class": "lk-section lk-top-section lk-el lk-el-022f26b lk-section-boxed lk-section-height-default lk-section-height-default",
+    "attrs": "{\"data-id\":\"022f26b\",\"data-element_type\":\"section\",\"data-e-type\":\"section\"}",
+    "wrappers": "[{\"tag\":\"div\",\"class\":\"lk-container lk-column-gap-default\"}]",
+    "body": [
+     {
+      "_uid": "50a15a1b-fdb6-4e39-a3c3-054734fc50b0",
+      "component": "column",
+      "tag": "div",
+      "el_id": "6da475f",
+      "css_class": "lk-column lk-col-100 lk-top-column lk-el lk-el-6da475f",
+      "attrs": "{\"data-id\":\"6da475f\",\"data-element_type\":\"column\",\"data-e-type\":\"column\"}",
+      "wrappers": "[{\"tag\":\"div\",\"class\":\"lk-w-wrap lk-el-populated\"}]",
+      "body": [
+       {
+        "_uid": "4aa318fc-beec-4ce1-a682-9fbdc6eaa4c3",
+        "el_id": "7f12a59",
+        "widget_type": "spacer",
+        "css_class": "lk-el lk-el-7f12a59 lk-widget lk-w-spacer",
+        "attrs": "{\"data-id\":\"7f12a59\",\"data-element_type\":\"widget\",\"data-e-type\":\"widget\",\"data-widget_type\":\"spacer.default\"}",
+        "component": "widget",
+        "html": "\n\t\t\t\t<div class=\"lk-w-container\">\n\t\t\t\t\t\t\t<div class=\"lk-spacer\">\n\t\t\t<div class=\"lk-spacer-inner\"></div>\n\t\t</div>\n\t\t\t\t\t\t</div>\n\t\t\t\t"
+       },
+       {
+        "_uid": "b3ecc959-0031-4785-a9e0-e68d3c94f756",
+        "el_id": "999a3d0",
+        "widget_type": "heading",
+        "css_class": "lk-el lk-el-999a3d0 lk-invisible lk-widget lk-w-heading",
+        "attrs": "{\"data-id\":\"999a3d0\",\"data-element_type\":\"widget\",\"data-e-type\":\"widget\",\"data-settings\":\"{\\\"_animation\\\":\\\"fadeInDown\\\"}\",\"data-widget_type\":\"heading.default\"}",
+        "component": "heading",
+        "title": "NETWORKING <span class=\"lk-color\">AFFILIATIONS &amp; TRUSTED SOFTWARE</span>",
+        "link": "",
+        "template": "\n\t\t\t\t<div class=\"lk-w-container\">\n\t\t\t\t\t<h2 class=\"lk-heading-title lk-size-default\">{{lk:title}}</h2>\t\t\t\t</div>\n\t\t\t\t"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "_uid": "4c8db7cb-d34d-4183-a0b9-65b2feb07086",
+    "component": "section",
+    "tag": "section",
+    "el_id": "8ed0a76",
+    "css_class": "lk-section lk-top-section lk-el lk-el-8ed0a76 lk-section-content-middle lk-section-boxed lk-section-height-default lk-section-height-default",
+    "attrs": "{\"data-id\":\"8ed0a76\",\"data-element_type\":\"section\",\"data-e-type\":\"section\"}",
+    "wrappers": "[{\"tag\":\"div\",\"class\":\"lk-container lk-column-gap-default\"}]",
+    "body": [
+     {
+      "_uid": "bc1d5b22-feba-45b2-a4fe-f32d1e30fd7f",
+      "component": "column",
+      "tag": "div",
+      "el_id": "85a6232",
+      "css_class": "lk-column lk-col-25 lk-top-column lk-el lk-el-85a6232",
+      "attrs": "{\"data-id\":\"85a6232\",\"data-element_type\":\"column\",\"data-e-type\":\"column\"}",
+      "wrappers": "[{\"tag\":\"div\",\"class\":\"lk-w-wrap lk-el-populated\"}]",
+      "body": [
+       {
+        "_uid": "512fd62d-637b-4075-a478-6cc65a21be30",
+        "el_id": "4efcd09",
+        "widget_type": "image",
+        "css_class": "lk-el lk-el-4efcd09 lk-widget lk-w-image",
+        "attrs": "{\"data-id\":\"4efcd09\",\"data-element_type\":\"widget\",\"data-e-type\":\"widget\",\"data-widget_type\":\"image.default\"}",
+        "component": "image",
+        "image": {
+         "filename": "/wp-content/uploads/2026/11/seal-web_1303955053-150x150.png.webp",
+         "alt": "",
+         "fieldtype": "asset"
+        },
+        "image_original": "/wp-content/uploads/2026/11/seal-web_1303955053-150x150.png.webp",
+        "alt": "",
+        "link": "https://www.woamtec.com/",
+        "template": "\n\t\t\t\t<div class=\"lk-w-container\">\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t<a href=\"{{lk:link}}\" rel=\"noopener\">\n\t\t\t\t\t\t\t<img loading=\"lazy\" decoding=\"async\" width=\"150\" height=\"150\" src=\"{{lk:image}}\" class=\"lk-wp-attachment-thumbnail lk-wp-size-thumbnail lk-wp-image-11917\" alt=\"{{lk:alt}}\" srcset=\"/wp-content/uploads/2026/11/seal-web_1303955053-150x150.png.webp 150w, /wp-content/uploads/2026/11/seal-web_1303955053.png.webp 156w\" sizes=\"(max-width: 150px) 100vw, 150px\">\t\t\t\t\t\t\t\t</a>\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t</div>\n\t\t\t\t"
+       }
+      ]
+     },
+     {
+      "_uid": "976251ca-90b8-40a5-a188-9549233de6a0",
+      "component": "column",
+      "tag": "div",
+      "el_id": "b174560",
+      "css_class": "lk-column lk-col-25 lk-top-column lk-el lk-el-b174560",
+      "attrs": "{\"data-id\":\"b174560\",\"data-element_type\":\"column\",\"data-e-type\":\"column\"}",
+      "wrappers": "[{\"tag\":\"div\",\"class\":\"lk-w-wrap lk-el-populated\"}]",
+      "body": [
+       {
+        "_uid": "33eda898-b9d7-46c8-a664-2a292129a7d2",
+        "el_id": "f02f7e7",
+        "widget_type": "image",
+        "css_class": "lk-el lk-el-f02f7e7 lk-widget lk-w-image",
+        "attrs": "{\"data-id\":\"f02f7e7\",\"data-element_type\":\"widget\",\"data-e-type\":\"widget\",\"data-widget_type\":\"image.default\"}",
+        "component": "image",
+        "image": {
+         "filename": "/wp-content/uploads/2023/10/The-NET-01-150x150.png.webp",
+         "alt": "The NET-01",
+         "fieldtype": "asset"
+        },
+        "image_original": "/wp-content/uploads/2023/10/The-NET-01-150x150.png.webp",
+        "alt": "The NET-01",
+        "link": "https://thenetnetworking.com",
+        "template": "\n\t\t\t\t<div class=\"lk-w-container\">\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t<a href=\"{{lk:link}}\" rel=\"noopener\">\n\t\t\t\t\t\t\t<img loading=\"lazy\" decoding=\"async\" width=\"150\" height=\"150\" src=\"{{lk:image}}\" class=\"lk-wp-attachment-thumbnail lk-wp-size-thumbnail lk-wp-image-10363\" alt=\"{{lk:alt}}\">\t\t\t\t\t\t\t\t</a>\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t</div>\n\t\t\t\t"
+       }
+      ]
+     },
+     {
+      "_uid": "566881a2-719b-44ba-aae4-a02004b2dd23",
+      "component": "column",
+      "tag": "div",
+      "el_id": "8aa59a8",
+      "css_class": "lk-column lk-col-25 lk-top-column lk-el lk-el-8aa59a8",
+      "attrs": "{\"data-id\":\"8aa59a8\",\"data-element_type\":\"column\",\"data-e-type\":\"column\"}",
+      "wrappers": "[{\"tag\":\"div\",\"class\":\"lk-w-wrap lk-el-populated\"}]",
+      "body": [
+       {
+        "_uid": "d81dddee-771f-44b6-a976-5ffbfe89fbdc",
+        "el_id": "d589cd9",
+        "widget_type": "image",
+        "css_class": "lk-el lk-el-d589cd9 lk-widget lk-w-image",
+        "attrs": "{\"data-id\":\"d589cd9\",\"data-element_type\":\"widget\",\"data-e-type\":\"widget\",\"data-widget_type\":\"image.default\"}",
+        "component": "image",
+        "image": {
+         "filename": "/wp-content/uploads/2024/10/24wce-member-2023-badge-150x150.opt.webp",
+         "alt": "24wce-member-2023-badge",
+         "fieldtype": "asset"
+        },
+        "image_original": "/wp-content/uploads/2024/10/24wce-member-2023-badge-150x150.opt.webp",
+        "alt": "24wce-member-2023-badge",
+        "link": "https://www.shopasmallbusiness.com/graphic-web-designers",
+        "template": "\n\t\t\t\t<div class=\"lk-w-container\">\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t<a href=\"{{lk:link}}\" rel=\"noopener\">\n\t\t\t\t\t\t\t<img loading=\"lazy\" decoding=\"async\" width=\"150\" height=\"150\" src=\"{{lk:image}}\" class=\"lk-wp-attachment-thumbnail lk-wp-size-thumbnail lk-wp-image-10782\" alt=\"{{lk:alt}}\" srcset=\"/wp-content/uploads/2024/10/24wce-member-2023-badge-150x150.opt.webp 150w, /wp-content/uploads/2024/10/24wce-member-2023-badge.opt.webp 160w\" sizes=\"(max-width: 150px) 100vw, 150px\">\t\t\t\t\t\t\t\t</a>\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t</div>\n\t\t\t\t"
+       }
+      ]
+     },
+     {
+      "_uid": "3522e394-ff5d-48e1-a484-da750896ef78",
+      "component": "column",
+      "tag": "div",
+      "el_id": "e98b6ea",
+      "css_class": "lk-column lk-col-25 lk-top-column lk-el lk-el-e98b6ea",
+      "attrs": "{\"data-id\":\"e98b6ea\",\"data-element_type\":\"column\",\"data-e-type\":\"column\"}",
+      "wrappers": "[{\"tag\":\"div\",\"class\":\"lk-w-wrap lk-el-populated\"}]",
+      "body": [
+       {
+        "_uid": "9f7df908-75d4-4d99-a28c-bd71bdd847a4",
+        "el_id": "8a4eb14",
+        "widget_type": "image",
+        "css_class": "lk-el lk-el-8a4eb14 lk-widget lk-w-image",
+        "attrs": "{\"data-id\":\"8a4eb14\",\"data-element_type\":\"widget\",\"data-e-type\":\"widget\",\"data-widget_type\":\"image.default\"}",
+        "component": "image",
+        "image": {
+         "filename": "/wp-content/uploads/2024/03/fe81ba1aeca3b134d35382088660c936a86eac29-2163x206-1.svg",
+         "alt": "honeybook",
+         "fieldtype": "asset"
+        },
+        "image_original": "/wp-content/uploads/2024/03/fe81ba1aeca3b134d35382088660c936a86eac29-2163x206-1.svg",
+        "alt": "honeybook",
+        "link": "https://share.honeybook.com/kailee7483562",
+        "template": "\n\t\t\t\t<div class=\"lk-w-container\">\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t<a href=\"{{lk:link}}\" rel=\"noopener\">\n\t\t\t\t\t\t\t<img loading=\"lazy\" decoding=\"async\" width=\"800\" height=\"76\" src=\"{{lk:image}}\" class=\"lk-wp-attachment-large lk-wp-size-large lk-wp-image-10440\" alt=\"{{lk:alt}}\">\t\t\t\t\t\t\t\t</a>\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t</div>\n\t\t\t\t"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "_uid": "90a32ba3-8672-4bae-a2f9-f19f4b09a011",
+    "component": "section",
+    "tag": "section",
+    "el_id": "baf35f1",
+    "css_class": "lk-section lk-top-section lk-el lk-el-baf35f1 lk-section-content-middle lk-section-boxed lk-section-height-default lk-section-height-default",
+    "attrs": "{\"data-id\":\"baf35f1\",\"data-element_type\":\"section\",\"data-e-type\":\"section\",\"data-settings\":\"{\\\"background_background\\\":\\\"classic\\\",\\\"shape_divider_top\\\":\\\"mountains\\\"}\"}",
+    "wrappers": "[{\"tag\":\"div\",\"class\":\"lk-container lk-column-gap-default\",\"before\":\"<div class=\\\"lk-shape lk-shape-top\\\" aria-hidden=\\\"true\\\" data-negative=\\\"false\\\">\\n\\t\\t\\t<svg xmlns=\\\"http://www.w3.org/2000/svg\\\" viewBox=\\\"0 0 1000 100\\\" preserveAspectRatio=\\\"none\\\">\\n\\t<path class=\\\"lk-shape-fill\\\" opacity=\\\"0.33\\\" d=\\\"M473,67.3c-203.9,88.3-263.1-34-320.3,0C66,119.1,0,59.7,0,59.7V0h1000v59.7 c0,0-62.1,26.1-94.9,29.3c-32.8,3.3-62.8-12.3-75.8-22.1C806,49.6,745.3,8.7,694.9,4.7S492.4,59,473,67.3z\\\"></path>\\n\\t<path class=\\\"lk-shape-fill\\\" opacity=\\\"0.66\\\" d=\\\"M734,67.3c-45.5,0-77.2-23.2-129.1-39.1c-28.6-8.7-150.3-10.1-254,39.1 s-91.7-34.4-149.2,0C115.7,118.3,0,39.8,0,39.8V0h1000v36.5c0,0-28.2-18.5-92.1-18.5C810.2,18.1,775.7,67.3,734,67.3z\\\"></path>\\n\\t<path class=\\\"lk-shape-fill\\\" d=\\\"M766.1,28.9c-200-57.5-266,65.5-395.1,19.5C242,1.8,242,5.4,184.8,20.6C128,35.8,132.3,44.9,89.9,52.5C28.6,63.7,0,0,0,0 h1000c0,0-9.9,40.9-83.6,48.1S829.6,47,766.1,28.9z\\\"></path>\\n</svg>\\t\\t</div>\"}]",
+    "body": [
+     {
+      "_uid": "cafabb1f-8919-4bf3-af8b-c66d511d9306",
+      "component": "column",
+      "tag": "div",
+      "el_id": "4597363",
+      "css_class": "lk-column lk-col-100 lk-top-column lk-el lk-el-4597363",
+      "attrs": "{\"data-id\":\"4597363\",\"data-element_type\":\"column\",\"data-e-type\":\"column\"}",
+      "wrappers": "[{\"tag\":\"div\",\"class\":\"lk-w-wrap lk-el-populated\"}]",
+      "body": [
+       {
+        "_uid": "4669528c-74b3-4970-aebd-66ce0fd797e5",
+        "component": "section",
+        "tag": "section",
+        "el_id": "8bd8ec7",
+        "css_class": "lk-section lk-inner-section lk-el lk-el-8bd8ec7 lk-section-boxed lk-section-height-default lk-section-height-default",
+        "attrs": "{\"data-id\":\"8bd8ec7\",\"data-element_type\":\"section\",\"data-e-type\":\"section\"}",
+        "wrappers": "[{\"tag\":\"div\",\"class\":\"lk-container lk-column-gap-default\"}]",
+        "body": [
+         {
+          "_uid": "9b5c39a3-d939-46e7-a17d-6498e6c5bc9b",
+          "component": "column",
+          "tag": "div",
+          "el_id": "509d26b",
+          "css_class": "lk-column lk-col-100 lk-inner-column lk-el lk-el-509d26b",
+          "attrs": "{\"data-id\":\"509d26b\",\"data-element_type\":\"column\",\"data-e-type\":\"column\"}",
+          "wrappers": "[{\"tag\":\"div\",\"class\":\"lk-w-wrap lk-el-populated\"}]",
+          "body": [
+           {
+            "_uid": "36c78a60-47e7-4f43-ae9b-b778ba2ce773",
+            "el_id": "8874640",
+            "widget_type": "heading",
+            "css_class": "lk-el lk-el-8874640 lk-widget lk-w-heading",
+            "attrs": "{\"data-id\":\"8874640\",\"data-element_type\":\"widget\",\"data-e-type\":\"widget\",\"data-widget_type\":\"heading.default\"}",
+            "component": "heading",
+            "title": "SOME REASONS TO WORK TOGETHER",
+            "link": "",
+            "template": "\n\t\t\t\t<div class=\"lk-w-container\">\n\t\t\t\t\t<h4 class=\"lk-heading-title lk-size-default\">{{lk:title}}</h4>\t\t\t\t</div>\n\t\t\t\t"
+           },
+           {
+            "_uid": "d64f4803-872a-47e7-a852-151d4a8402bf",
+            "el_id": "3711531",
+            "widget_type": "heading",
+            "css_class": "lk-el lk-el-3711531 lk-widget lk-w-heading",
+            "attrs": "{\"data-id\":\"3711531\",\"data-element_type\":\"widget\",\"data-e-type\":\"widget\",\"data-widget_type\":\"heading.default\"}",
+            "component": "heading",
+            "title": "Our Goal Is Client’s <span class=\"lk-color\">Success And Future</span> Growth",
+            "link": "",
+            "template": "\n\t\t\t\t<div class=\"lk-w-container\">\n\t\t\t\t\t<h2 class=\"lk-heading-title lk-size-default\">{{lk:title}}</h2>\t\t\t\t</div>\n\t\t\t\t"
+           },
+           {
+            "_uid": "b8132176-64e5-473d-ae72-b2eb89ce6c6c",
+            "el_id": "ff907e8",
+            "widget_type": "text-editor",
+            "css_class": "lk-el lk-el-ff907e8 lk-widget lk-w-text-editor",
+            "attrs": "{\"data-id\":\"ff907e8\",\"data-element_type\":\"widget\",\"data-e-type\":\"widget\",\"data-widget_type\":\"text-editor.default\"}",
+            "component": "text_editor",
+            "content": "We provide marketing services to startups and small businesses looking for a partner for their digital media. We work with you, not for you.",
+            "template": "\n\t\t\t\t<div class=\"lk-w-container\">\n\t\t\t\t\t\t\t\t\t{{lk:content}}\t\t\t\t\t\t\t\t</div>\n\t\t\t\t"
+           }
+          ]
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "_uid": "191daa46-a6a9-4a90-ab3e-9265ab598d40",
+    "component": "section",
+    "tag": "section",
+    "el_id": "1a22054",
+    "css_class": "lk-section lk-top-section lk-el lk-el-1a22054 lk-section-content-top lk-section-boxed lk-section-height-default lk-section-height-default",
+    "attrs": "{\"data-id\":\"1a22054\",\"data-element_type\":\"section\",\"data-e-type\":\"section\",\"data-settings\":\"{\\\"background_background\\\":\\\"classic\\\"}\"}",
+    "wrappers": "[{\"tag\":\"div\",\"class\":\"lk-container lk-column-gap-default\"}]",
+    "body": [
+     {
+      "_uid": "645fc640-cb27-42d6-aa8c-af46ebbce7da",
+      "component": "column",
+      "tag": "div",
+      "el_id": "59a2ad1",
+      "css_class": "lk-column lk-col-33 lk-top-column lk-el lk-el-59a2ad1",
+      "attrs": "{\"data-id\":\"59a2ad1\",\"data-element_type\":\"column\",\"data-e-type\":\"column\"}",
+      "wrappers": "[{\"tag\":\"div\",\"class\":\"lk-w-wrap lk-el-populated\"}]",
+      "body": [
+       {
+        "_uid": "9391eb93-ea4b-4913-acbc-7054e0040f05",
+        "el_id": "8006a89",
+        "widget_type": "image",
+        "css_class": "lk-el lk-el-8006a89 lk-hidden-desktop lk-widget lk-w-image",
+        "attrs": "{\"data-id\":\"8006a89\",\"data-element_type\":\"widget\",\"data-e-type\":\"widget\",\"data-widget_type\":\"image.default\"}",
+        "component": "image",
+        "image": {
+         "filename": "/wp-content/uploads/2023/03/LUKEN-ICONS-02.png.webp",
+         "alt": "LUKEN-ICONS-02",
+         "fieldtype": "asset"
+        },
+        "image_original": "/wp-content/uploads/2023/03/LUKEN-ICONS-02.png.webp",
+        "alt": "LUKEN-ICONS-02",
+        "link": "",
+        "template": "\n\t\t\t\t<div class=\"lk-w-container\">\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t<img loading=\"lazy\" decoding=\"async\" width=\"2918\" height=\"1876\" src=\"{{lk:image}}\" class=\"lk-wp-attachment-full lk-wp-size-full lk-wp-image-9655\" alt=\"{{lk:alt}}\" srcset=\"/wp-content/uploads/2023/03/LUKEN-ICONS-02.png.webp 1440w, /wp-content/uploads/2023/03/LUKEN-ICONS-02-300x193.png.webp 300w, /wp-content/uploads/2023/03/LUKEN-ICONS-02-1024x658.png.webp 1024w, /wp-content/uploads/2023/03/LUKEN-ICONS-02-768x494.png.webp 768w, /wp-content/uploads/2023/03/LUKEN-ICONS-02-1536x988.png.webp 1536w, /wp-content/uploads/2023/03/LUKEN-ICONS-02-2048x1317.png.webp 2000w\" sizes=\"(max-width: 2918px) 100vw, 2918px\">\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t</div>\n\t\t\t\t"
+       },
+       {
+        "_uid": "58ec3df6-0f80-4469-aa5f-f28accbf01f8",
+        "el_id": "efc7af5",
+        "widget_type": "icon-box",
+        "css_class": "lk-el lk-el-efc7af5 lk-position-inline-end lk-goal_list lk-tablet-position-block-start lk-view-default lk-mobile-position-block-start lk-invisible lk-widget lk-w-icon-box",
+        "attrs": "{\"data-id\":\"efc7af5\",\"data-element_type\":\"widget\",\"data-e-type\":\"widget\",\"data-settings\":\"{\\\"_animation\\\":\\\"zoomIn\\\"}\",\"data-widget_type\":\"icon-box.default\"}",
+        "component": "widget",
+        "html": "\n\t\t\t\t<div class=\"lk-w-container\">\n\t\t\t\t\t\t\t<div class=\"lk-icon-box-wrapper\">\n\n\t\t\t\t\t\t<div class=\"lk-icon-box-icon\">\n\t\t\t\t<span class=\"lk-icon\">\n\t\t\t\t<svg aria-hidden=\"true\" class=\"lk-font-icon-svg lk-fas-shield-alt\" viewBox=\"0 0 512 512\" xmlns=\"http://www.w3.org/2000/svg\"><path d=\"M466.5 83.7l-192-80a48.15 48.15 0 0 0-36.9 0l-192 80C27.7 91.1 16 108.6 16 128c0 198.5 114.5 335.7 221.5 380.3 11.8 4.9 25.1 4.9 36.9 0C360.1 472.6 496 349.3 496 128c0-19.4-11.7-36.9-29.5-44.3zM256.1 446.3l-.1-381 175.9 73.3c-3.3 151.4-82.1 261.1-175.8 307.7z\"></path></svg>\t\t\t\t</span>\n\t\t\t</div>\n\t\t\t\n\t\t\t\t\t\t<div class=\"lk-icon-box-content\">\n\n\t\t\t\t\t\t\t\t\t<h5 class=\"lk-icon-box-title\">\n\t\t\t\t\t\t<span>\n\t\t\t\t\t\t\tWe Believe In Security\t\t\t\t\t\t</span>\n\t\t\t\t\t</h5>\n\t\t\t\t\n\t\t\t\t\t\t\t\t\t<p class=\"lk-icon-box-description\">\n\t\t\t\t\t\tDigital security is critical for any business operating online, including digital marketing firms. With the increasing threat of cyberattacks and data breaches, it’s more important than ever to ensure that your website and customer data are secure to protect both your business and your clients.\t\t\t\t\t</p>\n\t\t\t\t\n\t\t\t</div>\n\t\t\t\n\t\t</div>\n\t\t\t\t\t\t</div>\n\t\t\t\t"
+       },
+       {
+        "_uid": "be61ad3a-33fd-4710-a8d2-f3a84078b35b",
+        "el_id": "659ec75",
+        "widget_type": "icon-box",
+        "css_class": "lk-el lk-el-659ec75 lk-position-inline-end lk-goal_list lk-tablet-position-block-start lk-view-default lk-mobile-position-block-start lk-invisible lk-widget lk-w-icon-box",
+        "attrs": "{\"data-id\":\"659ec75\",\"data-element_type\":\"widget\",\"data-e-type\":\"widget\",\"data-settings\":\"{\\\"_animation\\\":\\\"zoomIn\\\"}\",\"data-widget_type\":\"icon-box.default\"}",
+        "component": "widget",
+        "html": "\n\t\t\t\t<div class=\"lk-w-container\">\n\t\t\t\t\t\t\t<div class=\"lk-icon-box-wrapper\">\n\n\t\t\t\t\t\t<div class=\"lk-icon-box-icon\">\n\t\t\t\t<span class=\"lk-icon\">\n\t\t\t\t<svg aria-hidden=\"true\" class=\"lk-font-icon-svg lk-fas-medal\" viewBox=\"0 0 512 512\" xmlns=\"http://www.w3.org/2000/svg\"><path d=\"M223.75 130.75L154.62 15.54A31.997 31.997 0 0 0 127.18 0H16.03C3.08 0-4.5 14.57 2.92 25.18l111.27 158.96c29.72-27.77 67.52-46.83 109.56-53.39zM495.97 0H384.82c-11.24 0-21.66 5.9-27.44 15.54l-69.13 115.21c42.04 6.56 79.84 25.62 109.56 53.38L509.08 25.18C516.5 14.57 508.92 0 495.97 0zM256 160c-97.2 0-176 78.8-176 176s78.8 176 176 176 176-78.8 176-176-78.8-176-176-176zm92.52 157.26l-37.93 36.96 8.97 52.22c1.6 9.36-8.26 16.51-16.65 12.09L256 393.88l-46.9 24.65c-8.4 4.45-18.25-2.74-16.65-12.09l8.97-52.22-37.93-36.96c-6.82-6.64-3.05-18.23 6.35-19.59l52.43-7.64 23.43-47.52c2.11-4.28 6.19-6.39 10.28-6.39 4.11 0 8.22 2.14 10.33 6.39l23.43 47.52 52.43 7.64c9.4 1.36 13.17 12.95 6.35 19.59z\"></path></svg>\t\t\t\t</span>\n\t\t\t</div>\n\t\t\t\n\t\t\t\t\t\t<div class=\"lk-icon-box-content\">\n\n\t\t\t\t\t\t\t\t\t<h5 class=\"lk-icon-box-title\">\n\t\t\t\t\t\t<span>\n\t\t\t\t\t\t\tWe Believe in Quality\t\t\t\t\t\t</span>\n\t\t\t\t\t</h5>\n\t\t\t\t\n\t\t\t\t\t\t\t\t\t<p class=\"lk-icon-box-description\">\n\t\t\t\t\t\tAt the heart of any successful digital marketing firm is a commitment to quality service. Providing outstanding customer service is key to building long-lasting relationships with clients and ensuring their satisfaction and success in the online marketplace.\t\t\t\t\t</p>\n\t\t\t\t\n\t\t\t</div>\n\t\t\t\n\t\t</div>\n\t\t\t\t\t\t</div>\n\t\t\t\t"
+       }
+      ]
+     },
+     {
+      "_uid": "30b40349-2557-4b10-a77a-7569fb02bb58",
+      "component": "column",
+      "tag": "div",
+      "el_id": "a36af21",
+      "css_class": "lk-column lk-col-33 lk-top-column lk-el lk-el-a36af21 lk-hidden-tablet lk-hidden-mobile",
+      "attrs": "{\"data-id\":\"a36af21\",\"data-element_type\":\"column\",\"data-e-type\":\"column\"}",
+      "wrappers": "[{\"tag\":\"div\",\"class\":\"lk-w-wrap lk-el-populated\"}]",
+      "body": [
+       {
+        "_uid": "9c329568-580e-4521-a8bc-e3efef8fc3a5",
+        "el_id": "88f0c6d",
+        "widget_type": "image",
+        "css_class": "lk-el lk-el-88f0c6d lk-widget lk-w-image",
+        "attrs": "{\"data-id\":\"88f0c6d\",\"data-element_type\":\"widget\",\"data-e-type\":\"widget\",\"data-widget_type\":\"image.default\"}",
+        "component": "image",
+        "image": {
+         "filename": "/wp-content/uploads/2024/05/analyticsnew3.png.webp",
+         "alt": "digital marketing",
+         "fieldtype": "asset"
+        },
+        "image_original": "/wp-content/uploads/2024/05/analyticsnew3.png.webp",
+        "alt": "digital marketing",
+        "link": "",
+        "template": "\n\t\t\t\t<div class=\"lk-w-container\">\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t<img loading=\"lazy\" decoding=\"async\" width=\"1000\" height=\"576\" src=\"{{lk:image}}\" class=\"lk-wp-attachment-full lk-wp-size-full lk-wp-image-10682\" alt=\"{{lk:alt}}\" srcset=\"/wp-content/uploads/2024/05/analyticsnew3.png.webp 390w, /wp-content/uploads/2024/05/analyticsnew3-300x173.png.webp 300w, /wp-content/uploads/2024/05/analyticsnew3-768x442.png.webp 768w\" sizes=\"(max-width: 1000px) 100vw, 1000px\">\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t</div>\n\t\t\t\t"
+       }
+      ]
+     },
+     {
+      "_uid": "50f9785d-de29-466d-a08d-14aaa94fdf0a",
+      "component": "column",
+      "tag": "div",
+      "el_id": "d889930",
+      "css_class": "lk-column lk-col-33 lk-top-column lk-el lk-el-d889930",
+      "attrs": "{\"data-id\":\"d889930\",\"data-element_type\":\"column\",\"data-e-type\":\"column\"}",
+      "wrappers": "[{\"tag\":\"div\",\"class\":\"lk-w-wrap lk-el-populated\"}]",
+      "body": [
+       {
+        "_uid": "c5ecf201-e37e-488f-ac8a-28dcdc4a9bda",
+        "el_id": "391a6f7",
+        "widget_type": "icon-box",
+        "css_class": "lk-el lk-el-391a6f7 lk-position-inline-start lk-goal_list lk-tablet-position-block-start lk-view-default lk-mobile-position-block-start lk-invisible lk-widget lk-w-icon-box",
+        "attrs": "{\"data-id\":\"391a6f7\",\"data-element_type\":\"widget\",\"data-e-type\":\"widget\",\"data-settings\":\"{\\\"_animation\\\":\\\"zoomIn\\\"}\",\"data-widget_type\":\"icon-box.default\"}",
+        "component": "widget",
+        "html": "\n\t\t\t\t<div class=\"lk-w-container\">\n\t\t\t\t\t\t\t<div class=\"lk-icon-box-wrapper\">\n\n\t\t\t\t\t\t<div class=\"lk-icon-box-icon\">\n\t\t\t\t<span class=\"lk-icon\">\n\t\t\t\t<svg aria-hidden=\"true\" class=\"lk-font-icon-svg lk-fas-brain\" viewBox=\"0 0 576 512\" xmlns=\"http://www.w3.org/2000/svg\"><path d=\"M208 0c-29.9 0-54.7 20.5-61.8 48.2-.8 0-1.4-.2-2.2-.2-35.3 0-64 28.7-64 64 0 4.8.6 9.5 1.7 14C52.5 138 32 166.6 32 200c0 12.6 3.2 24.3 8.3 34.9C16.3 248.7 0 274.3 0 304c0 33.3 20.4 61.9 49.4 73.9-.9 4.6-1.4 9.3-1.4 14.1 0 39.8 32.2 72 72 72 4.1 0 8.1-.5 12-1.2 9.6 28.5 36.2 49.2 68 49.2 39.8 0 72-32.2 72-72V64c0-35.3-28.7-64-64-64zm368 304c0-29.7-16.3-55.3-40.3-69.1 5.2-10.6 8.3-22.3 8.3-34.9 0-33.4-20.5-62-49.7-74 1-4.5 1.7-9.2 1.7-14 0-35.3-28.7-64-64-64-.8 0-1.5.2-2.2.2C422.7 20.5 397.9 0 368 0c-35.3 0-64 28.6-64 64v376c0 39.8 32.2 72 72 72 31.8 0 58.4-20.7 68-49.2 3.9.7 7.9 1.2 12 1.2 39.8 0 72-32.2 72-72 0-4.8-.5-9.5-1.4-14.1 29-12 49.4-40.6 49.4-73.9z\"></path></svg>\t\t\t\t</span>\n\t\t\t</div>\n\t\t\t\n\t\t\t\t\t\t<div class=\"lk-icon-box-content\">\n\n\t\t\t\t\t\t\t\t\t<h5 class=\"lk-icon-box-title\">\n\t\t\t\t\t\t<span>\n\t\t\t\t\t\t\tWe Believe in Ability\t\t\t\t\t\t</span>\n\t\t\t\t\t</h5>\n\t\t\t\t\n\t\t\t\t\t\t\t\t\t<p class=\"lk-icon-box-description\">\n\t\t\t\t\t\tThe ability to provide a wide range of digital marketing services is essential for any reputable digital marketing firm. Clients want a one-stop-shop for all their online marketing needs, and the ability to provide comprehensive services is key to attracting and retaining clients in a competitive marketplace.\t\t\t\t\t</p>\n\t\t\t\t\n\t\t\t</div>\n\t\t\t\n\t\t</div>\n\t\t\t\t\t\t</div>\n\t\t\t\t"
+       },
+       {
+        "_uid": "0662ba16-f34f-4f94-ac04-671088f0ef3c",
+        "el_id": "ca70d0f",
+        "widget_type": "icon-box",
+        "css_class": "lk-el lk-el-ca70d0f lk-position-inline-start lk-goal_list lk-tablet-position-block-start lk-view-default lk-mobile-position-block-start lk-invisible lk-widget lk-w-icon-box",
+        "attrs": "{\"data-id\":\"ca70d0f\",\"data-element_type\":\"widget\",\"data-e-type\":\"widget\",\"data-settings\":\"{\\\"_animation\\\":\\\"zoomIn\\\"}\",\"data-widget_type\":\"icon-box.default\"}",
+        "component": "widget",
+        "html": "\n\t\t\t\t<div class=\"lk-w-container\">\n\t\t\t\t\t\t\t<div class=\"lk-icon-box-wrapper\">\n\n\t\t\t\t\t\t<div class=\"lk-icon-box-icon\">\n\t\t\t\t<span class=\"lk-icon\">\n\t\t\t\t<svg aria-hidden=\"true\" class=\"lk-font-icon-svg lk-fas-handshake\" viewBox=\"0 0 640 512\" xmlns=\"http://www.w3.org/2000/svg\"><path d=\"M434.7 64h-85.9c-8 0-15.7 3-21.6 8.4l-98.3 90c-.1.1-.2.3-.3.4-16.6 15.6-16.3 40.5-2.1 56 12.7 13.9 39.4 17.6 56.1 2.7.1-.1.3-.1.4-.2l79.9-73.2c6.5-5.9 16.7-5.5 22.6 1 6 6.5 5.5 16.6-1 22.6l-26.1 23.9L504 313.8c2.9 2.4 5.5 5 7.9 7.7V128l-54.6-54.6c-5.9-6-14.1-9.4-22.6-9.4zM544 128.2v223.9c0 17.7 14.3 32 32 32h64V128.2h-96zm48 223.9c-8.8 0-16-7.2-16-16s7.2-16 16-16 16 7.2 16 16-7.2 16-16 16zM0 384h64c17.7 0 32-14.3 32-32V128.2H0V384zm48-63.9c8.8 0 16 7.2 16 16s-7.2 16-16 16-16-7.2-16-16c0-8.9 7.2-16 16-16zm435.9 18.6L334.6 217.5l-30 27.5c-29.7 27.1-75.2 24.5-101.7-4.4-26.9-29.4-24.8-74.9 4.4-101.7L289.1 64h-83.8c-8.5 0-16.6 3.4-22.6 9.4L128 128v223.9h18.3l90.5 81.9c27.4 22.3 67.7 18.1 90-9.3l.2-.2 17.9 15.5c15.9 13 39.4 10.5 52.3-5.4l31.4-38.6 5.4 4.4c13.7 11.1 33.9 9.1 45-4.7l9.5-11.7c11.2-13.8 9.1-33.9-4.6-45.1z\"></path></svg>\t\t\t\t</span>\n\t\t\t</div>\n\t\t\t\n\t\t\t\t\t\t<div class=\"lk-icon-box-content\">\n\n\t\t\t\t\t\t\t\t\t<h5 class=\"lk-icon-box-title\">\n\t\t\t\t\t\t<span>\n\t\t\t\t\t\t\tWe Believe in Client Relationships\t\t\t\t\t\t</span>\n\t\t\t\t\t</h5>\n\t\t\t\t\n\t\t\t\t\t\t\t\t\t<p class=\"lk-icon-box-description\">\n\t\t\t\t\t\tBuilding strong relationships with clients is crucial for any successful digital marketing firm. By understanding their clients’ unique needs and goals and delivering personalized solutions, digital marketing firms can establish long-term relationships that drive growth and success for both the firm and its clients.\t\t\t\t\t</p>\n\t\t\t\t\n\t\t\t</div>\n\t\t\t\n\t\t</div>\n\t\t\t\t\t\t</div>\n\t\t\t\t"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "_uid": "f4da956b-bd54-4661-ae25-e01f40a632ba",
+    "component": "section",
+    "tag": "section",
+    "el_id": "a1acaeb",
+    "css_class": "lk-section lk-top-section lk-el lk-el-a1acaeb lk-section-boxed lk-section-height-default lk-section-height-default",
+    "attrs": "{\"data-id\":\"a1acaeb\",\"data-element_type\":\"section\",\"data-e-type\":\"section\",\"data-settings\":\"{\\\"background_background\\\":\\\"gradient\\\",\\\"shape_divider_top\\\":\\\"clouds\\\"}\"}",
+    "wrappers": "[{\"tag\":\"div\",\"class\":\"lk-container lk-column-gap-default\",\"before\":\"<div class=\\\"lk-shape lk-shape-top\\\" aria-hidden=\\\"true\\\" data-negative=\\\"false\\\">\\n\\t\\t\\t<svg xmlns=\\\"http://www.w3.org/2000/svg\\\" viewBox=\\\"0 0 283.5 27.8\\\" preserveAspectRatio=\\\"xMidYMax slice\\\">\\n  <path class=\\\"lk-shape-fill\\\" d=\\\"M0 0v6.7c1.9-.8 4.7-1.4 8.5-1 9.5 1.1 11.1 6 11.1 6s2.1-.7 4.3-.2c2.1.5 2.8 2.6 2.8 2.6s.2-.5 1.4-.7c1.2-.2 1.7.2 1.7.2s0-2.1 1.9-2.8c1.9-.7 3.6.7 3.6.7s.7-2.9 3.1-4.1 4.7 0 4.7 0 1.2-.5 2.4 0 1.7 1.4 1.7 1.4h1.4c.7 0 1.2.7 1.2.7s.8-1.8 4-2.2c3.5-.4 5.3 2.4 6.2 4.4.4-.4 1-.7 1.8-.9 2.8-.7 4 .7 4 .7s1.7-5 11.1-6c9.5-1.1 12.3 3.9 12.3 3.9s1.2-4.8 5.7-5.7c4.5-.9 6.8 1.8 6.8 1.8s.6-.6 1.5-.9c.9-.2 1.9-.2 1.9-.2s5.2-6.4 12.6-3.3c7.3 3.1 4.7 9 4.7 9s1.9-.9 4 0 2.8 2.4 2.8 2.4 1.9-1.2 4.5-1.2 4.3 1.2 4.3 1.2.2-1 1.4-1.7 2.1-.7 2.1-.7-.5-3.1 2.1-5.5 5.7-1.4 5.7-1.4 1.5-2.3 4.2-1.1c2.7 1.2 1.7 5.2 1.7 5.2s.3-.1 1.3.5c.5.4.8.8.9 1.1.5-1.4 2.4-5.8 8.4-4 7.1 2.1 3.5 8.9 3.5 8.9s.8-.4 2 0 1.1 1.1 1.1 1.1 1.1-1.1 2.3-1.1 2.1.5 2.1.5 1.9-3.6 6.2-1.2 1.9 6.4 1.9 6.4 2.6-2.4 7.4 0c3.4 1.7 3.9 4.9 3.9 4.9s3.3-6.9 10.4-7.9 11.5 2.6 11.5 2.6.8 0 1.2.2c.4.2.9.9.9.9s4.4-3.1 8.3.2c1.9 1.7 1.5 5 1.5 5s.3-1.1 1.6-1.4c1.3-.3 2.3.2 2.3.2s-.1-1.2.5-1.9 1.9-.9 1.9-.9-4.7-9.3 4.4-13.4c5.6-2.5 9.2.9 9.2.9s5-6.2 15.9-6.2 16.1 8.1 16.1 8.1.7-.2 1.6-.4V0H0z\\\"></path>\\n</svg>\\n\\t\\t</div>\"}]",
+    "body": [
+     {
+      "_uid": "e28ef1d4-f22b-4b6d-a865-6f495ca38d2d",
+      "component": "column",
+      "tag": "div",
+      "el_id": "1e96468",
+      "css_class": "lk-column lk-col-50 lk-top-column lk-el lk-el-1e96468 lk-invisible",
+      "attrs": "{\"data-id\":\"1e96468\",\"data-element_type\":\"column\",\"data-e-type\":\"column\",\"data-settings\":\"{\\\"animation\\\":\\\"fadeInDown\\\"}\"}",
+      "wrappers": "[{\"tag\":\"div\",\"class\":\"lk-w-wrap lk-el-populated\"}]",
+      "body": [
+       {
+        "_uid": "88728f2a-f320-4bdc-a440-2825794a1870",
+        "el_id": "045895f",
+        "widget_type": "heading",
+        "css_class": "lk-el lk-el-045895f lk-widget lk-w-heading",
+        "attrs": "{\"data-id\":\"045895f\",\"data-element_type\":\"widget\",\"data-e-type\":\"widget\",\"data-widget_type\":\"heading.default\"}",
+        "component": "heading",
+        "title": "Are You Ready To Boost Your\nRankings",
+        "link": "",
+        "template": "\n\t\t\t\t<div class=\"lk-w-container\">\n\t\t\t\t\t<h2 class=\"lk-heading-title lk-size-default\">{{lk:title}}</h2>\t\t\t\t</div>\n\t\t\t\t"
+       },
+       {
+        "_uid": "8e3ae771-6d4b-4e81-ac6a-8843eac570b4",
+        "el_id": "f6437fe",
+        "widget_type": "text-editor",
+        "css_class": "lk-el lk-el-f6437fe lk-widget lk-w-text-editor",
+        "attrs": "{\"data-id\":\"f6437fe\",\"data-element_type\":\"widget\",\"data-e-type\":\"widget\",\"data-widget_type\":\"text-editor.default\"}",
+        "component": "text_editor",
+        "content": "<p>We are fully committed and focused on the development of your business,<br>So you have more sales &amp; stay on top!</p>",
+        "template": "\n\t\t\t\t<div class=\"lk-w-container\">\n\t\t\t\t\t\t\t\t\t{{lk:content}}\t\t\t\t\t\t\t\t</div>\n\t\t\t\t"
+       }
+      ]
+     },
+     {
+      "_uid": "3edba88d-5243-4fe7-a48c-343c37905105",
+      "component": "column",
+      "tag": "div",
+      "el_id": "108df73",
+      "css_class": "lk-column lk-col-50 lk-top-column lk-el lk-el-108df73",
+      "attrs": "{\"data-id\":\"108df73\",\"data-element_type\":\"column\",\"data-e-type\":\"column\"}",
+      "wrappers": "[{\"tag\":\"div\",\"class\":\"lk-w-wrap lk-el-populated\"}]",
+      "body": [
+       {
+        "_uid": "5a15f253-7dee-46c2-a7cc-60d883e58c85",
+        "el_id": "205dee1",
+        "widget_type": "image",
+        "css_class": "lk-el lk-el-205dee1 lk-w-mobile__width-inherit lk-hidden-mobile lk-invisible lk-widget lk-w-image",
+        "attrs": "{\"data-id\":\"205dee1\",\"data-element_type\":\"widget\",\"data-e-type\":\"widget\",\"data-settings\":\"{\\\"motion_fx_motion_fx_mouse\\\":\\\"yes\\\",\\\"motion_fx_mouseTrack_effect\\\":\\\"yes\\\",\\\"motion_fx_mouseTrack_speed\\\":{\\\"unit\\\":\\\"px\\\",\\\"size\\\":0.8000000000000000444089209850062616169452667236328125,\\\"sizes\\\":[]},\\\"_animation\\\":\\\"slideInUp\\\"}\",\"data-widget_type\":\"image.default\"}",
+        "component": "image",
+        "image": {
+         "filename": "/wp-content/uploads/2024/05/analyticsnew.png.webp",
+         "alt": "AI",
+         "fieldtype": "asset"
+        },
+        "image_original": "/wp-content/uploads/2024/05/analyticsnew.png.webp",
+        "alt": "AI",
+        "link": "",
+        "template": "\n\t\t\t\t<div class=\"lk-w-container\">\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t<img loading=\"lazy\" decoding=\"async\" width=\"1000\" height=\"864\" src=\"{{lk:image}}\" class=\"lk-wp-attachment-full lk-wp-size-full lk-wp-image-10668\" alt=\"{{lk:alt}}\" srcset=\"/wp-content/uploads/2024/05/analyticsnew.png.webp 490w, /wp-content/uploads/2024/05/analyticsnew-300x259.png.webp 300w, /wp-content/uploads/2024/05/analyticsnew-768x664.png.webp 768w\" sizes=\"(max-width: 1000px) 100vw, 1000px\">\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t</div>\n\t\t\t\t"
+       },
+       {
+        "_uid": "0d61b1ab-cb33-4657-a703-c5e9a21e33af",
+        "el_id": "40a9f4f",
+        "widget_type": "eael-creative-button",
+        "css_class": "lk-el lk-el-40a9f4f lk-widget lk-w-cbtn",
+        "attrs": "{\"data-id\":\"40a9f4f\",\"data-element_type\":\"widget\",\"data-e-type\":\"widget\",\"data-widget_type\":\"eael-creative-button.default\"}",
+        "component": "button",
+        "text": "contact us today",
+        "link": "/request-a-free-quote/",
+        "template": "\n\t\t\t\t<div class=\"lk-w-container\">\n\t\t\t\t\t        <div class=\"lk-cbtn-wrapper\">\n\n            <a class=\"lk-cbtn lk-cbtn--wave lk-ea-cb-icon-position-\" href=\"{{lk:link}}\" data-text=\"Go!\">\n            \t    \n                <div class=\"lk-creative-button-inner\">\n\n                    \n                    <span class=\"lk-cretive-button-text\">{{lk:text}}</span>\n\n                                    </div>\n\t                        </a>\n        </div>\n        \t\t\t\t</div>\n\t\t\t\t"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "_uid": "366b0079-9c43-4c4e-a7fb-55b747ffd4f0",
+    "component": "section",
+    "tag": "section",
+    "el_id": "2f78c82",
+    "css_class": "lk-section lk-top-section lk-el lk-el-2f78c82 lk-section-boxed lk-section-height-default lk-section-height-default",
+    "attrs": "{\"data-id\":\"2f78c82\",\"data-element_type\":\"section\",\"data-e-type\":\"section\"}",
+    "wrappers": "[{\"tag\":\"div\",\"class\":\"lk-container lk-column-gap-default\"}]",
+    "body": [
+     {
+      "_uid": "fd02d397-a9ea-47b3-a014-232d9b719bfe",
+      "component": "column",
+      "tag": "div",
+      "el_id": "cc049d1",
+      "css_class": "lk-column lk-col-100 lk-top-column lk-el lk-el-cc049d1",
+      "attrs": "{\"data-id\":\"cc049d1\",\"data-element_type\":\"column\",\"data-e-type\":\"column\"}",
+      "wrappers": "[{\"tag\":\"div\",\"class\":\"lk-w-wrap lk-el-populated\"}]",
+      "body": [
+       {
+        "_uid": "e4942cba-77a0-4f7c-a5ef-ccaf11345742",
+        "el_id": "8b70061",
+        "widget_type": "spacer",
+        "css_class": "lk-el lk-el-8b70061 lk-widget lk-w-spacer",
+        "attrs": "{\"data-id\":\"8b70061\",\"data-element_type\":\"widget\",\"data-e-type\":\"widget\",\"data-widget_type\":\"spacer.default\"}",
+        "component": "widget",
+        "html": "\n\t\t\t\t<div class=\"lk-w-container\">\n\t\t\t\t\t\t\t<div class=\"lk-spacer\">\n\t\t\t<div class=\"lk-spacer-inner\"></div>\n\t\t</div>\n\t\t\t\t\t\t</div>\n\t\t\t\t"
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}

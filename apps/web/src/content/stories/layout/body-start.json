@@ -1,0 +1,18 @@
+{
+ "name": "body-start",
+ "slug": "body-start",
+ "content": {
+  "_uid": "ca91da72-a96c-4ab5-a8ce-e42d34bd40aa",
+  "component": "layout_part",
+  "title": "body-start",
+  "popup_settings": "",
+  "wrappers": "",
+  "body": [
+   {
+    "_uid": "bbfcce39-d6b1-4edb-aad1-c787fef08f18",
+    "component": "raw_html",
+    "html": "<script>\n\t\t\tconst onSkipLinkClick = () => {\n\t\t\t\tconst htmlElement = document.querySelector('html');\n\n\t\t\t\thtmlElement.style['scroll-behavior'] = 'smooth';\n\n\t\t\t\tsetTimeout( () => htmlElement.style['scroll-behavior'] = null, 1000 );\n\t\t\t}\n\t\t\tdocument.addEventListener(\"DOMContentLoaded\", () => {\n\t\t\t\tif (!document.querySelector('#content')) {\n\t\t\t\t\tdocument.querySelector('.ea11y-skip-to-content-link').remove();\n\t\t\t\t}\n\t\t\t});\n\t\t</script>\n<nav aria-label=\"Skip to content navigation\">\n\t\t\t<a class=\"ea11y-skip-to-content-link\" href=\"#content\" tabindex=\"-1\" onclick=\"onSkipLinkClick()\">\n\t\t\t\tSkip to content\n\t\t\t\t<svg width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" role=\"presentation\">\n\t\t\t\t\t<path d=\"M18 6V12C18 12.7956 17.6839 13.5587 17.1213 14.1213C16.5587 14.6839 15.7956 15 15 15H5M5 15L9 11M5 15L9 19\" stroke=\"black\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"></path>\n\t\t\t\t</svg>\n\t\t\t</a>\n\t\t\t<div class=\"ea11y-skip-to-content-backdrop\"></div>\n\t\t</nav>"
+   }
+  ]
+ }
+}

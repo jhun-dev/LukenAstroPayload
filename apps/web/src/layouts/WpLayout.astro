@@ -1,0 +1,84 @@
+---
+/**
+ * Page shell matching the WordPress site: header, footer and popups (layout-parts)
+ * and the page CSS, plus the same analytics / Calendly / accessibility widgets.
+ */
+import { headerFor, getLayout, deferThirdParty, isPreview } from '../lib/wp';
+import lcpImages from '../lcp-images.json';
+
+interface Props {
+  head: string;          // SEO tags (title, meta, canonical, JSON-LD)
+  bodyClass: string;
+  css: string;           // trimmed Elementor CSS for this page
+  popups?: string[];     // page-specific Elementor popups
+}
+const { head, bodyClass, css, popups = [] } = Astro.props;
+const layout = await getLayout();
+const part = (name: string) => layout[name]?.html ?? '';
+const sitePopups = ['7326', '6298', ...popups].filter((id, i, a) => a.indexOf(id) === i && layout[`popup-${id}`]);
+const popupSettings = Object.fromEntries(sitePopups.map(id => [id, layout[`popup-${id}`].popupSettings]));
+const formEndpoint = import.meta.env.PUBLIC_FORM_ENDPOINT || '';
+// Largest image above the fold on this page (measured), preloaded so it starts downloading immediately
+const lcp = (lcpImages as Record<string, string>)[Astro.url.pathname];
+---
+<!doctype html>
+<html lang="en-US">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <Fragment set:html={head} />
+    <link rel="icon" href="/favicon-32x32.png" sizes="32x32" />
+    <link rel="icon" href="/wp-content/uploads/2023/01/LUKEN-LOGO_LUKEN_FULL-COLOR.png" sizes="192x192" />
+    <link rel="apple-touch-icon" href="/wp-content/uploads/2023/01/LUKEN-LOGO_LUKEN_FULL-COLOR.png" />
+    <link rel="alternate" type="application/rss+xml" title="Luken Digital » Feed" href="/rss.xml" />
+    {lcp && <link rel="preload" as="image" href={lcp} fetchpriority="high" />}
+    <link rel="stylesheet" href={css} />
+    <script is:inline>
+      // Browser classes Elementor's CSS expects (set before first paint so nothing re-renders later)
+      (function (d, u) { var c = d.documentElement.classList;
+        if (/Chrome|Chromium|Edg\//.test(u)) c.add('lk--ua-blink', 'lk--ua-chrome', 'lk--ua-webkit');
+        else if (/Firefox/.test(u)) c.add('lk--ua-firefox');
+        else if (/Safari/.test(u)) c.add('lk--ua-safari', 'lk--ua-webkit', 'lk--ua-appleWebkit');
+      })(document, navigator.userAgent);
+    </script>
+    <style is:inline>
+      /* Elementor nav menu: show sub-menus on hover/focus (WordPress used the SmartMenus script) */
+      .lk-nav-menu--main .lk-nav-menu li:hover > ul,
+      .lk-nav-menu--main .lk-nav-menu li:focus-within > ul,
+      .lk-nav-menu--main .lk-nav-menu li.lk-open > ul { display: block; }
+      /* third level (About Us > Press > …): beside its parent item, top-aligned (Elementor's own CSS forces top:100% on every level) */
+      .lk-nav-menu--main .lk-nav-menu li li > ul { top: 0 !important; left: 100%; }
+      /* SmartMenus sizes sub-menus to their longest item (subMenusMinWidth 10em, subMenusMaxWidth 1000px) */
+      .lk-nav-menu--main .lk-nav-menu li > ul { width: auto; min-width: 10em; max-width: 1000px; }
+      .lk-wp-screen-reader-text { clip: rect(1px, 1px, 1px, 1px); height: 1px; overflow: hidden; position: absolute !important; width: 1px; word-wrap: normal !important; }
+      .lk-wp-skip-link.lk-wp-screen-reader-text:focus { background-color: #eee; clip: auto !important; clip-path: none; color: #333; display: block; font-size: 1rem; height: auto; left: 5px; line-height: normal; padding: 15px 23px 14px; text-decoration: none; top: 5px; width: auto; z-index: 100000; }
+      /* Elementor dialog.min.css (loaded on demand by WordPress when a popup or search opens) */
+      .lk-dialog-widget-content { background-color: var(--e-a-bg-default); border-radius: 3px; box-shadow: 2px 8px 23px 3px rgba(0, 0, 0, .2); overflow: hidden; position: absolute; }
+      .lk-dialog-message { box-sizing: border-box; line-height: 1.5; }
+      .lk-dialog-close-button { color: var(--e-a-color-txt); cursor: pointer; font-size: 15px; inset-inline-end: 15px; line-height: 1; margin-block-start: 15px; position: absolute; transition: var(--e-a-transition-hover); }
+      .lk-dialog-close-button:hover { color: var(--e-a-color-txt-hover); }
+      .lk-dialog-prevent-scroll { max-height: 100vh; overflow: hidden; }
+      .lk-dialog-type-lightbox { background-color: rgba(0, 0, 0, .8); bottom: 0; height: 100%; left: 0; position: fixed; user-select: none; width: 100%; z-index: 9999; }
+      .lk-popup-modal { display: none; }
+      .lk-popup-modal.lk-shown { display: flex; }
+      #hide-header { will-change: top; }
+    </style>
+    <script is:inline define:vars={{ formEndpoint, popupSettings }}>
+      window.ldConfig = { formEndpoint, popups: popupSettings };
+      // Old WordPress search links (/?s=term) go to the new search page
+      if (location.pathname === '/' && new URLSearchParams(location.search).has('s')) location.replace('/search/' + location.search);
+    </script>
+  </head>
+  <body class={bodyClass}>
+    <Fragment set:html={part('body-start')} />
+    <Fragment set:html={headerFor(part('header'), Astro.url.pathname)} />
+    <slot />
+    <Fragment set:html={deferThirdParty(part('footer'))} />
+    {sitePopups.map(id => <Fragment set:html={part(`popup-${id}`)} />)}
+    <script>
+      import '../scripts/elementor-lite.ts';
+    </script>
+    {/* Analytics and widgets: not in draft previews, so editors' visits aren't counted */}
+    {!isPreview && <Fragment set:html={deferThirdParty(part('third-party'))} />}
+  </body>
+</html>

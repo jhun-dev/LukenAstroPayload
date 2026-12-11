@@ -1,0 +1,30 @@
+{
+  "name": "@luken/web",
+  "type": "module",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "dev": "astro dev",
+    "build": "astro build && node scripts/postbuild.mjs",
+    "preview": "astro preview",
+    "astro": "astro",
+    "deploy": "wrangler deploy --config wrangler.jsonc"
+  },
+  "dependencies": {
+    "@astrojs/rss": "^4.0.18",
+    "@astrojs/sitemap": "^3.7.6",
+    "@fontsource/instrument-serif": "^5.3.0",
+    "@fontsource/poppins": "^5.3.0",
+    "astro": "^7.4.13"
+  },
+  "devDependencies": {
+    "@astrojs/cloudflare": "^14.4.9",
+    "cheerio": "^1.1.2",
+    "postcss": "^8.5.6",
+    "sharp": "^0.35.4",
+    "wrangler": "^4.169.1"
+  },
+  "engines": {
+    "node": ">=22.23.4"
+  }
+}

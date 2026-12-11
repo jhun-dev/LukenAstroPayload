@@ -1,0 +1,52 @@
+---
+/**
+ * Every page story (except home and 404) and every blog post, at the same URLs as the old site.
+ */
+import WpLayout from '../layouts/WpLayout.astro';
+import { getPages, getPage, renderPage, getPosts, fillBlog, singlePostHtml, postHead, lazyEmbeds, special, type Post, type PageEntry } from '../lib/wp';
+
+export async function getStaticPaths() {
+  const [pages, posts] = await Promise.all([getPages(), getPosts()]);
+  const pagePaths = Object.values(pages)
+    .filter(p => p.slug !== 'home' && p.slug !== '404')
+    .map(page => ({ params: { slug: page.path.replace(/^\/|\/$/g, '') || page.slug }, props: { kind: 'page' as const, page } }));
+  const taken = new Set(pagePaths.map(p => p.params.slug));
+  const postPaths = posts
+    .filter(p => !taken.has(p.id))
+    .map(post => ({ params: { slug: post.id }, props: { kind: 'post' as const, post } }));
+  return [...pagePaths, ...postPaths];
+}
+
+type Props = { kind: 'page' | 'post'; page?: PageEntry; post?: Post };
+let props = Astro.props as Props;
+// Online preview (rendered on request, no getStaticPaths): find the page or post for this URL
+if (!props.kind) {
+  const slug = (Astro.params.slug ?? '').replace(/^\/|\/$/g, '');
+  // Usually the page story has the same slug as its URL: fetch just that one
+  const page = slug && !['home', '404'].includes(slug) && !slug.includes('/') ? await getPage(slug) : undefined;
+  if (page && page.path.replace(/^\/|\/$/g, '') === slug) props = { kind: 'page', page };
+  else {
+    const match = (await getStaticPaths()).find(p => p.params.slug === slug);
+    if (!match) return Astro.rewrite('/404/');
+    props = match.props as Props;
+  }
+}
+const { kind, page, post } = props;
+let head = '', bodyClass = '', css = '', html = '', popups: string[] = [];
+
+if (kind === 'page' && page) {
+  ({ head, bodyClass, css, popups } = page);
+  html = renderPage(page);
+  if (page.slug === 'blog') html = fillBlog(html, await getPosts());
+} else if (post) {
+  const all = await getPosts();
+  head = post.head ?? postHead(post);
+  bodyClass = post.bodyClass ?? special.single.bodyClass;
+  css = post.css ?? special.single.css;
+  // The post body goes into the original single-post template.
+  html = singlePostHtml(post, all);
+}
+---
+<WpLayout head={head} bodyClass={bodyClass} css={css} popups={popups}>
+  <Fragment set:html={lazyEmbeds(html)} />
+</WpLayout>

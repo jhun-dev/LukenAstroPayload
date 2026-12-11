@@ -1,0 +1,16 @@
+node_modules
+.DS_Store
+.env
+.env.*
+!.env.example
+dist
+dist-preview
+.next
+.vercel
+.wrangler
+.cert
+*.log
+.turbo
+apps/cms/src/payload-types.ts
+apps/cms/media
+apps/cms/public/media

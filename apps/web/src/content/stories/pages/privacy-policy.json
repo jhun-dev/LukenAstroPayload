@@ -1,0 +1,83 @@
+{
+ "name": "Privacy Policy",
+ "slug": "privacy-policy",
+ "path": "/privacy-policy/",
+ "content": {
+  "_uid": "8c39a8eb-f01f-471e-a6a0-a2d5a70e68d5",
+  "component": "page",
+  "title": "Privacy Policy",
+  "path": "/privacy-policy/",
+  "date": "2024-09-30T16:02:41Z",
+  "seo_head": "<title>Privacy Policy | Luken Digital, LLC</title>\n<meta name=\"description\" content=\"Review Luken Digital's Privacy Policy to learn how we collect, use, protect, and manage your personal information, including SMS and website data.\">\n<meta name=\"robots\" content=\"index, follow, max-snippet:-1, max-video-preview:-1, max-image-preview:large\">\n<meta property=\"og:locale\" content=\"en_US\">\n<meta property=\"og:type\" content=\"article\">\n<meta property=\"og:title\" content=\"Privacy Policy | Luken Digital, LLC\">\n<meta property=\"og:description\" content=\"Review Luken Digital's Privacy Policy to learn how we collect, use, protect, and manage your personal information, including SMS and website data.\">\n<meta property=\"og:url\" content=\"https://lukendigital.com/privacy-policy/\">\n<meta property=\"og:site_name\" content=\"Luken Digital, LLC\">\n<meta property=\"og:updated_time\" content=\"2026-08-10T07:54:29-06:00\">\n<meta property=\"article:published_time\" content=\"2024-09-30T16:02:41-06:00\">\n<meta property=\"article:modified_time\" content=\"2026-08-10T07:54:29-06:00\">\n<meta name=\"twitter:card\" content=\"summary_large_image\">\n<meta name=\"twitter:title\" content=\"Privacy Policy | Luken Digital, LLC\">\n<meta name=\"twitter:description\" content=\"Review Luken Digital's Privacy Policy to learn how we collect, use, protect, and manage your personal information, including SMS and website data.\">\n<meta name=\"twitter:label1\" content=\"Time to read\">\n<meta name=\"twitter:data1\" content=\"4 minutes\">\n<link rel=\"canonical\" href=\"https://lukendigital.com/privacy-policy/\">",
+  "body_class": "lk-wp-page-template-default lk-wp-page lk-wp-custom-logo lk-wp-embed-responsive lk-wp-theme-hello-elementor lk-wp-ally-default lk-wp-hello-elementor-default lk-default lk-kit-6103 lk-page lk-page-10749",
+  "css": "/wp-css/20391def60.css",
+  "popups": "",
+  "search_title_only": false,
+  "wrappers": "[{\"tag\":\"main\",\"class\":\"lk-wp-site-main lk-wp-post-10749 lk-wp-page lk-wp-type-page lk-wp-status-publish lk-wp-hentry\",\"attrs\":{\"id\":\"content\"}},{\"tag\":\"div\",\"class\":\"lk-wp-page-content\"},{\"tag\":\"div\",\"class\":\"lk lk-doc-10749\",\"attrs\":{\"data-elementor-type\":\"wp-page\",\"data-elementor-id\":\"10749\",\"data-elementor-post-type\":\"page\"}}]",
+  "body": [
+   {
+    "_uid": "99377cb5-2635-486e-acd0-e9144bfe64d9",
+    "component": "section",
+    "tag": "section",
+    "el_id": "6b00a0c",
+    "css_class": "lk-section lk-top-section lk-el lk-el-6b00a0c lk-section-height-min-height lk-section-boxed lk-section-height-default lk-section-items-middle",
+    "attrs": "{\"data-id\":\"6b00a0c\",\"data-element_type\":\"section\",\"data-e-type\":\"section\",\"data-settings\":\"{\\\"background_background\\\":\\\"classic\\\"}\"}",
+    "wrappers": "[{\"tag\":\"div\",\"class\":\"lk-container lk-column-gap-default\"}]",
+    "body": [
+     {
+      "_uid": "6f363dd7-9d80-4cae-a67f-cf573519ea71",
+      "component": "column",
+      "tag": "div",
+      "el_id": "c8d2966",
+      "css_class": "lk-column lk-col-100 lk-top-column lk-el lk-el-c8d2966",
+      "attrs": "{\"data-id\":\"c8d2966\",\"data-element_type\":\"column\",\"data-e-type\":\"column\"}",
+      "wrappers": "[{\"tag\":\"div\",\"class\":\"lk-w-wrap lk-el-populated\"}]",
+      "body": [
+       {
+        "_uid": "babb4cae-1bd0-4698-ae35-7326a8b0cc69",
+        "el_id": "cdef18d",
+        "widget_type": "animated-headline",
+        "css_class": "lk-el lk-el-cdef18d animated-slow lk-headline--style-highlight lk-invisible lk-widget lk-w-animated-headline",
+        "attrs": "{\"data-id\":\"cdef18d\",\"data-element_type\":\"widget\",\"data-e-type\":\"widget\",\"data-settings\":\"{\\\"marker\\\":\\\"underline\\\",\\\"highlighted_text\\\":\\\"Policy\\\",\\\"highlight_animation_duration\\\":5000,\\\"highlight_iteration_delay\\\":5000,\\\"_animation\\\":\\\"zoomIn\\\",\\\"headline_style\\\":\\\"highlight\\\",\\\"loop\\\":\\\"yes\\\"}\",\"data-widget_type\":\"animated-headline.default\"}",
+        "component": "widget",
+        "html": "\n\t\t\t\t<div class=\"lk-w-container\">\n\t\t\t\t\t\t\t<h1 class=\"lk-headline\">\n\t\t\t\t\t<span class=\"lk-headline-plain-text lk-headline-text-wrapper\">Privacy</span>\n\t\t\t\t<span class=\"lk-headline-dynamic-wrapper lk-headline-text-wrapper\">\n\t\t\t\t\t<span class=\"lk-headline-dynamic-text lk-headline-text-active\">Policy</span>\n\t\t\t\t</span>\n\t\t\t\t</h1>\n\t\t\t\t\t\t</div>\n\t\t\t\t"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "_uid": "3107bb6c-383a-4094-a810-bd7ddc97535c",
+    "component": "section",
+    "tag": "section",
+    "el_id": "6a5a43ac",
+    "css_class": "lk-section lk-top-section lk-el lk-el-6a5a43ac lk-section-boxed lk-section-height-default lk-section-height-default",
+    "attrs": "{\"data-id\":\"6a5a43ac\",\"data-element_type\":\"section\",\"data-e-type\":\"section\"}",
+    "wrappers": "[{\"tag\":\"div\",\"class\":\"lk-container lk-column-gap-default\"}]",
+    "body": [
+     {
+      "_uid": "1a9c3765-b6d3-4437-ab16-0f641b82b030",
+      "component": "column",
+      "tag": "div",
+      "el_id": "311763d4",
+      "css_class": "lk-column lk-col-100 lk-top-column lk-el lk-el-311763d4",
+      "attrs": "{\"data-id\":\"311763d4\",\"data-element_type\":\"column\",\"data-e-type\":\"column\"}",
+      "wrappers": "[{\"tag\":\"div\",\"class\":\"lk-w-wrap lk-el-populated\"}]",
+      "body": [
+       {
+        "_uid": "8afb80b2-7e30-431a-a174-5488abd23736",
+        "el_id": "3e26c6df",
+        "widget_type": "text-editor",
+        "css_class": "lk-el lk-el-3e26c6df lk-widget lk-w-text-editor",
+        "attrs": "{\"data-id\":\"3e26c6df\",\"data-element_type\":\"widget\",\"data-e-type\":\"widget\",\"data-widget_type\":\"text-editor.default\"}",
+        "component": "text_editor",
+        "content": "<p></p>\n<p class=\"lk-blk-paragraph\">Luken Digital Privacy Policy</p>\n<p></p>\n<p class=\"lk-blk-paragraph\"><strong>Effective Date: January 1, 2021</strong></p>\n<p></p>\n<p class=\"lk-blk-paragraph\">Luken Digital, LLC is committed to protecting your privacy. This Privacy Policy explains how we collect, use, disclose, and safeguard your information when you visit our website, lukendigital.com, and any related services, tools, or platforms (collectively, the “Services”).</p>\n<p></p>\n<p class=\"lk-blk-paragraph\">Please read this Privacy Policy carefully. If you do not agree with the terms of this Privacy Policy, please do not access the Services.</p>\n<p></p>\n<p class=\"lk-blk-paragraph\"><strong>Information We Collect</strong></p>\n<p></p>\n<p class=\"lk-blk-paragraph\">We may collect the following types of information when you interact with our Services:</p>\n<p></p>\n<p class=\"lk-blk-paragraph\">a) Personal Information<br>Personal information includes any information that can be used to identify you as an individual. This may include:<br>Name<br>Email address<br>Phone number<br>Mailing address<br>Job title<br>Company name</p>\n<p></p>\n<p class=\"lk-blk-paragraph\">b) Non-Personal Information<br>We may also collect non-personal information that does not identify you directly, such as:<br>•IP address<br>•Browser type<br>•Operating system<br>•Referring URLs<br>•Device information<br>•Web pages you viewed before and after visiting our website<br>•Clickstream data</p>\n<p><span style=\"font-family: Arial, Helvetica, sans-serif;\"><strong>Luken Digital, LLLC SMS Terms and Conditions / Privacy Policy</strong><br><br>• Luken Digital, LLLC respects your privacy. By opting into our SMS messaging service, you agree to the following terms regarding how we handle your data:<br>• Data Collection: We will collect your name, email address, mailing address, and mobile phone number when you sign up for SMS updates. The information will be collected via the website contact form, email, rental agreement, or third-party reservation systems.<br>• Data Usage: We use your data solely for sending messages regarding customer care and conversational messaging. &nbsp;<br>• Data Security: We protect your data with secure storage measures to prevent unauthorized access.<br>• Data Retention: We retain your information as long as you are subscribed to our SMS service. You may request deletion at any time.<br>• MESSAGE AND DATA RATES MAY APPLY: Your mobile carrier may charge fees for sending or receiving text messages, especially if you do not have an unlimited texting or data plan.<br>• Messages are recurring, and message frequency varies.<br>• Contact Luken Digital, LLLC at +19364467629 or <a href=\"mailto:info@lukendigital.com\" target=\"_blank\" rel=\"noopener\">info@lukendigital.com</a>&nbsp;for HELP or to STOP receiving messages.<br>• Opt-Out: You can opt out of the SMS list at any time by texting, emailing, or replying STOP or CANCEL to <a href=\"mailto:info@lukendigital.com\" target=\"_blank\" rel=\"noopener\">info@lukendigital.com</a>&nbsp;or +19364467629. After unsubscribing, you will receive a final SMS to confirm you have unsubscribed, and we will remove your number from our list within 24 hours.<br>• You can send HELP for additional assistance, and you will receive a text including our Phone number, email, and website. We are here to help you.<br>• Non-Sharing Clause: We do not share your data with third parties for marketing purposes. Luken Digital, LLLC will not sell, rent, or share the collected mobile numbers.<br>• All sharing mentioned in this policy excludes mobile opt-in and consent; opt-in information is never shared with anyone for any purpose.</span></p>\n<p></p>\n<p class=\"lk-blk-paragraph\"><strong>How We Use Your Information</strong></p>\n<p></p>\n<p class=\"lk-blk-paragraph\">We use the information we collect in the following ways:<br>•To provide and maintain our Services<br>•To improve and personalize your experience on our website<br>•To respond to your inquiries, comments, and requests<br>•To communicate with you about our services, including newsletters and marketing materials (with your consent)<br>•To conduct market research and analytics<br>•To prevent fraudulent activities and ensure security<br>•To comply with legal obligations and regulations</p>\n<p></p>\n<p class=\"lk-blk-paragraph\"><strong>How We Share Your Information</strong></p>\n<p></p>\n<p class=\"lk-blk-paragraph\">We do not sell your personal information. However, we may share your information with third parties in the following circumstances:</p>\n<p></p>\n<p class=\"lk-blk-paragraph\">a) Service Providers<br>We may share your information with third-party vendors, consultants, and service providers who perform services on our behalf, such as website hosting, data analysis, email delivery, and marketing assistance.</p>\n<p></p>\n<p class=\"lk-blk-paragraph\">b) Legal Obligations<br>We may disclose your information if required by law, such as in response to a subpoena, court order, or legal process, or to protect our rights, property, or the safety of our employees or others.</p>\n<p></p>\n<p class=\"lk-blk-paragraph\">c) Business Transfers<br>In the event of a merger, acquisition, or sale of all or a portion of our assets, we may transfer your information as part of that transaction.</p>\n<p></p>\n<p class=\"lk-blk-paragraph\"><strong>Cookies and Tracking Technologies</strong></p>\n<p></p>\n<p class=\"lk-blk-paragraph\">We use cookies and similar tracking technologies to enhance your experience on our website. Cookies are small files stored on your device that help us understand how users interact with our site. You can control the use of cookies through your browser settings.</p>\n<p></p>\n<p class=\"lk-blk-paragraph\"><strong>Your Rights and Choices</strong></p>\n<p></p>\n<p class=\"lk-blk-paragraph\">Depending on your location, you may have the following rights regarding your personal information:<br>•Access to your personal data<br>•Request corrections to inaccurate or incomplete data<br>•Request deletion of your personal data<br>•Opt-out of marketing communications<br>•Withdraw consent to data processing</p>\n<p></p>\n<p class=\"lk-blk-paragraph\">If you would like to exercise any of these rights, please contact us at: info@lukendigital.com</p>\n<p></p>\n<p class=\"lk-blk-paragraph\"><strong>Data Security</strong></p>\n<p></p>\n<p class=\"lk-blk-paragraph\">We implement reasonable security measures to protect your personal information from unauthorized access, use, or disclosure. However, no internet-based service can be 100% secure, and we cannot guarantee the security of your information.</p>\n<p></p>\n<p class=\"lk-blk-paragraph\"><strong>Third-Party Links</strong></p>\n<p></p>\n<p class=\"lk-blk-paragraph\">Our website may contain links to third-party websites. We are not responsible for the privacy practices or the content of these external sites. We encourage you to review their privacy policies before providing any personal information.</p>\n<p></p>\n<p class=\"lk-blk-paragraph\"><strong>Children’s Privacy</strong></p>\n<p></p>\n<p class=\"lk-blk-paragraph\">Our Services are not intended for individuals under the age of 18. We do not knowingly collect personal information from children. If you believe we have collected information from a child, please contact us, and we will take steps to delete such information.</p>\n<p></p>\n<p class=\"lk-blk-paragraph\"><strong>Changes to This Privacy Policy</strong></p>\n<p></p>\n<p class=\"lk-blk-paragraph\">We may update this Privacy Policy from time to time. We will notify you of any material changes by updating the “Effective Date” at the top of this policy. We encourage you to review this page periodically to stay informed about how we are protecting your information.</p>\n<p></p>\n<p class=\"lk-blk-paragraph\"><strong>Contact Us</strong></p>\n<p></p>\n<p class=\"lk-blk-paragraph\">If you have any questions or concerns about this Privacy Policy or how we handle your information, please contact us at:</p>\n<p></p>\n<p class=\"lk-blk-paragraph\">Luken Digital, LLC<br><a href=\"mailto:Info@lukendigital.com\">Info@lukendigital.com</a>&nbsp;&nbsp;<br><a href=\"tel:936.446.7629\">936.446.7629</a></p>\n<p></p>\n<p class=\"lk-blk-paragraph\"></p>",
+        "template": "\n\t\t\t\t<div class=\"lk-w-container\">\n\t\t\t\t\t\t\t\t\t{{lk:content}}\t\t\t\t\t\t\t\t</div>\n\t\t\t\t"
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}

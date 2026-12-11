@@ -1,0 +1,864 @@
+{
+ "name": "One Day Websites",
+ "slug": "one-day-websites",
+ "path": "/one-day-websites/",
+ "content": {
+  "_uid": "f060b2d6-ec0c-4c14-aeb4-578dcf95efdc",
+  "component": "page",
+  "title": "One Day Websites",
+  "path": "/one-day-websites/",
+  "date": "2025-10-28T05:04:42Z",
+  "seo_head": "<title>One-Day Website Design | Fast WordPress Website Design | Luken Digital</title>\n<meta name=\"description\" content=\"Need a website fast? Launch a custom WordPress website in a day or a week with hosting, SSL, responsive design, and SEO-ready setup. Get started today!\">\n<meta name=\"robots\" content=\"index, follow, max-snippet:-1, max-video-preview:-1, max-image-preview:large\">\n<meta property=\"og:locale\" content=\"en_US\">\n<meta property=\"og:type\" content=\"article\">\n<meta property=\"og:title\" content=\"One-Day Website Design | Fast WordPress Website Design | Luken Digital\">\n<meta property=\"og:description\" content=\"Need a website fast? Launch a custom WordPress website in a day or a week with hosting, SSL, responsive design, and SEO-ready setup. Get started today!\">\n<meta property=\"og:url\" content=\"https://lukendigital.com/one-day-websites/\">\n<meta property=\"og:site_name\" content=\"Luken Digital, LLC\">\n<meta property=\"og:updated_time\" content=\"2026-08-10T07:58:26-06:00\">\n<meta property=\"og:image\" content=\"https://lukendigital.com/wp-content/uploads/2023/01/Home-3-Audit-Image.png\">\n<meta property=\"og:image:secure_url\" content=\"https://lukendigital.com/wp-content/uploads/2023/01/Home-3-Audit-Image.png\">\n<meta property=\"og:image:width\" content=\"1005\">\n<meta property=\"og:image:height\" content=\"602\">\n<meta property=\"og:image:alt\" content=\"Luken Digital - Digital Marketing\">\n<meta property=\"og:image:type\" content=\"image/png\">\n<meta property=\"article:published_time\" content=\"2025-10-28T05:04:42-06:00\">\n<meta property=\"article:modified_time\" content=\"2026-08-10T07:58:26-06:00\">\n<meta name=\"twitter:card\" content=\"summary_large_image\">\n<meta name=\"twitter:title\" content=\"One-Day Website Design | Fast WordPress Website Design | Luken Digital\">\n<meta name=\"twitter:description\" content=\"Need a website fast? Launch a custom WordPress website in a day or a week with hosting, SSL, responsive design, and SEO-ready setup. Get started today!\">\n<meta name=\"twitter:image\" content=\"https://lukendigital.com/wp-content/uploads/2023/01/Home-3-Audit-Image.png\">\n<meta name=\"twitter:label1\" content=\"Time to read\">\n<meta name=\"twitter:data1\" content=\"5 minutes\">\n<link rel=\"canonical\" href=\"https://lukendigital.com/one-day-websites/\">",
+  "body_class": "lk-wp-page-template-default lk-wp-page lk-wp-custom-logo lk-wp-embed-responsive lk-wp-theme-hello-elementor lk-wp-ally-default lk-wp-hello-elementor-default lk-default lk-kit-6103 lk-page lk-page-11156",
+  "css": "/wp-css/6faef500d8.css",
+  "popups": "",
+  "search_title_only": false,
+  "wrappers": "[{\"tag\":\"main\",\"class\":\"lk-wp-site-main lk-wp-post-11156 lk-wp-page lk-wp-type-page lk-wp-status-publish lk-wp-hentry\",\"attrs\":{\"id\":\"content\"}},{\"tag\":\"div\",\"class\":\"lk-wp-page-content\"},{\"tag\":\"div\",\"class\":\"lk lk-doc-11156\",\"attrs\":{\"data-elementor-type\":\"wp-page\",\"data-elementor-id\":\"11156\",\"data-elementor-post-type\":\"page\"}}]",
+  "body": [
+   {
+    "_uid": "78262724-ec19-4652-a45e-baeabda364ee",
+    "component": "container",
+    "tag": "div",
+    "el_id": "1835ab3",
+    "css_class": "lk-el lk-el-1835ab3 lk-e-grid lk-con-full lk-con lk-parent",
+    "attrs": "{\"data-id\":\"1835ab3\",\"data-element_type\":\"container\",\"data-e-type\":\"container\"}",
+    "wrappers": "",
+    "body": [
+     {
+      "_uid": "0f81ee0a-818c-4068-a12c-9a67e7125a6b",
+      "component": "container",
+      "tag": "div",
+      "el_id": "7d2b397",
+      "css_class": "lk-el lk-el-7d2b397 lk-flex lk-con-boxed lk-con lk-child",
+      "attrs": "{\"data-id\":\"7d2b397\",\"data-element_type\":\"container\",\"data-e-type\":\"container\"}",
+      "wrappers": "[{\"tag\":\"div\",\"class\":\"lk-con-inner\"}]",
+      "body": [
+       {
+        "_uid": "a90ceddf-b1ad-450d-a492-96daa7a94c57",
+        "el_id": "e1eda04",
+        "widget_type": "heading",
+        "css_class": "lk-el lk-el-e1eda04 lk-widget lk-w-heading",
+        "attrs": "{\"data-id\":\"e1eda04\",\"data-element_type\":\"widget\",\"data-e-type\":\"widget\",\"data-widget_type\":\"heading.default\"}",
+        "component": "heading",
+        "title": "<span class=\"lk-color\">One day website design </span>and mission driven businesses",
+        "link": "",
+        "template": "\n\t\t\t\t<div class=\"lk-w-container\">\n\t\t\t\t\t<h1 class=\"lk-heading-title lk-size-default\">{{lk:title}}</h1>\t\t\t\t</div>\n\t\t\t\t"
+       },
+       {
+        "_uid": "ee9fe721-0738-4567-ab1e-34c43fb9a43d",
+        "el_id": "b679221",
+        "widget_type": "heading",
+        "css_class": "lk-el lk-el-b679221 lk-widget lk-w-heading",
+        "attrs": "{\"data-id\":\"b679221\",\"data-element_type\":\"widget\",\"data-e-type\":\"widget\",\"data-widget_type\":\"heading.default\"}",
+        "component": "heading",
+        "title": "Your business deserves more than a “coming soon” page. Whether you’re launching something new or leveling up an established brand, <strong data-start=\"553\" data-end=\"620\">Luken Digital’s Website in a Day and Website in a Week programs</strong> make it easy to go live fast — with stunning, SEO-ready designs that are fully hosted, secure, and tailored to your brand.",
+        "link": "",
+        "template": "\n\t\t\t\t<div class=\"lk-w-container\">\n\t\t\t\t\t<h4 class=\"lk-heading-title lk-size-default\">{{lk:title}}</h4>\t\t\t\t</div>\n\t\t\t\t"
+       },
+       {
+        "_uid": "f7e3eff3-e851-4ecb-afaf-da46292d1878",
+        "el_id": "6ace3bc",
+        "widget_type": "eael-creative-button",
+        "css_class": "lk-el lk-el-6ace3bc lk-widget lk-w-cbtn",
+        "attrs": "{\"data-id\":\"6ace3bc\",\"data-element_type\":\"widget\",\"data-e-type\":\"widget\",\"data-widget_type\":\"eael-creative-button.default\"}",
+        "component": "button",
+        "text": "LET'S TALK NOW",
+        "link": "https://lukendigital.hbportal.co/public/rapidwebsite",
+        "template": "\n\t\t\t\t<div class=\"lk-w-container\">\n\t\t\t\t\t        <div class=\"lk-cbtn-wrapper\">\n\n            <a class=\"lk-cbtn lk-cbtn--wave lk-ea-cb-icon-position-\" href=\"{{lk:link}}\" data-text=\"Go!\" rel=\"noopener\">\n            \t    \n                <div class=\"lk-creative-button-inner\">\n\n                    \n                    <span class=\"lk-cretive-button-text\">{{lk:text}}</span>\n\n                                    </div>\n\t                        </a>\n        </div>\n        \t\t\t\t</div>\n\t\t\t\t"
+       }
+      ]
+     },
+     {
+      "_uid": "d9f4e02a-ed6d-408a-ad2d-54faf7207b17",
+      "component": "container",
+      "tag": "div",
+      "el_id": "59a51cf",
+      "css_class": "lk-el lk-el-59a51cf lk-flex lk-con-boxed lk-con lk-child",
+      "attrs": "{\"data-id\":\"59a51cf\",\"data-element_type\":\"container\",\"data-e-type\":\"container\",\"data-settings\":\"{\\\"background_background\\\":\\\"classic\\\"}\"}",
+      "wrappers": "",
+      "body": [
+       {
+        "_uid": "de0d699b-a905-40b6-a89a-168cce6a2fa5",
+        "component": "raw_html",
+        "html": "<div class=\"lk-con-inner\">\n\t\t\t\t\t</div>"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "_uid": "376bb114-51d5-4092-a7c7-f174c3652cf3",
+    "component": "container",
+    "tag": "div",
+    "el_id": "2418200",
+    "css_class": "lk-el lk-el-2418200 lk-flex lk-con-boxed lk-con lk-parent",
+    "attrs": "{\"data-id\":\"2418200\",\"data-element_type\":\"container\",\"data-e-type\":\"container\"}",
+    "wrappers": "[{\"tag\":\"div\",\"class\":\"lk-con-inner\"}]",
+    "body": [
+     {
+      "_uid": "85cfbf6d-5851-4e64-aee4-a8a11b6a1073",
+      "el_id": "42d0589",
+      "widget_type": "heading",
+      "css_class": "lk-el lk-el-42d0589 lk-widget lk-w-heading",
+      "attrs": "{\"data-id\":\"42d0589\",\"data-element_type\":\"widget\",\"data-e-type\":\"widget\",\"data-widget_type\":\"heading.default\"}",
+      "component": "heading",
+      "title": "<span class=\"lk-color\">Custom WordPress Websites </span> — Done in a Day or a Week\n ",
+      "link": "",
+      "template": "\n\t\t\t\t<div class=\"lk-w-container\">\n\t\t\t\t\t<h2 class=\"lk-heading-title lk-size-default\">{{lk:title}}</h2>\t\t\t\t</div>\n\t\t\t\t"
+     },
+     {
+      "_uid": "6ddb45a1-d90a-4990-a447-22cf189d325a",
+      "el_id": "34109df",
+      "widget_type": "text-editor",
+      "css_class": "lk-el lk-el-34109df lk-widget__width-initial lk-widget lk-w-text-editor",
+      "attrs": "{\"data-id\":\"34109df\",\"data-element_type\":\"widget\",\"data-e-type\":\"widget\",\"data-widget_type\":\"text-editor.default\"}",
+      "component": "text_editor",
+      "content": "<p>From simple, one-page sites to full, multi-page builds — every package includes hosting, SSL, responsive design, and ongoing support options. You’ll work directly with our team to bring your vision to life — beautifully, efficiently, and without the tech headaches.</p><p data-start=\"1016\" data-end=\"1165\">💻 <strong data-start=\"1019\" data-end=\"1039\">Website in a Day</strong> – Launch your one-page site in just 24 hours.<br data-start=\"1085\" data-end=\"1088\">🌐 <strong data-start=\"1091\" data-end=\"1112\">Website in a Week</strong> – Build a complete online presence in just 7 days.</p><p data-start=\"1167\" data-end=\"1266\">Let’s make your website one less thing to worry about — and one more thing you’re proud to share.</p><p>&nbsp;</p><p data-start=\"1268\" data-end=\"1343\"><a class=\"lk-decorated-link lk-cursor-pointer\" rel=\"noopener\" data-start=\"1268\" data-end=\"1317\">Get Started Today</a> | Call <a href=\"tel:936-446-7629\"><strong data-start=\"1325\" data-end=\"1341\">936-446-7629</strong></a></p>",
+      "template": "\n\t\t\t\t<div class=\"lk-w-container\">\n\t\t\t\t\t\t\t\t\t{{lk:content}}\t\t\t\t\t\t\t\t</div>\n\t\t\t\t"
+     }
+    ]
+   },
+   {
+    "_uid": "7bafe27b-6d04-45ad-a0da-118f78306468",
+    "component": "container",
+    "tag": "div",
+    "el_id": "c33426c",
+    "css_class": "lk-el lk-el-c33426c lk-flex lk-con-boxed lk-con lk-parent",
+    "attrs": "{\"data-id\":\"c33426c\",\"data-element_type\":\"container\",\"data-e-type\":\"container\",\"data-settings\":\"{\\\"background_background\\\":\\\"classic\\\"}\"}",
+    "wrappers": "[{\"tag\":\"div\",\"class\":\"lk-con-inner\"}]",
+    "body": [
+     {
+      "_uid": "e9e86cf8-f998-4092-a480-48f37e1792ef",
+      "component": "container",
+      "tag": "div",
+      "el_id": "54a61b8",
+      "css_class": "lk-el lk-el-54a61b8 lk-con-full lk-flex lk-invisible lk-con lk-child",
+      "attrs": "{\"data-id\":\"54a61b8\",\"data-element_type\":\"container\",\"data-e-type\":\"container\",\"data-settings\":\"{\\\"animation\\\":\\\"fadeInLeft\\\"}\"}",
+      "wrappers": "",
+      "body": [
+       {
+        "_uid": "f99d2c00-c88f-411c-ae36-18ec4e63d099",
+        "el_id": "ddb38ec",
+        "widget_type": "heading",
+        "css_class": "lk-el lk-el-ddb38ec lk-widget lk-w-heading",
+        "attrs": "{\"data-id\":\"ddb38ec\",\"data-element_type\":\"widget\",\"data-e-type\":\"widget\",\"data-widget_type\":\"heading.default\"}",
+        "component": "heading",
+        "title": "Website  <span class=\"lk-color\">launched in a day? </span>",
+        "link": "",
+        "template": "\n\t\t\t\t<div class=\"lk-w-container\">\n\t\t\t\t\t<h2 class=\"lk-heading-title lk-size-default\">{{lk:title}}</h2>\t\t\t\t</div>\n\t\t\t\t"
+       },
+       {
+        "_uid": "2c6f71eb-306d-4a27-a4fb-153b49cdb35c",
+        "el_id": "68574fc",
+        "widget_type": "text-editor",
+        "css_class": "lk-el lk-el-68574fc lk-widget lk-w-text-editor",
+        "attrs": "{\"data-id\":\"68574fc\",\"data-element_type\":\"widget\",\"data-e-type\":\"widget\",\"data-widget_type\":\"text-editor.default\"}",
+        "component": "text_editor",
+        "content": "<p><strong data-start=\"212\" data-end=\"244\">Your Website. Done in a Day.</strong><br data-start=\"244\" data-end=\"247\">Stop waiting for a website! Launch fast with a one-page WordPress site designed to impress and convert — perfect for small businesses, startups, or event-based projects.</p>",
+        "template": "\n\t\t\t\t<div class=\"lk-w-container\">\n\t\t\t\t\t\t\t\t\t{{lk:content}}\t\t\t\t\t\t\t\t</div>\n\t\t\t\t"
+       },
+       {
+        "_uid": "abf1454c-dfeb-45f5-a9e4-fa73450483a7",
+        "el_id": "a8b114a",
+        "widget_type": "icon-list",
+        "css_class": "lk-el lk-el-a8b114a lk-icon-list--layout-traditional lk-list-item-link-full_width lk-widget lk-w-icon-list",
+        "attrs": "{\"data-id\":\"a8b114a\",\"data-element_type\":\"widget\",\"data-e-type\":\"widget\",\"data-widget_type\":\"icon-list.default\"}",
+        "component": "widget",
+        "html": "\n\t\t\t\t<div class=\"lk-w-container\">\n\t\t\t\t\t\t\t<ul class=\"lk-icon-list-items\">\n\t\t\t\t\t\t\t<li class=\"lk-icon-list-item\">\n\t\t\t\t\t\t\t\t\t\t\t<span class=\"lk-icon-list-icon\">\n\t\t\t\t\t\t\t<svg aria-hidden=\"true\" class=\"lk-font-icon-svg lk-fas-check\" viewBox=\"0 0 512 512\" xmlns=\"http://www.w3.org/2000/svg\"><path d=\"M173.898 439.404l-166.4-166.4c-9.997-9.997-9.997-26.206 0-36.204l36.203-36.204c9.997-9.998 26.207-9.998 36.204 0L192 312.69 432.095 72.596c9.997-9.997 26.207-9.997 36.204 0l36.203 36.204c9.997 9.997 9.997 26.206 0 36.204l-294.4 294.401c-9.998 9.997-26.207 9.997-36.204-.001z\"></path></svg>\t\t\t\t\t\t</span>\n\t\t\t\t\t\t\t\t\t\t<span class=\"lk-icon-list-text\">Custom one-page WordPress design</span>\n\t\t\t\t\t\t\t\t\t</li>\n\t\t\t\t\t\t\t\t<li class=\"lk-icon-list-item\">\n\t\t\t\t\t\t\t\t\t\t\t<span class=\"lk-icon-list-icon\">\n\t\t\t\t\t\t\t<svg aria-hidden=\"true\" class=\"lk-font-icon-svg lk-fas-check\" viewBox=\"0 0 512 512\" xmlns=\"http://www.w3.org/2000/svg\"><path d=\"M173.898 439.404l-166.4-166.4c-9.997-9.997-9.997-26.206 0-36.204l36.203-36.204c9.997-9.998 26.207-9.998 36.204 0L192 312.69 432.095 72.596c9.997-9.997 26.207-9.997 36.204 0l36.203 36.204c9.997 9.997 9.997 26.206 0 36.204l-294.4 294.401c-9.998 9.997-26.207 9.997-36.204-.001z\"></path></svg>\t\t\t\t\t\t</span>\n\t\t\t\t\t\t\t\t\t\t<span class=\"lk-icon-list-text\">Hosting &amp; SSL included</span>\n\t\t\t\t\t\t\t\t\t</li>\n\t\t\t\t\t\t\t\t<li class=\"lk-icon-list-item\">\n\t\t\t\t\t\t\t\t\t\t\t<span class=\"lk-icon-list-icon\">\n\t\t\t\t\t\t\t<svg aria-hidden=\"true\" class=\"lk-font-icon-svg lk-fas-check\" viewBox=\"0 0 512 512\" xmlns=\"http://www.w3.org/2000/svg\"><path d=\"M173.898 439.404l-166.4-166.4c-9.997-9.997-9.997-26.206 0-36.204l36.203-36.204c9.997-9.998 26.207-9.998 36.204 0L192 312.69 432.095 72.596c9.997-9.997 26.207-9.997 36.204 0l36.203 36.204c9.997 9.997 9.997 26.206 0 36.204l-294.4 294.401c-9.998 9.997-26.207 9.997-36.204-.001z\"></path></svg>\t\t\t\t\t\t</span>\n\t\t\t\t\t\t\t\t\t\t<span class=\"lk-icon-list-text\">Fully responsive across all devices</span>\n\t\t\t\t\t\t\t\t\t</li>\n\t\t\t\t\t\t\t\t<li class=\"lk-icon-list-item\">\n\t\t\t\t\t\t\t\t\t\t\t<span class=\"lk-icon-list-icon\">\n\t\t\t\t\t\t\t<svg aria-hidden=\"true\" class=\"lk-font-icon-svg lk-fas-check\" viewBox=\"0 0 512 512\" xmlns=\"http://www.w3.org/2000/svg\"><path d=\"M173.898 439.404l-166.4-166.4c-9.997-9.997-9.997-26.206 0-36.204l36.203-36.204c9.997-9.998 26.207-9.998 36.204 0L192 312.69 432.095 72.596c9.997-9.997 26.207-9.997 36.204 0l36.203 36.204c9.997 9.997 9.997 26.206 0 36.204l-294.4 294.401c-9.998 9.997-26.207 9.997-36.204-.001z\"></path></svg>\t\t\t\t\t\t</span>\n\t\t\t\t\t\t\t\t\t\t<span class=\"lk-icon-list-text\">SEO-ready and branded to your business</span>\n\t\t\t\t\t\t\t\t\t</li>\n\t\t\t\t\t\t\t\t<li class=\"lk-icon-list-item\">\n\t\t\t\t\t\t\t\t\t\t\t<span class=\"lk-icon-list-icon\">\n\t\t\t\t\t\t\t<svg aria-hidden=\"true\" class=\"lk-font-icon-svg lk-fas-check\" viewBox=\"0 0 512 512\" xmlns=\"http://www.w3.org/2000/svg\"><path d=\"M173.898 439.404l-166.4-166.4c-9.997-9.997-9.997-26.206 0-36.204l36.203-36.204c9.997-9.998 26.207-9.998 36.204 0L192 312.69 432.095 72.596c9.997-9.997 26.207-9.997 36.204 0l36.203 36.204c9.997 9.997 9.997 26.206 0 36.204l-294.4 294.401c-9.998 9.997-26.207 9.997-36.204-.001z\"></path></svg>\t\t\t\t\t\t</span>\n\t\t\t\t\t\t\t\t\t\t<span class=\"lk-icon-list-text\">Up to 3 revisions included</span>\n\t\t\t\t\t\t\t\t\t</li>\n\t\t\t\t\t\t\t\t<li class=\"lk-icon-list-item\">\n\t\t\t\t\t\t\t\t\t\t\t<span class=\"lk-icon-list-icon\">\n\t\t\t\t\t\t\t<svg aria-hidden=\"true\" class=\"lk-font-icon-svg lk-fas-check\" viewBox=\"0 0 512 512\" xmlns=\"http://www.w3.org/2000/svg\"><path d=\"M173.898 439.404l-166.4-166.4c-9.997-9.997-9.997-26.206 0-36.204l36.203-36.204c9.997-9.998 26.207-9.998 36.204 0L192 312.69 432.095 72.596c9.997-9.997 26.207-9.997 36.204 0l36.203 36.204c9.997 9.997 9.997 26.206 0 36.204l-294.4 294.401c-9.998 9.997-26.207 9.997-36.204-.001z\"></path></svg>\t\t\t\t\t\t</span>\n\t\t\t\t\t\t\t\t\t\t<span class=\"lk-icon-list-text\">Launch in just 24 hours</span>\n\t\t\t\t\t\t\t\t\t</li>\n\t\t\t\t\t\t</ul>\n\t\t\t\t\t\t</div>\n\t\t\t\t"
+       },
+       {
+        "_uid": "5f0e0e8f-d0a6-45f3-a770-44ccb7f9834b",
+        "el_id": "ea861c7",
+        "widget_type": "text-editor",
+        "css_class": "lk-el lk-el-ea861c7 lk-widget lk-w-text-editor",
+        "attrs": "{\"data-id\":\"ea861c7\",\"data-element_type\":\"widget\",\"data-e-type\":\"widget\",\"data-widget_type\":\"text-editor.default\"}",
+        "component": "text_editor",
+        "content": "<p data-start=\"654\" data-end=\"738\"><strong data-start=\"654\" data-end=\"669\">Investment:</strong> $199/month<br data-start=\"680\" data-end=\"683\">Includes hosting, security, and ongoing site support*</p><p data-start=\"740\" data-end=\"835\">💬 Ready to get started? <a class=\"lk-decorated-link lk-cursor-pointer\" rel=\"noopener\" data-start=\"765\" data-end=\"807\">Contact Us</a> or call <a href=\"tel:936-446-7629\"><strong data-start=\"816\" data-end=\"832\">936-446-7629</strong></a>.</p>",
+        "template": "\n\t\t\t\t<div class=\"lk-w-container\">\n\t\t\t\t\t\t\t\t\t{{lk:content}}\t\t\t\t\t\t\t\t</div>\n\t\t\t\t"
+       },
+       {
+        "_uid": "4cccd297-4ed9-44be-a401-4df8857ac0a0",
+        "el_id": "7613681",
+        "widget_type": "eael-creative-button",
+        "css_class": "lk-el lk-el-7613681 lk-widget lk-w-cbtn",
+        "attrs": "{\"data-id\":\"7613681\",\"data-element_type\":\"widget\",\"data-e-type\":\"widget\",\"data-widget_type\":\"eael-creative-button.default\"}",
+        "component": "button",
+        "text": "LET'S TALK NOW",
+        "link": "https://lukendigital.hbportal.co/public/rapidwebsite",
+        "template": "\n\t\t\t\t<div class=\"lk-w-container\">\n\t\t\t\t\t        <div class=\"lk-cbtn-wrapper\">\n\n            <a class=\"lk-cbtn lk-cbtn--wave lk-ea-cb-icon-position-\" href=\"{{lk:link}}\" data-text=\"Go!\" rel=\"noopener\">\n            \t    \n                <div class=\"lk-creative-button-inner\">\n\n                    \n                    <span class=\"lk-cretive-button-text\">{{lk:text}}</span>\n\n                                    </div>\n\t                        </a>\n        </div>\n        \t\t\t\t</div>\n\t\t\t\t"
+       }
+      ]
+     },
+     {
+      "_uid": "9a57a16e-c961-44db-a611-a2379a0aa00e",
+      "component": "container",
+      "tag": "div",
+      "el_id": "5c3c649",
+      "css_class": "lk-el lk-el-5c3c649 lk-con-full lk-flex lk-invisible lk-con lk-child",
+      "attrs": "{\"data-id\":\"5c3c649\",\"data-element_type\":\"container\",\"data-e-type\":\"container\",\"data-settings\":\"{\\\"animation\\\":\\\"fadeInLeft\\\"}\"}",
+      "wrappers": "",
+      "body": [
+       {
+        "_uid": "6c37f696-3aaa-4d83-af5b-dafc12116b65",
+        "el_id": "d29f43f",
+        "widget_type": "heading",
+        "css_class": "lk-el lk-el-d29f43f lk-widget lk-w-heading",
+        "attrs": "{\"data-id\":\"d29f43f\",\"data-element_type\":\"widget\",\"data-e-type\":\"widget\",\"data-widget_type\":\"heading.default\"}",
+        "component": "heading",
+        "title": "Website  <span class=\"lk-color\">launched in a week? </span>",
+        "link": "",
+        "template": "\n\t\t\t\t<div class=\"lk-w-container\">\n\t\t\t\t\t<h2 class=\"lk-heading-title lk-size-default\">{{lk:title}}</h2>\t\t\t\t</div>\n\t\t\t\t"
+       },
+       {
+        "_uid": "ea1b4eeb-2876-4b63-a60f-6334a65e2c6d",
+        "el_id": "63e413d",
+        "widget_type": "text-editor",
+        "css_class": "lk-el lk-el-63e413d lk-widget lk-w-text-editor",
+        "attrs": "{\"data-id\":\"63e413d\",\"data-element_type\":\"widget\",\"data-e-type\":\"widget\",\"data-widget_type\":\"text-editor.default\"}",
+        "component": "text_editor",
+        "content": "<p data-start=\"868\" data-end=\"1091\"><strong data-start=\"868\" data-end=\"906\">Full Website. One Week. No Stress.</strong><br data-start=\"906\" data-end=\"909\">Perfect for established brands and professionals ready to scale. Get a fully custom, multi-page site designed to highlight your services, grow your presence, and boost conversions.</p>",
+        "template": "\n\t\t\t\t<div class=\"lk-w-container\">\n\t\t\t\t\t\t\t\t\t{{lk:content}}\t\t\t\t\t\t\t\t</div>\n\t\t\t\t"
+       },
+       {
+        "_uid": "c0552308-9406-40fe-a1f5-ce900c9c4d1a",
+        "el_id": "4935c3f",
+        "widget_type": "icon-list",
+        "css_class": "lk-el lk-el-4935c3f lk-icon-list--layout-traditional lk-list-item-link-full_width lk-widget lk-w-icon-list",
+        "attrs": "{\"data-id\":\"4935c3f\",\"data-element_type\":\"widget\",\"data-e-type\":\"widget\",\"data-widget_type\":\"icon-list.default\"}",
+        "component": "widget",
+        "html": "\n\t\t\t\t<div class=\"lk-w-container\">\n\t\t\t\t\t\t\t<ul class=\"lk-icon-list-items\">\n\t\t\t\t\t\t\t<li class=\"lk-icon-list-item\">\n\t\t\t\t\t\t\t\t\t\t\t<span class=\"lk-icon-list-icon\">\n\t\t\t\t\t\t\t<svg aria-hidden=\"true\" class=\"lk-font-icon-svg lk-fas-check\" viewBox=\"0 0 512 512\" xmlns=\"http://www.w3.org/2000/svg\"><path d=\"M173.898 439.404l-166.4-166.4c-9.997-9.997-9.997-26.206 0-36.204l36.203-36.204c9.997-9.998 26.207-9.998 36.204 0L192 312.69 432.095 72.596c9.997-9.997 26.207-9.997 36.204 0l36.203 36.204c9.997 9.997 9.997 26.206 0 36.204l-294.4 294.401c-9.998 9.997-26.207 9.997-36.204-.001z\"></path></svg>\t\t\t\t\t\t</span>\n\t\t\t\t\t\t\t\t\t\t<span class=\"lk-icon-list-text\">Custom one-page WordPress design</span>\n\t\t\t\t\t\t\t\t\t</li>\n\t\t\t\t\t\t\t\t<li class=\"lk-icon-list-item\">\n\t\t\t\t\t\t\t\t\t\t\t<span class=\"lk-icon-list-icon\">\n\t\t\t\t\t\t\t<svg aria-hidden=\"true\" class=\"lk-font-icon-svg lk-fas-check\" viewBox=\"0 0 512 512\" xmlns=\"http://www.w3.org/2000/svg\"><path d=\"M173.898 439.404l-166.4-166.4c-9.997-9.997-9.997-26.206 0-36.204l36.203-36.204c9.997-9.998 26.207-9.998 36.204 0L192 312.69 432.095 72.596c9.997-9.997 26.207-9.997 36.204 0l36.203 36.204c9.997 9.997 9.997 26.206 0 36.204l-294.4 294.401c-9.998 9.997-26.207 9.997-36.204-.001z\"></path></svg>\t\t\t\t\t\t</span>\n\t\t\t\t\t\t\t\t\t\t<span class=\"lk-icon-list-text\">Up to 6 custom pages</span>\n\t\t\t\t\t\t\t\t\t</li>\n\t\t\t\t\t\t\t\t<li class=\"lk-icon-list-item\">\n\t\t\t\t\t\t\t\t\t\t\t<span class=\"lk-icon-list-icon\">\n\t\t\t\t\t\t\t<svg aria-hidden=\"true\" class=\"lk-font-icon-svg lk-fas-check\" viewBox=\"0 0 512 512\" xmlns=\"http://www.w3.org/2000/svg\"><path d=\"M173.898 439.404l-166.4-166.4c-9.997-9.997-9.997-26.206 0-36.204l36.203-36.204c9.997-9.998 26.207-9.998 36.204 0L192 312.69 432.095 72.596c9.997-9.997 26.207-9.997 36.204 0l36.203 36.204c9.997 9.997 9.997 26.206 0 36.204l-294.4 294.401c-9.998 9.997-26.207 9.997-36.204-.001z\"></path></svg>\t\t\t\t\t\t</span>\n\t\t\t\t\t\t\t\t\t\t<span class=\"lk-icon-list-text\">Hosting &amp; SSL included</span>\n\t\t\t\t\t\t\t\t\t</li>\n\t\t\t\t\t\t\t\t<li class=\"lk-icon-list-item\">\n\t\t\t\t\t\t\t\t\t\t\t<span class=\"lk-icon-list-icon\">\n\t\t\t\t\t\t\t<svg aria-hidden=\"true\" class=\"lk-font-icon-svg lk-fas-check\" viewBox=\"0 0 512 512\" xmlns=\"http://www.w3.org/2000/svg\"><path d=\"M173.898 439.404l-166.4-166.4c-9.997-9.997-9.997-26.206 0-36.204l36.203-36.204c9.997-9.998 26.207-9.998 36.204 0L192 312.69 432.095 72.596c9.997-9.997 26.207-9.997 36.204 0l36.203 36.204c9.997 9.997 9.997 26.206 0 36.204l-294.4 294.401c-9.998 9.997-26.207 9.997-36.204-.001z\"></path></svg>\t\t\t\t\t\t</span>\n\t\t\t\t\t\t\t\t\t\t<span class=\"lk-icon-list-text\">Fully responsive across all devices</span>\n\t\t\t\t\t\t\t\t\t</li>\n\t\t\t\t\t\t\t\t<li class=\"lk-icon-list-item\">\n\t\t\t\t\t\t\t\t\t\t\t<span class=\"lk-icon-list-icon\">\n\t\t\t\t\t\t\t<svg aria-hidden=\"true\" class=\"lk-font-icon-svg lk-fas-check\" viewBox=\"0 0 512 512\" xmlns=\"http://www.w3.org/2000/svg\"><path d=\"M173.898 439.404l-166.4-166.4c-9.997-9.997-9.997-26.206 0-36.204l36.203-36.204c9.997-9.998 26.207-9.998 36.204 0L192 312.69 432.095 72.596c9.997-9.997 26.207-9.997 36.204 0l36.203 36.204c9.997 9.997 9.997 26.206 0 36.204l-294.4 294.401c-9.998 9.997-26.207 9.997-36.204-.001z\"></path></svg>\t\t\t\t\t\t</span>\n\t\t\t\t\t\t\t\t\t\t<span class=\"lk-icon-list-text\">Professionally written content</span>\n\t\t\t\t\t\t\t\t\t</li>\n\t\t\t\t\t\t\t\t<li class=\"lk-icon-list-item\">\n\t\t\t\t\t\t\t\t\t\t\t<span class=\"lk-icon-list-icon\">\n\t\t\t\t\t\t\t<svg aria-hidden=\"true\" class=\"lk-font-icon-svg lk-fas-check\" viewBox=\"0 0 512 512\" xmlns=\"http://www.w3.org/2000/svg\"><path d=\"M173.898 439.404l-166.4-166.4c-9.997-9.997-9.997-26.206 0-36.204l36.203-36.204c9.997-9.998 26.207-9.998 36.204 0L192 312.69 432.095 72.596c9.997-9.997 26.207-9.997 36.204 0l36.203 36.204c9.997 9.997 9.997 26.206 0 36.204l-294.4 294.401c-9.998 9.997-26.207 9.997-36.204-.001z\"></path></svg>\t\t\t\t\t\t</span>\n\t\t\t\t\t\t\t\t\t\t<span class=\"lk-icon-list-text\">SEO-ready and branded to your business</span>\n\t\t\t\t\t\t\t\t\t</li>\n\t\t\t\t\t\t\t\t<li class=\"lk-icon-list-item\">\n\t\t\t\t\t\t\t\t\t\t\t<span class=\"lk-icon-list-icon\">\n\t\t\t\t\t\t\t<svg aria-hidden=\"true\" class=\"lk-font-icon-svg lk-fas-check\" viewBox=\"0 0 512 512\" xmlns=\"http://www.w3.org/2000/svg\"><path d=\"M173.898 439.404l-166.4-166.4c-9.997-9.997-9.997-26.206 0-36.204l36.203-36.204c9.997-9.998 26.207-9.998 36.204 0L192 312.69 432.095 72.596c9.997-9.997 26.207-9.997 36.204 0l36.203 36.204c9.997 9.997 9.997 26.206 0 36.204l-294.4 294.401c-9.998 9.997-26.207 9.997-36.204-.001z\"></path></svg>\t\t\t\t\t\t</span>\n\t\t\t\t\t\t\t\t\t\t<span class=\"lk-icon-list-text\">Professionally written content</span>\n\t\t\t\t\t\t\t\t\t</li>\n\t\t\t\t\t\t</ul>\n\t\t\t\t\t\t</div>\n\t\t\t\t"
+       },
+       {
+        "_uid": "a9f13994-1b45-48e9-a1c0-1f0f0f8e1120",
+        "el_id": "f96ed1a",
+        "widget_type": "text-editor",
+        "css_class": "lk-el lk-el-f96ed1a lk-widget lk-w-text-editor",
+        "attrs": "{\"data-id\":\"f96ed1a\",\"data-element_type\":\"widget\",\"data-e-type\":\"widget\",\"data-widget_type\":\"text-editor.default\"}",
+        "component": "text_editor",
+        "content": "<p data-start=\"1325\" data-end=\"1410\"><strong data-start=\"1325\" data-end=\"1340\">Investment:</strong> $499/month*<br data-start=\"1352\" data-end=\"1355\">Includes hosting, security, and ongoing site support*</p><p data-start=\"1412\" data-end=\"1530\">💬 Let’s build something amazing. <a class=\"lk-decorated-link lk-cursor-pointer\" rel=\"noopener\" data-start=\"1446\" data-end=\"1502\">Schedule your onboarding</a> or call <a style=\"font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, 'Noto Sans', sans-serif, 'Apple Color Emoji', 'Segoe UI Emoji', 'Segoe UI Symbol', 'Noto Color Emoji';\" href=\"tel:936-446-7629\"><strong data-start=\"816\" data-end=\"832\">936-446-7629</strong></a><span style=\"font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, 'Noto Sans', sans-serif, 'Apple Color Emoji', 'Segoe UI Emoji', 'Segoe UI Symbol', 'Noto Color Emoji';\">.</span></p>",
+        "template": "\n\t\t\t\t<div class=\"lk-w-container\">\n\t\t\t\t\t\t\t\t\t{{lk:content}}\t\t\t\t\t\t\t\t</div>\n\t\t\t\t"
+       },
+       {
+        "_uid": "b289aa9d-112f-4706-adc0-20d9cee32bc9",
+        "el_id": "cded5ef",
+        "widget_type": "eael-creative-button",
+        "css_class": "lk-el lk-el-cded5ef lk-widget lk-w-cbtn",
+        "attrs": "{\"data-id\":\"cded5ef\",\"data-element_type\":\"widget\",\"data-e-type\":\"widget\",\"data-widget_type\":\"eael-creative-button.default\"}",
+        "component": "button",
+        "text": "LET'S TALK NOW",
+        "link": "https://lukendigital.hbportal.co/public/rapidwebsite",
+        "template": "\n\t\t\t\t<div class=\"lk-w-container\">\n\t\t\t\t\t        <div class=\"lk-cbtn-wrapper\">\n\n            <a class=\"lk-cbtn lk-cbtn--wave lk-ea-cb-icon-position-\" href=\"{{lk:link}}\" data-text=\"Go!\" rel=\"noopener\">\n            \t    \n                <div class=\"lk-creative-button-inner\">\n\n                    \n                    <span class=\"lk-cretive-button-text\">{{lk:text}}</span>\n\n                                    </div>\n\t                        </a>\n        </div>\n        \t\t\t\t</div>\n\t\t\t\t"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "_uid": "0bf8cd82-ce7b-49f7-a506-ab080da451a0",
+    "component": "container",
+    "tag": "div",
+    "el_id": "8f921bd",
+    "css_class": "lk-el lk-el-8f921bd lk-hidden-desktop lk-hidden-tablet lk-hidden-mobile lk-flex lk-con-boxed lk-con lk-parent",
+    "attrs": "{\"data-id\":\"8f921bd\",\"data-element_type\":\"container\",\"data-e-type\":\"container\",\"data-settings\":\"{\\\"background_background\\\":\\\"classic\\\"}\"}",
+    "wrappers": "[{\"tag\":\"div\",\"class\":\"lk-con-inner\"}]",
+    "body": [
+     {
+      "_uid": "5d14698d-6f78-4d4b-a184-df2a6f62a57a",
+      "component": "container",
+      "tag": "div",
+      "el_id": "ed2ade1",
+      "css_class": "lk-el lk-el-ed2ade1 lk-con-full animated-slow lk-flex lk-con lk-child",
+      "attrs": "{\"data-id\":\"ed2ade1\",\"data-element_type\":\"container\",\"data-e-type\":\"container\",\"data-settings\":\"{\\\"animation\\\":\\\"none\\\"}\"}",
+      "wrappers": "",
+      "body": [
+       {
+        "_uid": "4d555fd1-6cab-4e21-a969-c424485a8dbf",
+        "el_id": "95e685e",
+        "widget_type": "heading",
+        "css_class": "lk-el lk-el-95e685e lk-widget lk-w-heading",
+        "attrs": "{\"data-id\":\"95e685e\",\"data-element_type\":\"widget\",\"data-e-type\":\"widget\",\"data-widget_type\":\"heading.default\"}",
+        "component": "heading",
+        "title": "One day websites  <span class=\"lk-color\">F.A.Q.</span>",
+        "link": "",
+        "template": "\n\t\t\t\t<div class=\"lk-w-container\">\n\t\t\t\t\t<h2 class=\"lk-heading-title lk-size-default\">{{lk:title}}</h2>\t\t\t\t</div>\n\t\t\t\t"
+       },
+       {
+        "_uid": "b2946ee9-2d8b-4759-ab4d-05e81db849de",
+        "el_id": "08f0f10",
+        "widget_type": "eael-adv-accordion",
+        "css_class": "lk-el lk-el-08f0f10 lk-widget__width-initial animated-slow lk-invisible lk-widget lk-w-ea-adv-accordion",
+        "attrs": "{\"data-id\":\"08f0f10\",\"data-element_type\":\"widget\",\"data-e-type\":\"widget\",\"data-settings\":\"{\\\"_animation\\\":\\\"fadeIn\\\"}\",\"data-widget_type\":\"eael-adv-accordion.default\"}",
+        "component": "widget",
+        "html": "\n\t\t\t\t<div class=\"lk-w-container\">\n\t\t\t\t\t            <div class=\"lk-ea-adv-accordion\" id=\"lk-ea-adv-accordion-08f0f10\" data-scroll-on-click=\"no\" data-scroll-speed=\"300\" data-accordion-id=\"08f0f10\" data-accordion-type=\"accordion\" data-toogle-speed=\"300\">\n            <div class=\"lk-ea-accordion-list\">\n\t\t\t\t\t<div id=\"lorem-ipsum-dolor-sit-amet-consectetur-adipiscing-elit\" class=\"lk-tab-title lk-ea-accordion-header\" tabindex=\"0\" data-tab=\"1\" aria-controls=\"lk-tab-content-9371\"><span class=\"lk-ea-accordion-tab-title\">Lorem ipsum dolor sit amet consectetur adipiscing elit?</span><span class=\"lk-ea-advanced-accordion-icon-closed\"><svg aria-hidden=\"true\" class=\"fa-accordion-icon lk-font-icon-svg lk-fas-plus\" viewBox=\"0 0 448 512\" xmlns=\"http://www.w3.org/2000/svg\"><path d=\"M416 208H272V64c0-17.67-14.33-32-32-32h-32c-17.67 0-32 14.33-32 32v144H32c-17.67 0-32 14.33-32 32v32c0 17.67 14.33 32 32 32h144v144c0 17.67 14.33 32 32 32h32c17.67 0 32-14.33 32-32V304h144c17.67 0 32-14.33 32-32v-32c0-17.67-14.33-32-32-32z\"></path></svg></span><span class=\"lk-ea-advanced-accordion-icon-opened\"><svg aria-hidden=\"true\" class=\"fa-accordion-icon lk-font-icon-svg lk-fas-minus\" viewBox=\"0 0 448 512\" xmlns=\"http://www.w3.org/2000/svg\"><path d=\"M416 208H32c-17.67 0-32 14.33-32 32v32c0 17.67 14.33 32 32 32h384c17.67 0 32-14.33 32-32v-32c0-17.67-14.33-32-32-32z\"></path></svg></span></div><div id=\"lk-tab-content-9371\" class=\"lk-ea-accordion-content lk-g-clearfix\" data-tab=\"1\" aria-labelledby=\"lorem-ipsum-dolor-sit-amet-consectetur-adipiscing-elit\">Lorem ipsum dolor sit amet consectetur adipiscing elit. Quisque faucibus ex sapien vitae pellentesque sem placerat. In id cursus mi pretium tellus duis convallis. Tempus leo eu aenean sed diam urna tempor. Pulvinar vivamus fringilla lacus nec metus bibendum egestas. Iaculis massa nisl malesuada lacinia integer nunc posuere. Ut hendrerit semper vel class aptent taciti sociosqu. Ad litora torquent per conubia nostra inceptos himenaeos.</div>\n\t\t\t\t\t</div><div class=\"lk-ea-accordion-list\">\n\t\t\t\t\t<div id=\"lorem-ipsum-dolor-sit-amet-consectetur-adipiscing-elit\" class=\"lk-tab-title lk-ea-accordion-header\" tabindex=\"0\" data-tab=\"2\" aria-controls=\"lk-tab-content-9372\"><span class=\"lk-ea-accordion-tab-title\">Lorem ipsum dolor sit amet consectetur adipiscing elit?</span><span class=\"lk-ea-advanced-accordion-icon-closed\"><svg aria-hidden=\"true\" class=\"fa-accordion-icon lk-font-icon-svg lk-fas-plus\" viewBox=\"0 0 448 512\" xmlns=\"http://www.w3.org/2000/svg\"><path d=\"M416 208H272V64c0-17.67-14.33-32-32-32h-32c-17.67 0-32 14.33-32 32v144H32c-17.67 0-32 14.33-32 32v32c0 17.67 14.33 32 32 32h144v144c0 17.67 14.33 32 32 32h32c17.67 0 32-14.33 32-32V304h144c17.67 0 32-14.33 32-32v-32c0-17.67-14.33-32-32-32z\"></path></svg></span><span class=\"lk-ea-advanced-accordion-icon-opened\"><svg aria-hidden=\"true\" class=\"fa-accordion-icon lk-font-icon-svg lk-fas-minus\" viewBox=\"0 0 448 512\" xmlns=\"http://www.w3.org/2000/svg\"><path d=\"M416 208H32c-17.67 0-32 14.33-32 32v32c0 17.67 14.33 32 32 32h384c17.67 0 32-14.33 32-32v-32c0-17.67-14.33-32-32-32z\"></path></svg></span></div><div id=\"lk-tab-content-9372\" class=\"lk-ea-accordion-content lk-g-clearfix\" data-tab=\"2\" aria-labelledby=\"lorem-ipsum-dolor-sit-amet-consectetur-adipiscing-elit\">Lorem ipsum dolor sit amet consectetur adipiscing elit. Quisque faucibus ex sapien vitae pellentesque sem placerat. In id cursus mi pretium tellus duis convallis. Tempus leo eu aenean sed diam urna tempor. Pulvinar vivamus fringilla lacus nec metus bibendum egestas. Iaculis massa nisl malesuada lacinia integer nunc posuere. Ut hendrerit semper vel class aptent taciti sociosqu. Ad litora torquent per conubia nostra inceptos himenaeos.</div>\n\t\t\t\t\t</div><div class=\"lk-ea-accordion-list\">\n\t\t\t\t\t<div id=\"lorem-ipsum-dolor-sit-amet-consectetur-adipiscing-elit\" class=\"lk-tab-title lk-ea-accordion-header\" tabindex=\"0\" data-tab=\"3\" aria-controls=\"lk-tab-content-9373\"><span class=\"lk-ea-accordion-tab-title\">Lorem ipsum dolor sit amet consectetur adipiscing elit?</span><span class=\"lk-ea-advanced-accordion-icon-closed\"><svg aria-hidden=\"true\" class=\"fa-accordion-icon lk-font-icon-svg lk-fas-plus\" viewBox=\"0 0 448 512\" xmlns=\"http://www.w3.org/2000/svg\"><path d=\"M416 208H272V64c0-17.67-14.33-32-32-32h-32c-17.67 0-32 14.33-32 32v144H32c-17.67 0-32 14.33-32 32v32c0 17.67 14.33 32 32 32h144v144c0 17.67 14.33 32 32 32h32c17.67 0 32-14.33 32-32V304h144c17.67 0 32-14.33 32-32v-32c0-17.67-14.33-32-32-32z\"></path></svg></span><span class=\"lk-ea-advanced-accordion-icon-opened\"><svg aria-hidden=\"true\" class=\"fa-accordion-icon lk-font-icon-svg lk-fas-minus\" viewBox=\"0 0 448 512\" xmlns=\"http://www.w3.org/2000/svg\"><path d=\"M416 208H32c-17.67 0-32 14.33-32 32v32c0 17.67 14.33 32 32 32h384c17.67 0 32-14.33 32-32v-32c0-17.67-14.33-32-32-32z\"></path></svg></span></div><div id=\"lk-tab-content-9373\" class=\"lk-ea-accordion-content lk-g-clearfix\" data-tab=\"3\" aria-labelledby=\"lorem-ipsum-dolor-sit-amet-consectetur-adipiscing-elit\">Lorem ipsum dolor sit amet consectetur adipiscing elit. Quisque faucibus ex sapien vitae pellentesque sem placerat. In id cursus mi pretium tellus duis convallis. Tempus leo eu aenean sed diam urna tempor. Pulvinar vivamus fringilla lacus nec metus bibendum egestas. Iaculis massa nisl malesuada lacinia integer nunc posuere. Ut hendrerit semper vel class aptent taciti sociosqu. Ad litora torquent per conubia nostra inceptos himenaeos.</div>\n\t\t\t\t\t</div><div class=\"lk-ea-accordion-list\">\n\t\t\t\t\t<div id=\"lorem-ipsum-dolor-sit-amet-consectetur-adipiscing-elit\" class=\"lk-tab-title lk-ea-accordion-header\" tabindex=\"0\" data-tab=\"4\" aria-controls=\"lk-tab-content-9374\"><span class=\"lk-ea-accordion-tab-title\">Lorem ipsum dolor sit amet consectetur adipiscing elit?</span><span class=\"lk-ea-advanced-accordion-icon-closed\"><svg aria-hidden=\"true\" class=\"fa-accordion-icon lk-font-icon-svg lk-fas-plus\" viewBox=\"0 0 448 512\" xmlns=\"http://www.w3.org/2000/svg\"><path d=\"M416 208H272V64c0-17.67-14.33-32-32-32h-32c-17.67 0-32 14.33-32 32v144H32c-17.67 0-32 14.33-32 32v32c0 17.67 14.33 32 32 32h144v144c0 17.67 14.33 32 32 32h32c17.67 0 32-14.33 32-32V304h144c17.67 0 32-14.33 32-32v-32c0-17.67-14.33-32-32-32z\"></path></svg></span><span class=\"lk-ea-advanced-accordion-icon-opened\"><svg aria-hidden=\"true\" class=\"fa-accordion-icon lk-font-icon-svg lk-fas-minus\" viewBox=\"0 0 448 512\" xmlns=\"http://www.w3.org/2000/svg\"><path d=\"M416 208H32c-17.67 0-32 14.33-32 32v32c0 17.67 14.33 32 32 32h384c17.67 0 32-14.33 32-32v-32c0-17.67-14.33-32-32-32z\"></path></svg></span></div><div id=\"lk-tab-content-9374\" class=\"lk-ea-accordion-content lk-g-clearfix\" data-tab=\"4\" aria-labelledby=\"lorem-ipsum-dolor-sit-amet-consectetur-adipiscing-elit\">Lorem ipsum dolor sit amet consectetur adipiscing elit. Quisque faucibus ex sapien vitae pellentesque sem placerat. In id cursus mi pretium tellus duis convallis. Tempus leo eu aenean sed diam urna tempor. Pulvinar vivamus fringilla lacus nec metus bibendum egestas. Iaculis massa nisl malesuada lacinia integer nunc posuere. Ut hendrerit semper vel class aptent taciti sociosqu. Ad litora torquent per conubia nostra inceptos himenaeos.</div>\n\t\t\t\t\t</div><div class=\"lk-ea-accordion-list\">\n\t\t\t\t\t<div id=\"lorem-ipsum-dolor-sit-amet-consectetur-adipiscing-elit\" class=\"lk-tab-title lk-ea-accordion-header\" tabindex=\"0\" data-tab=\"5\" aria-controls=\"lk-tab-content-9375\"><span class=\"lk-ea-accordion-tab-title\">Lorem ipsum dolor sit amet consectetur adipiscing elit?</span><span class=\"lk-ea-advanced-accordion-icon-closed\"><svg aria-hidden=\"true\" class=\"fa-accordion-icon lk-font-icon-svg lk-fas-plus\" viewBox=\"0 0 448 512\" xmlns=\"http://www.w3.org/2000/svg\"><path d=\"M416 208H272V64c0-17.67-14.33-32-32-32h-32c-17.67 0-32 14.33-32 32v144H32c-17.67 0-32 14.33-32 32v32c0 17.67 14.33 32 32 32h144v144c0 17.67 14.33 32 32 32h32c17.67 0 32-14.33 32-32V304h144c17.67 0 32-14.33 32-32v-32c0-17.67-14.33-32-32-32z\"></path></svg></span><span class=\"lk-ea-advanced-accordion-icon-opened\"><svg aria-hidden=\"true\" class=\"fa-accordion-icon lk-font-icon-svg lk-fas-minus\" viewBox=\"0 0 448 512\" xmlns=\"http://www.w3.org/2000/svg\"><path d=\"M416 208H32c-17.67 0-32 14.33-32 32v32c0 17.67 14.33 32 32 32h384c17.67 0 32-14.33 32-32v-32c0-17.67-14.33-32-32-32z\"></path></svg></span></div><div id=\"lk-tab-content-9375\" class=\"lk-ea-accordion-content lk-g-clearfix\" data-tab=\"5\" aria-labelledby=\"lorem-ipsum-dolor-sit-amet-consectetur-adipiscing-elit\">Lorem ipsum dolor sit amet consectetur adipiscing elit. Quisque faucibus ex sapien vitae pellentesque sem placerat. In id cursus mi pretium tellus duis convallis. Tempus leo eu aenean sed diam urna tempor. Pulvinar vivamus fringilla lacus nec metus bibendum egestas. Iaculis massa nisl malesuada lacinia integer nunc posuere. Ut hendrerit semper vel class aptent taciti sociosqu. Ad litora torquent per conubia nostra inceptos himenaeos.</div>\n\t\t\t\t\t</div><div class=\"lk-ea-accordion-list\">\n\t\t\t\t\t<div id=\"lorem-ipsum-dolor-sit-amet-consectetur-adipiscing-elit\" class=\"lk-tab-title lk-ea-accordion-header\" tabindex=\"0\" data-tab=\"6\" aria-controls=\"lk-tab-content-9376\"><span class=\"lk-ea-accordion-tab-title\">Lorem ipsum dolor sit amet consectetur adipiscing elit?</span><span class=\"lk-ea-advanced-accordion-icon-closed\"><svg aria-hidden=\"true\" class=\"fa-accordion-icon lk-font-icon-svg lk-fas-plus\" viewBox=\"0 0 448 512\" xmlns=\"http://www.w3.org/2000/svg\"><path d=\"M416 208H272V64c0-17.67-14.33-32-32-32h-32c-17.67 0-32 14.33-32 32v144H32c-17.67 0-32 14.33-32 32v32c0 17.67 14.33 32 32 32h144v144c0 17.67 14.33 32 32 32h32c17.67 0 32-14.33 32-32V304h144c17.67 0 32-14.33 32-32v-32c0-17.67-14.33-32-32-32z\"></path></svg></span><span class=\"lk-ea-advanced-accordion-icon-opened\"><svg aria-hidden=\"true\" class=\"fa-accordion-icon lk-font-icon-svg lk-fas-minus\" viewBox=\"0 0 448 512\" xmlns=\"http://www.w3.org/2000/svg\"><path d=\"M416 208H32c-17.67 0-32 14.33-32 32v32c0 17.67 14.33 32 32 32h384c17.67 0 32-14.33 32-32v-32c0-17.67-14.33-32-32-32z\"></path></svg></span></div><div id=\"lk-tab-content-9376\" class=\"lk-ea-accordion-content lk-g-clearfix\" data-tab=\"6\" aria-labelledby=\"lorem-ipsum-dolor-sit-amet-consectetur-adipiscing-elit\">Lorem ipsum dolor sit amet consectetur adipiscing elit. Quisque faucibus ex sapien vitae pellentesque sem placerat. In id cursus mi pretium tellus duis convallis. Tempus leo eu aenean sed diam urna tempor. Pulvinar vivamus fringilla lacus nec metus bibendum egestas. Iaculis massa nisl malesuada lacinia integer nunc posuere. Ut hendrerit semper vel class aptent taciti sociosqu. Ad litora torquent per conubia nostra inceptos himenaeos.</div>\n\t\t\t\t\t</div><div class=\"lk-ea-accordion-list\">\n\t\t\t\t\t<div id=\"lorem-ipsum-dolor-sit-amet-consectetur-adipiscing-elit\" class=\"lk-tab-title lk-ea-accordion-header\" tabindex=\"0\" data-tab=\"7\" aria-controls=\"lk-tab-content-9377\"><span class=\"lk-ea-accordion-tab-title\">Lorem ipsum dolor sit amet consectetur adipiscing elit?</span><span class=\"lk-ea-advanced-accordion-icon-closed\"><svg aria-hidden=\"true\" class=\"fa-accordion-icon lk-font-icon-svg lk-fas-plus\" viewBox=\"0 0 448 512\" xmlns=\"http://www.w3.org/2000/svg\"><path d=\"M416 208H272V64c0-17.67-14.33-32-32-32h-32c-17.67 0-32 14.33-32 32v144H32c-17.67 0-32 14.33-32 32v32c0 17.67 14.33 32 32 32h144v144c0 17.67 14.33 32 32 32h32c17.67 0 32-14.33 32-32V304h144c17.67 0 32-14.33 32-32v-32c0-17.67-14.33-32-32-32z\"></path></svg></span><span class=\"lk-ea-advanced-accordion-icon-opened\"><svg aria-hidden=\"true\" class=\"fa-accordion-icon lk-font-icon-svg lk-fas-minus\" viewBox=\"0 0 448 512\" xmlns=\"http://www.w3.org/2000/svg\"><path d=\"M416 208H32c-17.67 0-32 14.33-32 32v32c0 17.67 14.33 32 32 32h384c17.67 0 32-14.33 32-32v-32c0-17.67-14.33-32-32-32z\"></path></svg></span></div><div id=\"lk-tab-content-9377\" class=\"lk-ea-accordion-content lk-g-clearfix\" data-tab=\"7\" aria-labelledby=\"lorem-ipsum-dolor-sit-amet-consectetur-adipiscing-elit\">Lorem ipsum dolor sit amet consectetur adipiscing elit. Quisque faucibus ex sapien vitae pellentesque sem placerat. In id cursus mi pretium tellus duis convallis. Tempus leo eu aenean sed diam urna tempor. Pulvinar vivamus fringilla lacus nec metus bibendum egestas. Iaculis massa nisl malesuada lacinia integer nunc posuere. Ut hendrerit semper vel class aptent taciti sociosqu. Ad litora torquent per conubia nostra inceptos himenaeos.</div>\n\t\t\t\t\t</div><div class=\"lk-ea-accordion-list\">\n\t\t\t\t\t<div id=\"lorem-ipsum-dolor-sit-amet-consectetur-adipiscing-elit\" class=\"lk-tab-title lk-ea-accordion-header\" tabindex=\"0\" data-tab=\"8\" aria-controls=\"lk-tab-content-9378\"><span class=\"lk-ea-accordion-tab-title\">Lorem ipsum dolor sit amet consectetur adipiscing elit?</span><span class=\"lk-ea-advanced-accordion-icon-closed\"><svg aria-hidden=\"true\" class=\"fa-accordion-icon lk-font-icon-svg lk-fas-plus\" viewBox=\"0 0 448 512\" xmlns=\"http://www.w3.org/2000/svg\"><path d=\"M416 208H272V64c0-17.67-14.33-32-32-32h-32c-17.67 0-32 14.33-32 32v144H32c-17.67 0-32 14.33-32 32v32c0 17.67 14.33 32 32 32h144v144c0 17.67 14.33 32 32 32h32c17.67 0 32-14.33 32-32V304h144c17.67 0 32-14.33 32-32v-32c0-17.67-14.33-32-32-32z\"></path></svg></span><span class=\"lk-ea-advanced-accordion-icon-opened\"><svg aria-hidden=\"true\" class=\"fa-accordion-icon lk-font-icon-svg lk-fas-minus\" viewBox=\"0 0 448 512\" xmlns=\"http://www.w3.org/2000/svg\"><path d=\"M416 208H32c-17.67 0-32 14.33-32 32v32c0 17.67 14.33 32 32 32h384c17.67 0 32-14.33 32-32v-32c0-17.67-14.33-32-32-32z\"></path></svg></span></div><div id=\"lk-tab-content-9378\" class=\"lk-ea-accordion-content lk-g-clearfix\" data-tab=\"8\" aria-labelledby=\"lorem-ipsum-dolor-sit-amet-consectetur-adipiscing-elit\">Lorem ipsum dolor sit amet consectetur adipiscing elit. Quisque faucibus ex sapien vitae pellentesque sem placerat. In id cursus mi pretium tellus duis convallis. Tempus leo eu aenean sed diam urna tempor. Pulvinar vivamus fringilla lacus nec metus bibendum egestas. Iaculis massa nisl malesuada lacinia integer nunc posuere. Ut hendrerit semper vel class aptent taciti sociosqu. Ad litora torquent per conubia nostra inceptos himenaeos.</div>\n\t\t\t\t\t</div></div>\t\t\t\t</div>\n\t\t\t\t"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "_uid": "e056c802-a405-40b8-af79-a58ef8f4b7c2",
+    "component": "container",
+    "tag": "div",
+    "el_id": "3ca56a7",
+    "css_class": "lk-el lk-el-3ca56a7 lk-hidden-desktop lk-hidden-tablet lk-hidden-mobile lk-flex lk-con-boxed lk-con lk-parent",
+    "attrs": "{\"data-id\":\"3ca56a7\",\"data-element_type\":\"container\",\"data-e-type\":\"container\",\"data-settings\":\"{\\\"background_background\\\":\\\"classic\\\"}\"}",
+    "wrappers": "[{\"tag\":\"div\",\"class\":\"lk-con-inner\"}]",
+    "body": [
+     {
+      "_uid": "369a2e54-d6b1-48f7-aecd-d1fa265ffbbe",
+      "component": "container",
+      "tag": "div",
+      "el_id": "422b1d6",
+      "css_class": "lk-el lk-el-422b1d6 lk-con-full lk-flex lk-invisible lk-con lk-child",
+      "attrs": "{\"data-id\":\"422b1d6\",\"data-element_type\":\"container\",\"data-e-type\":\"container\",\"data-settings\":\"{\\\"animation\\\":\\\"fadeInLeft\\\"}\"}",
+      "wrappers": "",
+      "body": [
+       {
+        "_uid": "e5da1bd4-033a-4f5f-a9f9-e3894b6e07d9",
+        "el_id": "a6b19c0",
+        "widget_type": "heading",
+        "css_class": "lk-el lk-el-a6b19c0 lk-widget lk-w-heading",
+        "attrs": "{\"data-id\":\"a6b19c0\",\"data-element_type\":\"widget\",\"data-e-type\":\"widget\",\"data-widget_type\":\"heading.default\"}",
+        "component": "heading",
+        "title": "How is a one day website project  <span class=\"lk-color\"> different?</span>",
+        "link": "",
+        "template": "\n\t\t\t\t<div class=\"lk-w-container\">\n\t\t\t\t\t<h2 class=\"lk-heading-title lk-size-default\">{{lk:title}}</h2>\t\t\t\t</div>\n\t\t\t\t"
+       },
+       {
+        "_uid": "881d1384-ad31-4209-a798-339ffa1674a6",
+        "el_id": "a4e4326",
+        "widget_type": "text-editor",
+        "css_class": "lk-el lk-el-a4e4326 lk-widget__width-initial lk-widget lk-w-text-editor",
+        "attrs": "{\"data-id\":\"a4e4326\",\"data-element_type\":\"widget\",\"data-e-type\":\"widget\",\"data-widget_type\":\"text-editor.default\"}",
+        "component": "text_editor",
+        "content": "<p>You get access to an experienced design team for one whole day (or more if you need it), no emails, no other clients, no distractions and complete focus on you and your website. With immediate feedback, instant revisions and time to focus on just your project we never lose sight of your goals.</p><p>We help you get ready for your intensive design day with comprehensive, guided prep work and a kick-off strategy call to make sure you completely understand your website goals and your story.</p><p>Our content planning process helps you craft your message without getting stuck and ensures we are ready to focus on the design during your one-day website intensive.</p>",
+        "template": "\n\t\t\t\t<div class=\"lk-w-container\">\n\t\t\t\t\t\t\t\t\t{{lk:content}}\t\t\t\t\t\t\t\t</div>\n\t\t\t\t"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "_uid": "c6ceede3-5530-463c-a86f-5264a0d3cdf8",
+    "component": "container",
+    "tag": "div",
+    "el_id": "8021572",
+    "css_class": "lk-el lk-el-8021572 lk-hidden-tablet lk-hidden-desktop lk-hidden-mobile lk-flex lk-con-boxed lk-con lk-parent",
+    "attrs": "{\"data-id\":\"8021572\",\"data-element_type\":\"container\",\"data-e-type\":\"container\"}",
+    "wrappers": "[{\"tag\":\"div\",\"class\":\"lk-con-inner\"}]",
+    "body": [
+     {
+      "_uid": "a9558173-e35a-4690-ac23-f6e8d240dd00",
+      "el_id": "2c127ca",
+      "widget_type": "icon-list",
+      "css_class": "lk-el lk-el-2c127ca lk-align-center lk-icon-list--layout-traditional lk-list-item-link-full_width lk-widget lk-w-icon-list",
+      "attrs": "{\"data-id\":\"2c127ca\",\"data-element_type\":\"widget\",\"data-e-type\":\"widget\",\"data-widget_type\":\"icon-list.default\"}",
+      "component": "widget",
+      "html": "\n\t\t\t\t<div class=\"lk-w-container\">\n\t\t\t\t\t\t\t<ul class=\"lk-icon-list-items\">\n\t\t\t\t\t\t\t<li class=\"lk-icon-list-item\">\n\t\t\t\t\t\t\t\t\t\t\t<span class=\"lk-icon-list-icon\">\n\t\t\t\t\t\t\t<svg aria-hidden=\"true\" class=\"lk-font-icon-svg lk-fas-dot-circle\" viewBox=\"0 0 512 512\" xmlns=\"http://www.w3.org/2000/svg\"><path d=\"M256 8C119.033 8 8 119.033 8 256s111.033 248 248 248 248-111.033 248-248S392.967 8 256 8zm80 248c0 44.112-35.888 80-80 80s-80-35.888-80-80 35.888-80 80-80 80 35.888 80 80z\"></path></svg>\t\t\t\t\t\t</span>\n\t\t\t\t\t\t\t\t\t\t<span class=\"lk-icon-list-text\">Make your website profitable</span>\n\t\t\t\t\t\t\t\t\t</li>\n\t\t\t\t\t\t</ul>\n\t\t\t\t\t\t</div>\n\t\t\t\t"
+     },
+     {
+      "_uid": "d178fdcc-8134-4edc-a13e-fea66a0ba15f",
+      "el_id": "7b3274e",
+      "widget_type": "heading",
+      "css_class": "lk-el lk-el-7b3274e lk-invisible lk-widget lk-w-heading",
+      "attrs": "{\"data-id\":\"7b3274e\",\"data-element_type\":\"widget\",\"data-e-type\":\"widget\",\"data-settings\":\"{\\\"_animation\\\":\\\"fadeIn\\\"}\",\"data-widget_type\":\"heading.default\"}",
+      "component": "heading",
+      "title": "Take a peek our recent  <span class=\"lk-color\">website launches</span>",
+      "link": "",
+      "template": "\n\t\t\t\t<div class=\"lk-w-container\">\n\t\t\t\t\t<h2 class=\"lk-heading-title lk-size-default\">{{lk:title}}</h2>\t\t\t\t</div>\n\t\t\t\t"
+     },
+     {
+      "_uid": "90b74425-2d78-4aeb-ad19-82ef98d51b7c",
+      "component": "container",
+      "tag": "div",
+      "el_id": "a62b07d",
+      "css_class": "lk-el lk-el-a62b07d lk-con-full lk-flex lk-con lk-child",
+      "attrs": "{\"data-id\":\"a62b07d\",\"data-element_type\":\"container\",\"data-e-type\":\"container\"}",
+      "wrappers": "",
+      "body": [
+       {
+        "_uid": "16cac1f7-17c1-4a53-ae17-b9f35b55f45f",
+        "component": "container",
+        "tag": "div",
+        "el_id": "d43299e",
+        "css_class": "lk-el lk-el-d43299e lk-con-full lk-flex lk-invisible lk-con lk-child",
+        "attrs": "{\"data-id\":\"d43299e\",\"data-element_type\":\"container\",\"data-e-type\":\"container\",\"data-settings\":\"{\\\"background_background\\\":\\\"classic\\\",\\\"animation\\\":\\\"fadeInRight\\\"}\"}",
+        "wrappers": "",
+        "body": [
+         {
+          "_uid": "6ef988d7-a984-44dc-a874-0b9a635b8ed3",
+          "component": "container",
+          "tag": "div",
+          "el_id": "f030830",
+          "css_class": "lk-el lk-el-f030830 lk-con-full lk-flex lk-con lk-child",
+          "attrs": "{\"data-id\":\"f030830\",\"data-element_type\":\"container\",\"data-e-type\":\"container\",\"data-settings\":\"{\\\"background_background\\\":\\\"classic\\\"}\"}",
+          "wrappers": "",
+          "body": [
+           {
+            "_uid": "ff57bc65-d689-434d-ab74-00efa5120dbc",
+            "el_id": "7e3113f",
+            "widget_type": "image",
+            "css_class": "lk-el lk-el-7e3113f lk-widget lk-w-image",
+            "attrs": "{\"data-id\":\"7e3113f\",\"data-element_type\":\"widget\",\"data-e-type\":\"widget\",\"data-widget_type\":\"image.default\"}",
+            "component": "image",
+            "image": {
+             "filename": "/wp-content/uploads/2023/01/Home-3-Audit-Image.png.webp",
+             "alt": "Luken Digital - Digital Marketing",
+             "fieldtype": "asset"
+            },
+            "image_original": "/wp-content/uploads/2023/01/Home-3-Audit-Image.png.webp",
+            "alt": "Luken Digital - Digital Marketing",
+            "link": "",
+            "template": "\n\t\t\t\t<div class=\"lk-w-container\">\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t<img decoding=\"async\" width=\"800\" height=\"479\" src=\"{{lk:image}}\" class=\"lk-wp-attachment-large lk-wp-size-large lk-wp-image-6205\" alt=\"{{lk:alt}}\" srcset=\"/wp-content/uploads/2023/01/Home-3-Audit-Image.png.webp 1005w, /wp-content/uploads/2023/01/Home-3-Audit-Image-300x180.png.webp 300w, /wp-content/uploads/2023/01/Home-3-Audit-Image-768x460.png.webp 768w\" sizes=\"(max-width: 800px) 100vw, 800px\">\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t</div>\n\t\t\t\t"
+           },
+           {
+            "_uid": "145332da-6672-4fa1-a059-e853778bcb2b",
+            "el_id": "aa4defe",
+            "widget_type": "heading",
+            "css_class": "lk-el lk-el-aa4defe lk-widget lk-w-heading",
+            "attrs": "{\"data-id\":\"aa4defe\",\"data-element_type\":\"widget\",\"data-e-type\":\"widget\",\"data-widget_type\":\"heading.default\"}",
+            "component": "heading",
+            "title": "PORTFOLIO 1",
+            "link": "",
+            "template": "\n\t\t\t\t<div class=\"lk-w-container\">\n\t\t\t\t\t<h4 class=\"lk-heading-title lk-size-default\">{{lk:title}}</h4>\t\t\t\t</div>\n\t\t\t\t"
+           },
+           {
+            "_uid": "49116a98-4985-4a87-a882-83c9cdf55a58",
+            "el_id": "b440a10",
+            "widget_type": "text-editor",
+            "css_class": "lk-el lk-el-b440a10 lk-widget lk-w-text-editor",
+            "attrs": "{\"data-id\":\"b440a10\",\"data-element_type\":\"widget\",\"data-e-type\":\"widget\",\"data-widget_type\":\"text-editor.default\"}",
+            "component": "text_editor",
+            "content": "<p>Lorem ipsum dolor sit amet consectetur adipiscing eli pellentesque sem placerat</p>",
+            "template": "\n\t\t\t\t<div class=\"lk-w-container\">\n\t\t\t\t\t\t\t\t\t{{lk:content}}\t\t\t\t\t\t\t\t</div>\n\t\t\t\t"
+           }
+          ]
+         },
+         {
+          "_uid": "2d18aa50-9dff-477a-a32b-414c05ad2041",
+          "component": "container",
+          "tag": "div",
+          "el_id": "efaa01a",
+          "css_class": "lk-el lk-el-efaa01a lk-con-full lk-flex lk-con lk-child",
+          "attrs": "{\"data-id\":\"efaa01a\",\"data-element_type\":\"container\",\"data-e-type\":\"container\",\"data-settings\":\"{\\\"background_background\\\":\\\"classic\\\"}\"}",
+          "wrappers": "",
+          "body": [
+           {
+            "_uid": "b9fd0a00-82aa-4ed6-a467-ba3877ef2c1e",
+            "el_id": "74caa72",
+            "widget_type": "image",
+            "css_class": "lk-el lk-el-74caa72 lk-widget lk-w-image",
+            "attrs": "{\"data-id\":\"74caa72\",\"data-element_type\":\"widget\",\"data-e-type\":\"widget\",\"data-widget_type\":\"image.default\"}",
+            "component": "image",
+            "image": {
+             "filename": "/wp-content/uploads/2023/01/Home-3-Audit-Image.png.webp",
+             "alt": "Luken Digital - Digital Marketing",
+             "fieldtype": "asset"
+            },
+            "image_original": "/wp-content/uploads/2023/01/Home-3-Audit-Image.png.webp",
+            "alt": "Luken Digital - Digital Marketing",
+            "link": "",
+            "template": "\n\t\t\t\t<div class=\"lk-w-container\">\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t<img decoding=\"async\" width=\"800\" height=\"479\" src=\"{{lk:image}}\" class=\"lk-wp-attachment-large lk-wp-size-large lk-wp-image-6205\" alt=\"{{lk:alt}}\" srcset=\"/wp-content/uploads/2023/01/Home-3-Audit-Image.png.webp 1005w, /wp-content/uploads/2023/01/Home-3-Audit-Image-300x180.png.webp 300w, /wp-content/uploads/2023/01/Home-3-Audit-Image-768x460.png.webp 768w\" sizes=\"(max-width: 800px) 100vw, 800px\">\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t</div>\n\t\t\t\t"
+           },
+           {
+            "_uid": "077a48a5-e905-475f-a6f8-15d36310e3fa",
+            "el_id": "d626009",
+            "widget_type": "heading",
+            "css_class": "lk-el lk-el-d626009 lk-widget lk-w-heading",
+            "attrs": "{\"data-id\":\"d626009\",\"data-element_type\":\"widget\",\"data-e-type\":\"widget\",\"data-widget_type\":\"heading.default\"}",
+            "component": "heading",
+            "title": "PORTFOLIO 1",
+            "link": "",
+            "template": "\n\t\t\t\t<div class=\"lk-w-container\">\n\t\t\t\t\t<h4 class=\"lk-heading-title lk-size-default\">{{lk:title}}</h4>\t\t\t\t</div>\n\t\t\t\t"
+           },
+           {
+            "_uid": "b7d2f756-3b08-4e8f-a363-81a985ddc2ce",
+            "el_id": "6797a78",
+            "widget_type": "text-editor",
+            "css_class": "lk-el lk-el-6797a78 lk-widget lk-w-text-editor",
+            "attrs": "{\"data-id\":\"6797a78\",\"data-element_type\":\"widget\",\"data-e-type\":\"widget\",\"data-widget_type\":\"text-editor.default\"}",
+            "component": "text_editor",
+            "content": "<p>Lorem ipsum dolor sit amet consectetur adipiscing eli pellentesque sem placerat</p>",
+            "template": "\n\t\t\t\t<div class=\"lk-w-container\">\n\t\t\t\t\t\t\t\t\t{{lk:content}}\t\t\t\t\t\t\t\t</div>\n\t\t\t\t"
+           }
+          ]
+         },
+         {
+          "_uid": "bc8ada47-9fba-462b-a021-d24609a59f02",
+          "component": "container",
+          "tag": "div",
+          "el_id": "41ecfe9",
+          "css_class": "lk-el lk-el-41ecfe9 lk-con-full lk-flex lk-con lk-child",
+          "attrs": "{\"data-id\":\"41ecfe9\",\"data-element_type\":\"container\",\"data-e-type\":\"container\",\"data-settings\":\"{\\\"background_background\\\":\\\"classic\\\"}\"}",
+          "wrappers": "",
+          "body": [
+           {
+            "_uid": "9c5bfe09-900e-4dd3-a3a9-a45d50763636",
+            "el_id": "e49b599",
+            "widget_type": "image",
+            "css_class": "lk-el lk-el-e49b599 lk-widget lk-w-image",
+            "attrs": "{\"data-id\":\"e49b599\",\"data-element_type\":\"widget\",\"data-e-type\":\"widget\",\"data-widget_type\":\"image.default\"}",
+            "component": "image",
+            "image": {
+             "filename": "/wp-content/uploads/2023/01/Home-3-Audit-Image.png.webp",
+             "alt": "Luken Digital - Digital Marketing",
+             "fieldtype": "asset"
+            },
+            "image_original": "/wp-content/uploads/2023/01/Home-3-Audit-Image.png.webp",
+            "alt": "Luken Digital - Digital Marketing",
+            "link": "",
+            "template": "\n\t\t\t\t<div class=\"lk-w-container\">\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t<img decoding=\"async\" width=\"800\" height=\"479\" src=\"{{lk:image}}\" class=\"lk-wp-attachment-large lk-wp-size-large lk-wp-image-6205\" alt=\"{{lk:alt}}\" srcset=\"/wp-content/uploads/2023/01/Home-3-Audit-Image.png.webp 1005w, /wp-content/uploads/2023/01/Home-3-Audit-Image-300x180.png.webp 300w, /wp-content/uploads/2023/01/Home-3-Audit-Image-768x460.png.webp 768w\" sizes=\"(max-width: 800px) 100vw, 800px\">\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t</div>\n\t\t\t\t"
+           },
+           {
+            "_uid": "fda685ab-f214-4a1c-a401-4f244fc9ab99",
+            "el_id": "f63652a",
+            "widget_type": "heading",
+            "css_class": "lk-el lk-el-f63652a lk-widget lk-w-heading",
+            "attrs": "{\"data-id\":\"f63652a\",\"data-element_type\":\"widget\",\"data-e-type\":\"widget\",\"data-widget_type\":\"heading.default\"}",
+            "component": "heading",
+            "title": "PORTFOLIO 1",
+            "link": "",
+            "template": "\n\t\t\t\t<div class=\"lk-w-container\">\n\t\t\t\t\t<h4 class=\"lk-heading-title lk-size-default\">{{lk:title}}</h4>\t\t\t\t</div>\n\t\t\t\t"
+           },
+           {
+            "_uid": "c9345140-c167-4cd6-a7aa-e3a90df5c1dc",
+            "el_id": "47fe8ca",
+            "widget_type": "text-editor",
+            "css_class": "lk-el lk-el-47fe8ca lk-widget lk-w-text-editor",
+            "attrs": "{\"data-id\":\"47fe8ca\",\"data-element_type\":\"widget\",\"data-e-type\":\"widget\",\"data-widget_type\":\"text-editor.default\"}",
+            "component": "text_editor",
+            "content": "<p>Lorem ipsum dolor sit amet consectetur adipiscing eli pellentesque sem placerat</p>",
+            "template": "\n\t\t\t\t<div class=\"lk-w-container\">\n\t\t\t\t\t\t\t\t\t{{lk:content}}\t\t\t\t\t\t\t\t</div>\n\t\t\t\t"
+           }
+          ]
+         },
+         {
+          "_uid": "937e5e30-e564-4c8a-aeb7-e767a021aa09",
+          "component": "container",
+          "tag": "div",
+          "el_id": "adc8f26",
+          "css_class": "lk-el lk-el-adc8f26 lk-con-full lk-flex lk-con lk-child",
+          "attrs": "{\"data-id\":\"adc8f26\",\"data-element_type\":\"container\",\"data-e-type\":\"container\",\"data-settings\":\"{\\\"background_background\\\":\\\"classic\\\"}\"}",
+          "wrappers": "",
+          "body": [
+           {
+            "_uid": "ae318abe-1670-45f8-a5cd-153cef00c05e",
+            "el_id": "0d8a2af",
+            "widget_type": "image",
+            "css_class": "lk-el lk-el-0d8a2af lk-widget lk-w-image",
+            "attrs": "{\"data-id\":\"0d8a2af\",\"data-element_type\":\"widget\",\"data-e-type\":\"widget\",\"data-widget_type\":\"image.default\"}",
+            "component": "image",
+            "image": {
+             "filename": "/wp-content/uploads/2023/01/Home-3-Audit-Image.png.webp",
+             "alt": "Luken Digital - Digital Marketing",
+             "fieldtype": "asset"
+            },
+            "image_original": "/wp-content/uploads/2023/01/Home-3-Audit-Image.png.webp",
+            "alt": "Luken Digital - Digital Marketing",
+            "link": "",
+            "template": "\n\t\t\t\t<div class=\"lk-w-container\">\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t<img decoding=\"async\" width=\"800\" height=\"479\" src=\"{{lk:image}}\" class=\"lk-wp-attachment-large lk-wp-size-large lk-wp-image-6205\" alt=\"{{lk:alt}}\" srcset=\"/wp-content/uploads/2023/01/Home-3-Audit-Image.png.webp 1005w, /wp-content/uploads/2023/01/Home-3-Audit-Image-300x180.png.webp 300w, /wp-content/uploads/2023/01/Home-3-Audit-Image-768x460.png.webp 768w\" sizes=\"(max-width: 800px) 100vw, 800px\">\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t</div>\n\t\t\t\t"
+           },
+           {
+            "_uid": "25cba3a3-8058-4c9c-aca5-38179c34a036",
+            "el_id": "2341330",
+            "widget_type": "heading",
+            "css_class": "lk-el lk-el-2341330 lk-widget lk-w-heading",
+            "attrs": "{\"data-id\":\"2341330\",\"data-element_type\":\"widget\",\"data-e-type\":\"widget\",\"data-widget_type\":\"heading.default\"}",
+            "component": "heading",
+            "title": "PORTFOLIO 1",
+            "link": "",
+            "template": "\n\t\t\t\t<div class=\"lk-w-container\">\n\t\t\t\t\t<h4 class=\"lk-heading-title lk-size-default\">{{lk:title}}</h4>\t\t\t\t</div>\n\t\t\t\t"
+           },
+           {
+            "_uid": "f45bc47d-ca09-47b3-aa2b-22c7e44c57be",
+            "el_id": "b5a4973",
+            "widget_type": "text-editor",
+            "css_class": "lk-el lk-el-b5a4973 lk-widget lk-w-text-editor",
+            "attrs": "{\"data-id\":\"b5a4973\",\"data-element_type\":\"widget\",\"data-e-type\":\"widget\",\"data-widget_type\":\"text-editor.default\"}",
+            "component": "text_editor",
+            "content": "<p>Lorem ipsum dolor sit amet consectetur adipiscing eli pellentesque sem placerat</p>",
+            "template": "\n\t\t\t\t<div class=\"lk-w-container\">\n\t\t\t\t\t\t\t\t\t{{lk:content}}\t\t\t\t\t\t\t\t</div>\n\t\t\t\t"
+           }
+          ]
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "_uid": "7398ffd4-f348-4c45-a85c-450042e6f42d",
+      "component": "container",
+      "tag": "div",
+      "el_id": "c2620d8",
+      "css_class": "lk-el lk-el-c2620d8 lk-con-full lk-flex lk-con lk-child",
+      "attrs": "{\"data-id\":\"c2620d8\",\"data-element_type\":\"container\",\"data-e-type\":\"container\"}",
+      "wrappers": "",
+      "body": [
+       {
+        "_uid": "1e72b722-804f-4c63-accf-24d0fed6e439",
+        "component": "container",
+        "tag": "div",
+        "el_id": "abb321b",
+        "css_class": "lk-el lk-el-abb321b lk-con-full lk-flex lk-invisible lk-con lk-child",
+        "attrs": "{\"data-id\":\"abb321b\",\"data-element_type\":\"container\",\"data-e-type\":\"container\",\"data-settings\":\"{\\\"background_background\\\":\\\"classic\\\",\\\"animation\\\":\\\"fadeInLeft\\\"}\"}",
+        "wrappers": "",
+        "body": [
+         {
+          "_uid": "4dd3e4f2-f253-4b29-a13c-0a978b2e8282",
+          "component": "container",
+          "tag": "div",
+          "el_id": "7ddb0e2",
+          "css_class": "lk-el lk-el-7ddb0e2 lk-con-full lk-flex lk-con lk-child",
+          "attrs": "{\"data-id\":\"7ddb0e2\",\"data-element_type\":\"container\",\"data-e-type\":\"container\",\"data-settings\":\"{\\\"background_background\\\":\\\"classic\\\"}\"}",
+          "wrappers": "",
+          "body": [
+           {
+            "_uid": "2d3186aa-9cc3-40d3-afc4-623ed33eb066",
+            "el_id": "f88ad1c",
+            "widget_type": "image",
+            "css_class": "lk-el lk-el-f88ad1c lk-widget lk-w-image",
+            "attrs": "{\"data-id\":\"f88ad1c\",\"data-element_type\":\"widget\",\"data-e-type\":\"widget\",\"data-widget_type\":\"image.default\"}",
+            "component": "image",
+            "image": {
+             "filename": "/wp-content/uploads/2023/01/Home-3-Audit-Image.png.webp",
+             "alt": "Luken Digital - Digital Marketing",
+             "fieldtype": "asset"
+            },
+            "image_original": "/wp-content/uploads/2023/01/Home-3-Audit-Image.png.webp",
+            "alt": "Luken Digital - Digital Marketing",
+            "link": "",
+            "template": "\n\t\t\t\t<div class=\"lk-w-container\">\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t<img decoding=\"async\" width=\"800\" height=\"479\" src=\"{{lk:image}}\" class=\"lk-wp-attachment-large lk-wp-size-large lk-wp-image-6205\" alt=\"{{lk:alt}}\" srcset=\"/wp-content/uploads/2023/01/Home-3-Audit-Image.png.webp 1005w, /wp-content/uploads/2023/01/Home-3-Audit-Image-300x180.png.webp 300w, /wp-content/uploads/2023/01/Home-3-Audit-Image-768x460.png.webp 768w\" sizes=\"(max-width: 800px) 100vw, 800px\">\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t</div>\n\t\t\t\t"
+           },
+           {
+            "_uid": "5f4b878a-8b70-4b51-a9d7-a4da1882f0d7",
+            "el_id": "b78cc8b",
+            "widget_type": "heading",
+            "css_class": "lk-el lk-el-b78cc8b lk-widget lk-w-heading",
+            "attrs": "{\"data-id\":\"b78cc8b\",\"data-element_type\":\"widget\",\"data-e-type\":\"widget\",\"data-widget_type\":\"heading.default\"}",
+            "component": "heading",
+            "title": "PORTFOLIO 1",
+            "link": "",
+            "template": "\n\t\t\t\t<div class=\"lk-w-container\">\n\t\t\t\t\t<h4 class=\"lk-heading-title lk-size-default\">{{lk:title}}</h4>\t\t\t\t</div>\n\t\t\t\t"
+           },
+           {
+            "_uid": "e9ccb557-be6d-43bf-a935-ae428057f961",
+            "el_id": "e7e1215",
+            "widget_type": "text-editor",
+            "css_class": "lk-el lk-el-e7e1215 lk-widget lk-w-text-editor",
+            "attrs": "{\"data-id\":\"e7e1215\",\"data-element_type\":\"widget\",\"data-e-type\":\"widget\",\"data-widget_type\":\"text-editor.default\"}",
+            "component": "text_editor",
+            "content": "<p>Lorem ipsum dolor sit amet consectetur adipiscing eli pellentesque sem placerat</p>",
+            "template": "\n\t\t\t\t<div class=\"lk-w-container\">\n\t\t\t\t\t\t\t\t\t{{lk:content}}\t\t\t\t\t\t\t\t</div>\n\t\t\t\t"
+           }
+          ]
+         },
+         {
+          "_uid": "f13a6347-fea3-4eb9-aa0b-a9c5c027c815",
+          "component": "container",
+          "tag": "div",
+          "el_id": "c9ed653",
+          "css_class": "lk-el lk-el-c9ed653 lk-con-full lk-flex lk-con lk-child",
+          "attrs": "{\"data-id\":\"c9ed653\",\"data-element_type\":\"container\",\"data-e-type\":\"container\",\"data-settings\":\"{\\\"background_background\\\":\\\"classic\\\"}\"}",
+          "wrappers": "",
+          "body": [
+           {
+            "_uid": "5bd67c3e-dee4-4519-a866-0be68e576799",
+            "el_id": "ac2d110",
+            "widget_type": "image",
+            "css_class": "lk-el lk-el-ac2d110 lk-widget lk-w-image",
+            "attrs": "{\"data-id\":\"ac2d110\",\"data-element_type\":\"widget\",\"data-e-type\":\"widget\",\"data-widget_type\":\"image.default\"}",
+            "component": "image",
+            "image": {
+             "filename": "/wp-content/uploads/2023/01/Home-3-Audit-Image.png.webp",
+             "alt": "Luken Digital - Digital Marketing",
+             "fieldtype": "asset"
+            },
+            "image_original": "/wp-content/uploads/2023/01/Home-3-Audit-Image.png.webp",
+            "alt": "Luken Digital - Digital Marketing",
+            "link": "",
+            "template": "\n\t\t\t\t<div class=\"lk-w-container\">\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t<img decoding=\"async\" width=\"800\" height=\"479\" src=\"{{lk:image}}\" class=\"lk-wp-attachment-large lk-wp-size-large lk-wp-image-6205\" alt=\"{{lk:alt}}\" srcset=\"/wp-content/uploads/2023/01/Home-3-Audit-Image.png.webp 1005w, /wp-content/uploads/2023/01/Home-3-Audit-Image-300x180.png.webp 300w, /wp-content/uploads/2023/01/Home-3-Audit-Image-768x460.png.webp 768w\" sizes=\"(max-width: 800px) 100vw, 800px\">\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t</div>\n\t\t\t\t"
+           },
+           {
+            "_uid": "6b01271a-b373-4308-a064-977b861b7761",
+            "el_id": "c266fd4",
+            "widget_type": "heading",
+            "css_class": "lk-el lk-el-c266fd4 lk-widget lk-w-heading",
+            "attrs": "{\"data-id\":\"c266fd4\",\"data-element_type\":\"widget\",\"data-e-type\":\"widget\",\"data-widget_type\":\"heading.default\"}",
+            "component": "heading",
+            "title": "PORTFOLIO 1",
+            "link": "",
+            "template": "\n\t\t\t\t<div class=\"lk-w-container\">\n\t\t\t\t\t<h4 class=\"lk-heading-title lk-size-default\">{{lk:title}}</h4>\t\t\t\t</div>\n\t\t\t\t"
+           },
+           {
+            "_uid": "8453b5ee-b129-4117-ad52-5d848dd1a2bc",
+            "el_id": "2a026a8",
+            "widget_type": "text-editor",
+            "css_class": "lk-el lk-el-2a026a8 lk-widget lk-w-text-editor",
+            "attrs": "{\"data-id\":\"2a026a8\",\"data-element_type\":\"widget\",\"data-e-type\":\"widget\",\"data-widget_type\":\"text-editor.default\"}",
+            "component": "text_editor",
+            "content": "<p>Lorem ipsum dolor sit amet consectetur adipiscing eli pellentesque sem placerat</p>",
+            "template": "\n\t\t\t\t<div class=\"lk-w-container\">\n\t\t\t\t\t\t\t\t\t{{lk:content}}\t\t\t\t\t\t\t\t</div>\n\t\t\t\t"
+           }
+          ]
+         },
+         {
+          "_uid": "783b9a6d-fbba-40c2-ab2a-84a0889b0e08",
+          "component": "container",
+          "tag": "div",
+          "el_id": "68735b0",
+          "css_class": "lk-el lk-el-68735b0 lk-con-full lk-flex lk-con lk-child",
+          "attrs": "{\"data-id\":\"68735b0\",\"data-element_type\":\"container\",\"data-e-type\":\"container\",\"data-settings\":\"{\\\"background_background\\\":\\\"classic\\\"}\"}",
+          "wrappers": "",
+          "body": [
+           {
+            "_uid": "c388483e-d1e0-48d8-ab01-6aa0c0336fb1",
+            "el_id": "7681d86",
+            "widget_type": "image",
+            "css_class": "lk-el lk-el-7681d86 lk-widget lk-w-image",
+            "attrs": "{\"data-id\":\"7681d86\",\"data-element_type\":\"widget\",\"data-e-type\":\"widget\",\"data-widget_type\":\"image.default\"}",
+            "component": "image",
+            "image": {
+             "filename": "/wp-content/uploads/2023/01/Home-3-Audit-Image.png.webp",
+             "alt": "Luken Digital - Digital Marketing",
+             "fieldtype": "asset"
+            },
+            "image_original": "/wp-content/uploads/2023/01/Home-3-Audit-Image.png.webp",
+            "alt": "Luken Digital - Digital Marketing",
+            "link": "",
+            "template": "\n\t\t\t\t<div class=\"lk-w-container\">\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t<img decoding=\"async\" width=\"800\" height=\"479\" src=\"{{lk:image}}\" class=\"lk-wp-attachment-large lk-wp-size-large lk-wp-image-6205\" alt=\"{{lk:alt}}\" srcset=\"/wp-content/uploads/2023/01/Home-3-Audit-Image.png.webp 1005w, /wp-content/uploads/2023/01/Home-3-Audit-Image-300x180.png.webp 300w, /wp-content/uploads/2023/01/Home-3-Audit-Image-768x460.png.webp 768w\" sizes=\"(max-width: 800px) 100vw, 800px\">\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t</div>\n\t\t\t\t"
+           },
+           {
+            "_uid": "a1c530be-27a3-417b-a341-b778c6316342",
+            "el_id": "258e447",
+            "widget_type": "heading",
+            "css_class": "lk-el lk-el-258e447 lk-widget lk-w-heading",
+            "attrs": "{\"data-id\":\"258e447\",\"data-element_type\":\"widget\",\"data-e-type\":\"widget\",\"data-widget_type\":\"heading.default\"}",
+            "component": "heading",
+            "title": "PORTFOLIO 1",
+            "link": "",
+            "template": "\n\t\t\t\t<div class=\"lk-w-container\">\n\t\t\t\t\t<h4 class=\"lk-heading-title lk-size-default\">{{lk:title}}</h4>\t\t\t\t</div>\n\t\t\t\t"
+           },
+           {
+            "_uid": "1fa1755f-1125-4534-ac52-99708787308c",
+            "el_id": "b49799c",
+            "widget_type": "text-editor",
+            "css_class": "lk-el lk-el-b49799c lk-widget lk-w-text-editor",
+            "attrs": "{\"data-id\":\"b49799c\",\"data-element_type\":\"widget\",\"data-e-type\":\"widget\",\"data-widget_type\":\"text-editor.default\"}",
+            "component": "text_editor",
+            "content": "<p>Lorem ipsum dolor sit amet consectetur adipiscing eli pellentesque sem placerat</p>",
+            "template": "\n\t\t\t\t<div class=\"lk-w-container\">\n\t\t\t\t\t\t\t\t\t{{lk:content}}\t\t\t\t\t\t\t\t</div>\n\t\t\t\t"
+           }
+          ]
+         },
+         {
+          "_uid": "392e3f3a-8463-49dc-a38f-5537436f485d",
+          "component": "container",
+          "tag": "div",
+          "el_id": "978d840",
+          "css_class": "lk-el lk-el-978d840 lk-con-full lk-flex lk-con lk-child",
+          "attrs": "{\"data-id\":\"978d840\",\"data-element_type\":\"container\",\"data-e-type\":\"container\",\"data-settings\":\"{\\\"background_background\\\":\\\"classic\\\"}\"}",
+          "wrappers": "",
+          "body": [
+           {
+            "_uid": "9eecbf04-2a95-41c6-acf5-080a89f68797",
+            "el_id": "acdc1b1",
+            "widget_type": "image",
+            "css_class": "lk-el lk-el-acdc1b1 lk-widget lk-w-image",
+            "attrs": "{\"data-id\":\"acdc1b1\",\"data-element_type\":\"widget\",\"data-e-type\":\"widget\",\"data-widget_type\":\"image.default\"}",
+            "component": "image",
+            "image": {
+             "filename": "/wp-content/uploads/2023/01/Home-3-Audit-Image.png.webp",
+             "alt": "Luken Digital - Digital Marketing",
+             "fieldtype": "asset"
+            },
+            "image_original": "/wp-content/uploads/2023/01/Home-3-Audit-Image.png.webp",
+            "alt": "Luken Digital - Digital Marketing",
+            "link": "",
+            "template": "\n\t\t\t\t<div class=\"lk-w-container\">\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t<img decoding=\"async\" width=\"800\" height=\"479\" src=\"{{lk:image}}\" class=\"lk-wp-attachment-large lk-wp-size-large lk-wp-image-6205\" alt=\"{{lk:alt}}\" srcset=\"/wp-content/uploads/2023/01/Home-3-Audit-Image.png.webp 1005w, /wp-content/uploads/2023/01/Home-3-Audit-Image-300x180.png.webp 300w, /wp-content/uploads/2023/01/Home-3-Audit-Image-768x460.png.webp 768w\" sizes=\"(max-width: 800px) 100vw, 800px\">\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t</div>\n\t\t\t\t"
+           },
+           {
+            "_uid": "ebb114d5-39ec-4cb5-a933-bae585d95081",
+            "el_id": "d877e3c",
+            "widget_type": "heading",
+            "css_class": "lk-el lk-el-d877e3c lk-widget lk-w-heading",
+            "attrs": "{\"data-id\":\"d877e3c\",\"data-element_type\":\"widget\",\"data-e-type\":\"widget\",\"data-widget_type\":\"heading.default\"}",
+            "component": "heading",
+            "title": "PORTFOLIO 1",
+            "link": "",
+            "template": "\n\t\t\t\t<div class=\"lk-w-container\">\n\t\t\t\t\t<h4 class=\"lk-heading-title lk-size-default\">{{lk:title}}</h4>\t\t\t\t</div>\n\t\t\t\t"
+           },
+           {
+            "_uid": "96a9926f-171d-498c-a2b3-3331a87d9fda",
+            "el_id": "436fe66",
+            "widget_type": "text-editor",
+            "css_class": "lk-el lk-el-436fe66 lk-widget lk-w-text-editor",
+            "attrs": "{\"data-id\":\"436fe66\",\"data-element_type\":\"widget\",\"data-e-type\":\"widget\",\"data-widget_type\":\"text-editor.default\"}",
+            "component": "text_editor",
+            "content": "<p>Lorem ipsum dolor sit amet consectetur adipiscing eli pellentesque sem placerat</p>",
+            "template": "\n\t\t\t\t<div class=\"lk-w-container\">\n\t\t\t\t\t\t\t\t\t{{lk:content}}\t\t\t\t\t\t\t\t</div>\n\t\t\t\t"
+           }
+          ]
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "_uid": "195d19c7-ca2a-4a7b-ae0d-b2c9d12c824c",
+    "component": "section",
+    "tag": "section",
+    "el_id": "190c1ef",
+    "css_class": "lk-section lk-top-section lk-el lk-el-190c1ef lk-section-boxed lk-section-height-default lk-section-height-default",
+    "attrs": "{\"data-id\":\"190c1ef\",\"data-element_type\":\"section\",\"data-e-type\":\"section\",\"data-settings\":\"{\\\"background_background\\\":\\\"classic\\\"}\"}",
+    "wrappers": "[{\"tag\":\"div\",\"class\":\"lk-container lk-column-gap-default\",\"before\":\"<div class=\\\"lk-background-overlay\\\"></div>\"}]",
+    "body": [
+     {
+      "_uid": "08a0adaf-a885-444c-af92-4279f54b69e9",
+      "component": "column",
+      "tag": "div",
+      "el_id": "eac6aac",
+      "css_class": "lk-column lk-col-100 lk-top-column lk-el lk-el-eac6aac",
+      "attrs": "{\"data-id\":\"eac6aac\",\"data-element_type\":\"column\",\"data-e-type\":\"column\"}",
+      "wrappers": "[{\"tag\":\"div\",\"class\":\"lk-w-wrap lk-el-populated\"}]",
+      "body": [
+       {
+        "_uid": "b605bff8-118e-40c9-a87f-60f7b7c4c1da",
+        "el_id": "ac487ab",
+        "widget_type": "heading",
+        "css_class": "lk-el lk-el-ac487ab lk-widget lk-w-heading",
+        "attrs": "{\"data-id\":\"ac487ab\",\"data-element_type\":\"widget\",\"data-e-type\":\"widget\",\"data-widget_type\":\"heading.default\"}",
+        "component": "heading",
+        "title": "What are you <span class=\"lk-web\">waiting   </span>for?",
+        "link": "",
+        "template": "\n\t\t\t\t<div class=\"lk-w-container\">\n\t\t\t\t\t<h2 class=\"lk-heading-title lk-size-default\">{{lk:title}}</h2>\t\t\t\t</div>\n\t\t\t\t"
+       },
+       {
+        "_uid": "1bcd2d3f-36d3-4989-a715-637d818c07da",
+        "el_id": "63fbec4",
+        "widget_type": "text-editor",
+        "css_class": "lk-el lk-el-63fbec4 lk-widget lk-w-text-editor",
+        "attrs": "{\"data-id\":\"63fbec4\",\"data-element_type\":\"widget\",\"data-e-type\":\"widget\",\"data-widget_type\":\"text-editor.default\"}",
+        "component": "text_editor",
+        "content": "Let’s make something beautiful together that grows your business!",
+        "template": "\n\t\t\t\t<div class=\"lk-w-container\">\n\t\t\t\t\t\t\t\t\t{{lk:content}}\t\t\t\t\t\t\t\t</div>\n\t\t\t\t"
+       },
+       {
+        "_uid": "3c92978c-fcf9-440f-afcb-0a084153f60b",
+        "el_id": "0aebe98",
+        "widget_type": "eael-creative-button",
+        "css_class": "lk-el lk-el-0aebe98 lk-widget lk-w-cbtn",
+        "attrs": "{\"data-id\":\"0aebe98\",\"data-element_type\":\"widget\",\"data-e-type\":\"widget\",\"data-widget_type\":\"eael-creative-button.default\"}",
+        "component": "button",
+        "text": "LET'S TALK NOW",
+        "link": "https://lukendigital.hbportal.co/public/rapidwebsite",
+        "template": "\n\t\t\t\t<div class=\"lk-w-container\">\n\t\t\t\t\t        <div class=\"lk-cbtn-wrapper\">\n\n            <a class=\"lk-cbtn lk-cbtn--wave lk-ea-cb-icon-position-\" href=\"{{lk:link}}\" data-text=\"Go!\" rel=\"noopener\">\n            \t    \n                <div class=\"lk-creative-button-inner\">\n\n                    \n                    <span class=\"lk-cretive-button-text\">{{lk:text}}</span>\n\n                                    </div>\n\t                        </a>\n        </div>\n        \t\t\t\t</div>\n\t\t\t\t"
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}

@@ -1,0 +1,174 @@
+{
+ "name": "header",
+ "slug": "header",
+ "content": {
+  "_uid": "eb00c112-1e89-4cff-a5c1-fe634d9025df",
+  "component": "layout_part",
+  "title": "header",
+  "popup_settings": "",
+  "wrappers": "[{\"tag\":\"header\",\"class\":\"lk lk-doc-6143 lk-location-header\",\"attrs\":{\"data-elementor-type\":\"header\",\"data-elementor-id\":\"6143\",\"data-elementor-post-type\":\"elementor_library\"}}]",
+  "body": [
+   {
+    "_uid": "5806c6ff-81ca-404c-a203-047fca29614b",
+    "component": "section",
+    "tag": "section",
+    "el_id": "ef366e7",
+    "css_class": "lk-section lk-top-section lk-el lk-el-ef366e7 lk-section-content-middle lk-section-boxed lk-section-height-default lk-section-height-default",
+    "attrs": "{\"data-id\":\"ef366e7\",\"data-element_type\":\"section\",\"data-e-type\":\"section\",\"id\":\"top-header\",\"data-settings\":\"{\\\"background_background\\\":\\\"classic\\\"}\"}",
+    "wrappers": "[{\"tag\":\"div\",\"class\":\"lk-container lk-column-gap-default\"}]",
+    "body": [
+     {
+      "_uid": "2854241c-674b-41c8-abb2-e708ee192e98",
+      "component": "column",
+      "tag": "div",
+      "el_id": "c18c0b5",
+      "css_class": "lk-column lk-col-50 lk-top-column lk-el lk-el-c18c0b5",
+      "attrs": "{\"data-id\":\"c18c0b5\",\"data-element_type\":\"column\",\"data-e-type\":\"column\"}",
+      "wrappers": "[{\"tag\":\"div\",\"class\":\"lk-w-wrap lk-el-populated\"}]",
+      "body": [
+       {
+        "_uid": "622ec2f8-19df-4905-ae3b-94ef529f44a4",
+        "el_id": "e07aa33",
+        "widget_type": "icon-list",
+        "css_class": "lk-el lk-el-e07aa33 lk-icon-list--layout-inline lk-list-item-link-inline lk-align-start lk-mobile-align-center lk-widget lk-w-icon-list",
+        "attrs": "{\"data-id\":\"e07aa33\",\"data-element_type\":\"widget\",\"data-e-type\":\"widget\",\"data-widget_type\":\"icon-list.default\"}",
+        "component": "widget",
+        "html": "\n\t\t\t\t<div class=\"lk-w-container\">\n\t\t\t\t\t\t\t<ul class=\"lk-icon-list-items lk-inline-items\">\n\t\t\t\t\t\t\t<li class=\"lk-icon-list-item lk-inline-item\">\n\t\t\t\t\t\t\t\t\t\t\t<a href=\"mailto:info@lukendigital.com\">\n\n\t\t\t\t\t\t\t\t\t\t\t\t<span class=\"lk-icon-list-icon\">\n\t\t\t\t\t\t\t<svg aria-hidden=\"true\" class=\"lk-font-icon-svg lk-far-envelope-open\" viewBox=\"0 0 512 512\" xmlns=\"http://www.w3.org/2000/svg\"><path d=\"M494.586 164.516c-4.697-3.883-111.723-89.95-135.251-108.657C337.231 38.191 299.437 0 256 0c-43.205 0-80.636 37.717-103.335 55.859-24.463 19.45-131.07 105.195-135.15 108.549A48.004 48.004 0 0 0 0 201.485V464c0 26.51 21.49 48 48 48h416c26.51 0 48-21.49 48-48V201.509a48 48 0 0 0-17.414-36.993zM464 458a6 6 0 0 1-6 6H54a6 6 0 0 1-6-6V204.347c0-1.813.816-3.526 2.226-4.665 15.87-12.814 108.793-87.554 132.364-106.293C200.755 78.88 232.398 48 256 48c23.693 0 55.857 31.369 73.41 45.389 23.573 18.741 116.503 93.493 132.366 106.316a5.99 5.99 0 0 1 2.224 4.663V458zm-31.991-187.704c4.249 5.159 3.465 12.795-1.745 16.981-28.975 23.283-59.274 47.597-70.929 56.863C336.636 362.283 299.205 400 256 400c-43.452 0-81.287-38.237-103.335-55.86-11.279-8.967-41.744-33.413-70.927-56.865-5.21-4.187-5.993-11.822-1.745-16.981l15.258-18.528c4.178-5.073 11.657-5.843 16.779-1.726 28.618 23.001 58.566 47.035 70.56 56.571C200.143 320.631 232.307 352 256 352c23.602 0 55.246-30.88 73.41-45.389 11.994-9.535 41.944-33.57 70.563-56.568 5.122-4.116 12.601-3.346 16.778 1.727l15.258 18.526z\"></path></svg>\t\t\t\t\t\t</span>\n\t\t\t\t\t\t\t\t\t\t<span class=\"lk-icon-list-text\"> info@lukendigital.com</span>\n\t\t\t\t\t\t\t\t\t\t\t</a>\n\t\t\t\t\t\t\t\t\t</li>\n\t\t\t\t\t\t\t\t<li class=\"lk-icon-list-item lk-inline-item\">\n\t\t\t\t\t\t\t\t\t\t\t<a href=\"tel:936-446-7629\">\n\n\t\t\t\t\t\t\t\t\t\t\t\t<span class=\"lk-icon-list-icon\">\n\t\t\t\t\t\t\t<svg aria-hidden=\"true\" class=\"lk-font-icon-svg lk-fas-phone-alt\" viewBox=\"0 0 512 512\" xmlns=\"http://www.w3.org/2000/svg\"><path d=\"M497.39 361.8l-112-48a24 24 0 0 0-28 6.9l-49.6 60.6A370.66 370.66 0 0 1 130.6 204.11l60.6-49.6a23.94 23.94 0 0 0 6.9-28l-48-112A24.16 24.16 0 0 0 122.6.61l-104 24A24 24 0 0 0 0 48c0 256.5 207.9 464 464 464a24 24 0 0 0 23.4-18.6l24-104a24.29 24.29 0 0 0-14.01-27.6z\"></path></svg>\t\t\t\t\t\t</span>\n\t\t\t\t\t\t\t\t\t\t<span class=\"lk-icon-list-text\">936-446-7629</span>\n\t\t\t\t\t\t\t\t\t\t\t</a>\n\t\t\t\t\t\t\t\t\t</li>\n\t\t\t\t\t\t</ul>\n\t\t\t\t\t\t</div>\n\t\t\t\t"
+       }
+      ]
+     },
+     {
+      "_uid": "a880454d-59b7-4b8b-af0f-1b7404967309",
+      "component": "column",
+      "tag": "div",
+      "el_id": "7e4d71e",
+      "css_class": "lk-column lk-col-50 lk-top-column lk-el lk-el-7e4d71e",
+      "attrs": "{\"data-id\":\"7e4d71e\",\"data-element_type\":\"column\",\"data-e-type\":\"column\"}",
+      "wrappers": "[{\"tag\":\"div\",\"class\":\"lk-w-wrap lk-el-populated\"}]",
+      "body": [
+       {
+        "_uid": "83c33292-80c6-4d48-a53c-fd5603040e93",
+        "el_id": "f5190d8",
+        "widget_type": "social-icons",
+        "css_class": "lk-el lk-el-f5190d8 lk-grid-align-right lk-grid-align-mobile-center lk-shape-rounded lk-grid-0 lk-widget lk-w-social-icons",
+        "attrs": "{\"data-id\":\"f5190d8\",\"data-element_type\":\"widget\",\"data-e-type\":\"widget\",\"data-widget_type\":\"social-icons.default\"}",
+        "component": "widget",
+        "html": "\n\t\t\t\t<div class=\"lk-w-container\">\n\t\t\t\t\t\t\t<div class=\"lk-social-icons-wrapper lk-grid\" role=\"list\">\n\t\t\t\t\t\t\t<span class=\"lk-grid-item\" role=\"listitem\">\n\t\t\t\t\t<a class=\"lk-icon lk-social-icon lk-social-icon-instagram lk-repeater-item-191d35b\" href=\"https://www.instagram.com/lukendigitalllc/\" target=\"_blank\">\n\t\t\t\t\t\t<span class=\"lk-screen-only\">Instagram</span>\n\t\t\t\t\t\t<svg aria-hidden=\"true\" class=\"lk-font-icon-svg lk-fab-instagram\" viewBox=\"0 0 448 512\" xmlns=\"http://www.w3.org/2000/svg\"><path d=\"M224.1 141c-63.6 0-114.9 51.3-114.9 114.9s51.3 114.9 114.9 114.9S339 319.5 339 255.9 287.7 141 224.1 141zm0 189.6c-41.1 0-74.7-33.5-74.7-74.7s33.5-74.7 74.7-74.7 74.7 33.5 74.7 74.7-33.6 74.7-74.7 74.7zm146.4-194.3c0 14.9-12 26.8-26.8 26.8-14.9 0-26.8-12-26.8-26.8s12-26.8 26.8-26.8 26.8 12 26.8 26.8zm76.1 27.2c-1.7-35.9-9.9-67.7-36.2-93.9-26.2-26.2-58-34.4-93.9-36.2-37-2.1-147.9-2.1-184.9 0-35.8 1.7-67.6 9.9-93.9 36.1s-34.4 58-36.2 93.9c-2.1 37-2.1 147.9 0 184.9 1.7 35.9 9.9 67.7 36.2 93.9s58 34.4 93.9 36.2c37 2.1 147.9 2.1 184.9 0 35.9-1.7 67.7-9.9 93.9-36.2 26.2-26.2 34.4-58 36.2-93.9 2.1-37 2.1-147.8 0-184.8zM398.8 388c-7.8 19.6-22.9 34.7-42.6 42.6-29.5 11.7-99.5 9-132.1 9s-102.7 2.6-132.1-9c-19.6-7.8-34.7-22.9-42.6-42.6-11.7-29.5-9-99.5-9-132.1s-2.6-102.7 9-132.1c7.8-19.6 22.9-34.7 42.6-42.6 29.5-11.7 99.5-9 132.1-9s102.7-2.6 132.1 9c19.6 7.8 34.7 22.9 42.6 42.6 11.7 29.5 9 99.5 9 132.1s2.7 102.7-9 132.1z\"></path></svg>\t\t\t\t\t</a>\n\t\t\t\t</span>\n\t\t\t\t\t\t\t<span class=\"lk-grid-item\" role=\"listitem\">\n\t\t\t\t\t<a class=\"lk-icon lk-social-icon lk-social-icon-facebook-f lk-repeater-item-46e38b1\" href=\"https://www.facebook.com/lukendigitalllc\" target=\"_blank\">\n\t\t\t\t\t\t<span class=\"lk-screen-only\">Facebook-f</span>\n\t\t\t\t\t\t<svg aria-hidden=\"true\" class=\"lk-font-icon-svg lk-fab-facebook-f\" viewBox=\"0 0 320 512\" xmlns=\"http://www.w3.org/2000/svg\"><path d=\"M279.14 288l14.22-92.66h-88.91v-60.13c0-25.35 12.42-50.06 52.24-50.06h40.42V6.26S260.43 0 225.36 0c-73.22 0-121.08 44.38-121.08 124.72v70.62H22.89V288h81.39v224h100.17V288z\"></path></svg>\t\t\t\t\t</a>\n\t\t\t\t</span>\n\t\t\t\t\t\t\t<span class=\"lk-grid-item\" role=\"listitem\">\n\t\t\t\t\t<a class=\"lk-icon lk-social-icon lk-social-icon-linkedin lk-repeater-item-d9f2308\" href=\"https://www.linkedin.com/company/lukendigital/\" target=\"_blank\">\n\t\t\t\t\t\t<span class=\"lk-screen-only\">Linkedin</span>\n\t\t\t\t\t\t<svg aria-hidden=\"true\" class=\"lk-font-icon-svg lk-fab-linkedin\" viewBox=\"0 0 448 512\" xmlns=\"http://www.w3.org/2000/svg\"><path d=\"M416 32H31.9C14.3 32 0 46.5 0 64.3v383.4C0 465.5 14.3 480 31.9 480H416c17.6 0 32-14.5 32-32.3V64.3c0-17.8-14.4-32.3-32-32.3zM135.4 416H69V202.2h66.5V416zm-33.2-243c-21.3 0-38.5-17.3-38.5-38.5S80.9 96 102.2 96c21.2 0 38.5 17.3 38.5 38.5 0 21.3-17.2 38.5-38.5 38.5zm282.1 243h-66.4V312c0-24.8-.5-56.7-34.5-56.7-34.6 0-39.9 27-39.9 54.9V416h-66.4V202.2h63.7v29.2h.9c8.9-16.8 30.6-34.5 62.9-34.5 67.2 0 79.7 44.3 79.7 101.9V416z\"></path></svg>\t\t\t\t\t</a>\n\t\t\t\t</span>\n\t\t\t\t\t\t\t<span class=\"lk-grid-item\" role=\"listitem\">\n\t\t\t\t\t<a class=\"lk-icon lk-social-icon lk-social-icon-google-plus-g lk-repeater-item-41104fc\" href=\"https://g.page/r/CQWXx4K5VaoIEBA\" target=\"_blank\">\n\t\t\t\t\t\t<span class=\"lk-screen-only\">Google-plus-g</span>\n\t\t\t\t\t\t<svg aria-hidden=\"true\" class=\"lk-font-icon-svg lk-fab-google-plus-g\" viewBox=\"0 0 640 512\" xmlns=\"http://www.w3.org/2000/svg\"><path d=\"M386.061 228.496c1.834 9.692 3.143 19.384 3.143 31.956C389.204 370.205 315.599 448 204.8 448c-106.084 0-192-85.915-192-192s85.916-192 192-192c51.864 0 95.083 18.859 128.611 50.292l-52.126 50.03c-14.145-13.621-39.028-29.599-76.485-29.599-65.484 0-118.92 54.221-118.92 121.277 0 67.056 53.436 121.277 118.92 121.277 75.961 0 104.513-54.745 108.965-82.773H204.8v-66.009h181.261zm185.406 6.437V179.2h-56.001v55.733h-55.733v56.001h55.733v55.733h56.001v-55.733H627.2v-56.001h-55.733z\"></path></svg>\t\t\t\t\t</a>\n\t\t\t\t</span>\n\t\t\t\t\t\t\t<span class=\"lk-grid-item\" role=\"listitem\">\n\t\t\t\t\t<a class=\"lk-icon lk-social-icon lk-social-icon-address-card lk-repeater-item-cd9bec5\" href=\"https://www.iloveconroe.com/united-states/conroe/professional-services/luken-digital-llc\" target=\"_blank\">\n\t\t\t\t\t\t<span class=\"lk-screen-only\">Address-card</span>\n\t\t\t\t\t\t<svg aria-hidden=\"true\" class=\"lk-font-icon-svg lk-fas-address-card\" viewBox=\"0 0 576 512\" xmlns=\"http://www.w3.org/2000/svg\"><path d=\"M528 32H48C21.5 32 0 53.5 0 80v352c0 26.5 21.5 48 48 48h480c26.5 0 48-21.5 48-48V80c0-26.5-21.5-48-48-48zm-352 96c35.3 0 64 28.7 64 64s-28.7 64-64 64-64-28.7-64-64 28.7-64 64-64zm112 236.8c0 10.6-10 19.2-22.4 19.2H86.4C74 384 64 375.4 64 364.8v-19.2c0-31.8 30.1-57.6 67.2-57.6h5c12.3 5.1 25.7 8 39.8 8s27.6-2.9 39.8-8h5c37.1 0 67.2 25.8 67.2 57.6v19.2zM512 312c0 4.4-3.6 8-8 8H360c-4.4 0-8-3.6-8-8v-16c0-4.4 3.6-8 8-8h144c4.4 0 8 3.6 8 8v16zm0-64c0 4.4-3.6 8-8 8H360c-4.4 0-8-3.6-8-8v-16c0-4.4 3.6-8 8-8h144c4.4 0 8 3.6 8 8v16zm0-64c0 4.4-3.6 8-8 8H360c-4.4 0-8-3.6-8-8v-16c0-4.4 3.6-8 8-8h144c4.4 0 8 3.6 8 8v16z\"></path></svg>\t\t\t\t\t</a>\n\t\t\t\t</span>\n\t\t\t\t\t</div>\n\t\t\t\t\t\t</div>\n\t\t\t\t"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "_uid": "03c35946-2b20-44b3-a925-2dafd3adac82",
+    "component": "section",
+    "tag": "section",
+    "el_id": "49a4acf",
+    "css_class": "lk-section lk-top-section lk-el lk-el-49a4acf lk-section-content-middle lk-shrinker lk-section-boxed lk-section-height-default lk-section-height-default",
+    "attrs": "{\"data-id\":\"49a4acf\",\"data-element_type\":\"section\",\"data-e-type\":\"section\",\"id\":\"hide-header\",\"data-settings\":\"{\\\"background_background\\\":\\\"classic\\\",\\\"sticky\\\":\\\"top\\\",\\\"sticky_effects_offset\\\":60,\\\"sticky_on\\\":[\\\"desktop\\\",\\\"tablet\\\",\\\"mobile\\\"],\\\"sticky_offset\\\":0,\\\"sticky_anchor_link_offset\\\":0}\"}",
+    "wrappers": "[{\"tag\":\"div\",\"class\":\"lk-container lk-column-gap-default\"}]",
+    "body": [
+     {
+      "_uid": "fe5a0aae-70e2-434f-ad6e-baf627ed2e87",
+      "component": "column",
+      "tag": "div",
+      "el_id": "c88067c",
+      "css_class": "lk-column lk-col-50 lk-top-column lk-el lk-el-c88067c lk-header_logo_wrapper",
+      "attrs": "{\"data-id\":\"c88067c\",\"data-element_type\":\"column\",\"data-e-type\":\"column\"}",
+      "wrappers": "[{\"tag\":\"div\",\"class\":\"lk-w-wrap lk-el-populated\"}]",
+      "body": [
+       {
+        "_uid": "fa7c305e-c127-4048-aa0f-28a5c2185f33",
+        "el_id": "4b733a5",
+        "widget_type": "image",
+        "css_class": "lk-el lk-el-4b733a5 lk-header_logo lk-logo lk-widget lk-w-image",
+        "attrs": "{\"data-id\":\"4b733a5\",\"data-element_type\":\"widget\",\"data-e-type\":\"widget\",\"data-widget_type\":\"image.default\"}",
+        "component": "image",
+        "image": {
+         "filename": "/wp-content/uploads/2023/01/LUKEN-LOGO_LUKEN_HORIZONTAL-half-tone-1.png.webp",
+         "alt": "LUKEN DIGITAL LLC",
+         "fieldtype": "asset"
+        },
+        "image_original": "/wp-content/uploads/2023/01/LUKEN-LOGO_LUKEN_HORIZONTAL-half-tone-1.png.webp",
+        "alt": "LUKEN DIGITAL LLC",
+        "link": "/",
+        "template": "\n\t\t\t\t<div class=\"lk-w-container\">\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t<a href=\"{{lk:link}}\">\n\t\t\t\t\t\t\t<img fetchpriority=\"high\" width=\"756\" height=\"193\" src=\"{{lk:image}}\" class=\"lk-wp-attachment-full lk-wp-size-full lk-wp-image-10028\" alt=\"{{lk:alt}}\" srcset=\"/wp-content/uploads/2023/01/LUKEN-LOGO_LUKEN_HORIZONTAL-half-tone-1.png.webp 620w, /wp-content/uploads/2023/01/LUKEN-LOGO_LUKEN_HORIZONTAL-half-tone-1-300x77.png.webp 300w\" sizes=\"(max-width: 756px) 100vw, 756px\">\t\t\t\t\t\t\t\t</a>\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t</div>\n\t\t\t\t"
+       }
+      ]
+     },
+     {
+      "_uid": "88db3610-b4e8-46f9-a537-8d4fd83261e9",
+      "component": "column",
+      "tag": "div",
+      "el_id": "3a601ac",
+      "css_class": "lk-column lk-col-50 lk-top-column lk-el lk-el-3a601ac",
+      "attrs": "{\"data-id\":\"3a601ac\",\"data-element_type\":\"column\",\"data-e-type\":\"column\"}",
+      "wrappers": "[{\"tag\":\"div\",\"class\":\"lk-w-wrap lk-el-populated\"}]",
+      "body": [
+       {
+        "_uid": "5bddceaf-b644-4292-a4b5-accffb9bf591",
+        "el_id": "957325f",
+        "widget_type": "icon",
+        "css_class": "lk-el lk-el-957325f lk-hidden-desktop lk-view-default lk-widget lk-w-icon",
+        "attrs": "{\"data-id\":\"957325f\",\"data-element_type\":\"widget\",\"data-e-type\":\"widget\",\"id\":\"header_popup_button\",\"data-widget_type\":\"icon.default\"}",
+        "component": "widget",
+        "html": "\n\t\t\t\t<div class=\"lk-w-container\">\n\t\t\t\t\t\t\t<div class=\"lk-icon-wrapper\">\n\t\t\t<div class=\"lk-icon\">\n\t\t\t<svg aria-hidden=\"true\" class=\"lk-font-icon-svg lk-fas-bars\" viewBox=\"0 0 448 512\" xmlns=\"http://www.w3.org/2000/svg\"><path d=\"M16 132h416c8.837 0 16-7.163 16-16V76c0-8.837-7.163-16-16-16H16C7.163 60 0 67.163 0 76v40c0 8.837 7.163 16 16 16zm0 160h416c8.837 0 16-7.163 16-16v-40c0-8.837-7.163-16-16-16H16c-8.837 0-16 7.163-16 16v40c0 8.837 7.163 16 16 16zm0 160h416c8.837 0 16-7.163 16-16v-40c0-8.837-7.163-16-16-16H16c-8.837 0-16 7.163-16 16v40c0 8.837 7.163 16 16 16z\"></path></svg>\t\t\t</div>\n\t\t</div>\n\t\t\t\t\t\t</div>\n\t\t\t\t"
+       },
+       {
+        "_uid": "4a43e80c-2280-4408-ae65-fdbd499f6837",
+        "component": "section",
+        "tag": "section",
+        "el_id": "ae8ddb2",
+        "css_class": "lk-section lk-inner-section lk-el lk-el-ae8ddb2 lk-section-content-middle lk-hidden-tablet lk-hidden-mobile lk-section-boxed lk-section-height-default lk-section-height-default",
+        "attrs": "{\"data-id\":\"ae8ddb2\",\"data-element_type\":\"section\",\"data-e-type\":\"section\"}",
+        "wrappers": "[{\"tag\":\"div\",\"class\":\"lk-container lk-column-gap-default\"}]",
+        "body": [
+         {
+          "_uid": "4a0feb6c-a4f6-4163-a213-1946d87033b8",
+          "component": "column",
+          "tag": "div",
+          "el_id": "2b82557",
+          "css_class": "lk-column lk-col-50 lk-inner-column lk-el lk-el-2b82557",
+          "attrs": "{\"data-id\":\"2b82557\",\"data-element_type\":\"column\",\"data-e-type\":\"column\"}",
+          "wrappers": "[{\"tag\":\"div\",\"class\":\"lk-w-wrap lk-el-populated\"}]",
+          "body": [
+           {
+            "_uid": "640b6248-f57b-4979-aa6b-20bbfb16f92c",
+            "el_id": "93afa60",
+            "widget_type": "nav-menu",
+            "css_class": "lk-el lk-el-93afa60 lk-nav-menu__align-end lk-nav-menu--dropdown-tablet lk-nav-menu__text-align-aside lk-nav-menu--toggle lk-nav-menu--burger lk-widget lk-w-nav-menu",
+            "attrs": "{\"data-id\":\"93afa60\",\"data-element_type\":\"widget\",\"data-e-type\":\"widget\",\"data-settings\":\"{\\\"layout\\\":\\\"horizontal\\\",\\\"submenu_icon\\\":{\\\"value\\\":\\\"<svg aria-hidden=\\\\\\\"true\\\\\\\" class=\\\\\\\"e-font-icon-svg e-fas-caret-down\\\\\\\" viewBox=\\\\\\\"0 0 320 512\\\\\\\" xmlns=\\\\\\\"http:\\\\/\\\\/www.w3.org\\\\/2000\\\\/svg\\\\\\\"><path d=\\\\\\\"M31.3 192h257.3c17.8 0 26.7 21.5 14.1 34.1L174.1 354.8c-7.8 7.8-20.5 7.8-28.3 0L17.2 226.1C4.6 213.5 13.5 192 31.3 192z\\\\\\\"><\\\\/path><\\\\/svg>\\\",\\\"library\\\":\\\"fa-solid\\\"},\\\"toggle\\\":\\\"burger\\\"}\",\"data-widget_type\":\"nav-menu.default\"}",
+            "component": "widget",
+            "html": "\n\t\t\t\t<div class=\"lk-w-container\">\n\t\t\t\t\t\t\t\t<nav aria-label=\"Menu\" class=\"lk-nav-menu--main lk-nav-menu__container lk-nav-menu--layout-horizontal lk--pointer-underline lk--animation-fade\">\n\t\t\t\t<ul id=\"menu-1-93afa60\" class=\"lk-nav-menu\"><li class=\"lk-home-megamenu-new lk-wp-menu-item lk-wp-menu-item-type-custom lk-wp-menu-item-object-custom lk-wp-menu-item-home lk-wp-menu-item-4564\"><a href=\"/\" class=\"lk-item\">Home</a></li>\n<li class=\"lk-wp-menu-item lk-wp-menu-item-type-post_type lk-wp-menu-item-object-page lk-wp-menu-item-has-children lk-wp-menu-item-6488\"><a href=\"/about-us/\" class=\"lk-item\">About Us<span class=\"lk-wp-sub-arrow\"><svg aria-hidden=\"true\" class=\"lk-font-icon-svg lk-fas-caret-down\" viewBox=\"0 0 320 512\" xmlns=\"http://www.w3.org/2000/svg\"><path d=\"M31.3 192h257.3c17.8 0 26.7 21.5 14.1 34.1L174.1 354.8c-7.8 7.8-20.5 7.8-28.3 0L17.2 226.1C4.6 213.5 13.5 192 31.3 192z\"></path></svg></span></a>\n<ul class=\"lk-wp-sub-menu lk-nav-menu--dropdown\">\n\t<li class=\"lk-wp-menu-item lk-wp-menu-item-type-post_type lk-wp-menu-item-object-page lk-wp-menu-item-10865\"><a href=\"/blog/\" class=\"lk-sub-item\">Blog</a></li>\n\t<li class=\"lk-wp-menu-item lk-wp-menu-item-type-custom lk-wp-menu-item-object-custom lk-wp-menu-item-has-children lk-wp-menu-item-11807\"><a href=\"#\" class=\"lk-sub-item lk-item-anchor\">Press<span class=\"lk-wp-sub-arrow\"><svg aria-hidden=\"true\" class=\"lk-font-icon-svg lk-fas-caret-down\" viewBox=\"0 0 320 512\" xmlns=\"http://www.w3.org/2000/svg\"><path d=\"M31.3 192h257.3c17.8 0 26.7 21.5 14.1 34.1L174.1 354.8c-7.8 7.8-20.5 7.8-28.3 0L17.2 226.1C4.6 213.5 13.5 192 31.3 192z\"></path></svg></span></a>\n\t<ul class=\"lk-wp-sub-menu lk-nav-menu--dropdown\">\n\t\t<li class=\"lk-wp-menu-item lk-wp-menu-item-type-custom lk-wp-menu-item-object-custom lk-wp-menu-item-11808\"><a href=\"https://voyagehouston.com/interview/hidden-gems-meet-kailee-ingram-of-luken-digital/\" class=\"lk-sub-item\">Voyage Houston – Kailee Ingram</a></li>\n\t</ul>\n</li>\n</ul>\n</li>\n<li class=\"lk-services-megamenu lk-wp-menu-item lk-wp-menu-item-type-custom lk-wp-menu-item-object-custom lk-wp-menu-item-has-children lk-wp-menu-item-219\"><a href=\"#\" class=\"lk-item lk-item-anchor\">Services<span class=\"lk-wp-sub-arrow\"><svg aria-hidden=\"true\" class=\"lk-font-icon-svg lk-fas-caret-down\" viewBox=\"0 0 320 512\" xmlns=\"http://www.w3.org/2000/svg\"><path d=\"M31.3 192h257.3c17.8 0 26.7 21.5 14.1 34.1L174.1 354.8c-7.8 7.8-20.5 7.8-28.3 0L17.2 226.1C4.6 213.5 13.5 192 31.3 192z\"></path></svg></span></a>\n<ul class=\"lk-wp-sub-menu lk-nav-menu--dropdown\">\n\t<li class=\"lk-wp-menu-item lk-wp-menu-item-type-post_type lk-wp-menu-item-object-page lk-wp-menu-item-11652\"><a href=\"/digital-marketing/\" class=\"lk-sub-item\">Digital Marketing</a></li>\n\t<li class=\"lk-wp-menu-item lk-wp-menu-item-type-post_type lk-wp-menu-item-object-page lk-wp-menu-item-6537\"><a href=\"/graphic-design/\" class=\"lk-sub-item\">Graphic Design</a></li>\n\t<li class=\"lk-wp-menu-item lk-wp-menu-item-type-post_type lk-wp-menu-item-object-page lk-wp-menu-item-6138\"><a href=\"/pay-per-click-management/\" class=\"lk-sub-item\">Pay Per Click Management</a></li>\n\t<li class=\"lk-wp-menu-item lk-wp-menu-item-type-post_type lk-wp-menu-item-object-page lk-wp-menu-item-6137\"><a href=\"/search-engine-optimization/\" class=\"lk-sub-item\">Search Engine Optimization</a></li>\n\t<li class=\"lk-wp-menu-item lk-wp-menu-item-type-post_type lk-wp-menu-item-object-page lk-wp-menu-item-12087\"><a href=\"/social-media-management/\" class=\"lk-sub-item\">Social Media Management</a></li>\n\t<li class=\"lk-wp-menu-item lk-wp-menu-item-type-post_type lk-wp-menu-item-object-page lk-wp-menu-item-6491\"><a href=\"/website-development/\" class=\"lk-sub-item\">Website Development</a></li>\n</ul>\n</li>\n<li class=\"lk-wp-menu-item lk-wp-menu-item-type-post_type lk-wp-menu-item-object-page lk-wp-menu-item-6142\"><a href=\"/frequently-asked-questions/\" class=\"lk-item\">FAQs</a></li>\n<li class=\"lk-wp-menu-item lk-wp-menu-item-type-post_type lk-wp-menu-item-object-page lk-wp-menu-item-6141\"><a href=\"/request-a-free-quote/\" class=\"lk-item\">Contact Us</a></li>\n</ul>\t\t\t</nav>\n\t\t\t\t\t<div class=\"lk-menu-toggle\" role=\"button\" tabindex=\"0\" aria-label=\"Menu Toggle\" aria-expanded=\"false\">\n\t\t\t<svg aria-hidden=\"true\" role=\"presentation\" class=\"lk-menu-toggle__icon--open lk-font-icon-svg lk-eicon-menu-bar\" viewBox=\"0 0 1000 1000\" xmlns=\"http://www.w3.org/2000/svg\"><path d=\"M104 333H896C929 333 958 304 958 271S929 208 896 208H104C71 208 42 237 42 271S71 333 104 333ZM104 583H896C929 583 958 554 958 521S929 458 896 458H104C71 458 42 487 42 521S71 583 104 583ZM104 833H896C929 833 958 804 958 771S929 708 896 708H104C71 708 42 737 42 771S71 833 104 833Z\"></path></svg><svg aria-hidden=\"true\" role=\"presentation\" class=\"lk-menu-toggle__icon--close lk-font-icon-svg lk-eicon-close\" viewBox=\"0 0 1000 1000\" xmlns=\"http://www.w3.org/2000/svg\"><path d=\"M742 167L500 408 258 167C246 154 233 150 217 150 196 150 179 158 167 167 154 179 150 196 150 212 150 229 154 242 171 254L408 500 167 742C138 771 138 800 167 829 196 858 225 858 254 829L496 587 738 829C750 842 767 846 783 846 800 846 817 842 829 829 842 817 846 804 846 783 846 767 842 750 829 737L588 500 833 258C863 229 863 200 833 171 804 137 775 137 742 167Z\"></path></svg>\t\t</div>\n\t\t\t\t\t<nav class=\"lk-nav-menu--dropdown lk-nav-menu__container\" aria-hidden=\"true\">\n\t\t\t\t<ul id=\"menu-2-93afa60\" class=\"lk-nav-menu\"><li class=\"lk-home-megamenu-new lk-wp-menu-item lk-wp-menu-item-type-custom lk-wp-menu-item-object-custom lk-wp-menu-item-home lk-wp-menu-item-4564\"><a href=\"/\" class=\"lk-item\" tabindex=\"-1\">Home</a></li>\n<li class=\"lk-wp-menu-item lk-wp-menu-item-type-post_type lk-wp-menu-item-object-page lk-wp-menu-item-has-children lk-wp-menu-item-6488\"><a href=\"/about-us/\" class=\"lk-item\" tabindex=\"-1\">About Us<span class=\"lk-wp-sub-arrow\"><svg aria-hidden=\"true\" class=\"lk-font-icon-svg lk-fas-caret-down\" viewBox=\"0 0 320 512\" xmlns=\"http://www.w3.org/2000/svg\"><path d=\"M31.3 192h257.3c17.8 0 26.7 21.5 14.1 34.1L174.1 354.8c-7.8 7.8-20.5 7.8-28.3 0L17.2 226.1C4.6 213.5 13.5 192 31.3 192z\"></path></svg></span></a>\n<ul class=\"lk-wp-sub-menu lk-nav-menu--dropdown\">\n\t<li class=\"lk-wp-menu-item lk-wp-menu-item-type-post_type lk-wp-menu-item-object-page lk-wp-menu-item-10865\"><a href=\"/blog/\" class=\"lk-sub-item\" tabindex=\"-1\">Blog</a></li>\n\t<li class=\"lk-wp-menu-item lk-wp-menu-item-type-custom lk-wp-menu-item-object-custom lk-wp-menu-item-has-children lk-wp-menu-item-11807\"><a href=\"#\" class=\"lk-sub-item lk-item-anchor\" tabindex=\"-1\">Press<span class=\"lk-wp-sub-arrow\"><svg aria-hidden=\"true\" class=\"lk-font-icon-svg lk-fas-caret-down\" viewBox=\"0 0 320 512\" xmlns=\"http://www.w3.org/2000/svg\"><path d=\"M31.3 192h257.3c17.8 0 26.7 21.5 14.1 34.1L174.1 354.8c-7.8 7.8-20.5 7.8-28.3 0L17.2 226.1C4.6 213.5 13.5 192 31.3 192z\"></path></svg></span></a>\n\t<ul class=\"lk-wp-sub-menu lk-nav-menu--dropdown\">\n\t\t<li class=\"lk-wp-menu-item lk-wp-menu-item-type-custom lk-wp-menu-item-object-custom lk-wp-menu-item-11808\"><a href=\"https://voyagehouston.com/interview/hidden-gems-meet-kailee-ingram-of-luken-digital/\" class=\"lk-sub-item\" tabindex=\"-1\">Voyage Houston – Kailee Ingram</a></li>\n\t</ul>\n</li>\n</ul>\n</li>\n<li class=\"lk-services-megamenu lk-wp-menu-item lk-wp-menu-item-type-custom lk-wp-menu-item-object-custom lk-wp-menu-item-has-children lk-wp-menu-item-219\"><a href=\"#\" class=\"lk-item lk-item-anchor\" tabindex=\"-1\">Services<span class=\"lk-wp-sub-arrow\"><svg aria-hidden=\"true\" class=\"lk-font-icon-svg lk-fas-caret-down\" viewBox=\"0 0 320 512\" xmlns=\"http://www.w3.org/2000/svg\"><path d=\"M31.3 192h257.3c17.8 0 26.7 21.5 14.1 34.1L174.1 354.8c-7.8 7.8-20.5 7.8-28.3 0L17.2 226.1C4.6 213.5 13.5 192 31.3 192z\"></path></svg></span></a>\n<ul class=\"lk-wp-sub-menu lk-nav-menu--dropdown\">\n\t<li class=\"lk-wp-menu-item lk-wp-menu-item-type-post_type lk-wp-menu-item-object-page lk-wp-menu-item-11652\"><a href=\"/digital-marketing/\" class=\"lk-sub-item\" tabindex=\"-1\">Digital Marketing</a></li>\n\t<li class=\"lk-wp-menu-item lk-wp-menu-item-type-post_type lk-wp-menu-item-object-page lk-wp-menu-item-6537\"><a href=\"/graphic-design/\" class=\"lk-sub-item\" tabindex=\"-1\">Graphic Design</a></li>\n\t<li class=\"lk-wp-menu-item lk-wp-menu-item-type-post_type lk-wp-menu-item-object-page lk-wp-menu-item-6138\"><a href=\"/pay-per-click-management/\" class=\"lk-sub-item\" tabindex=\"-1\">Pay Per Click Management</a></li>\n\t<li class=\"lk-wp-menu-item lk-wp-menu-item-type-post_type lk-wp-menu-item-object-page lk-wp-menu-item-6137\"><a href=\"/search-engine-optimization/\" class=\"lk-sub-item\" tabindex=\"-1\">Search Engine Optimization</a></li>\n\t<li class=\"lk-wp-menu-item lk-wp-menu-item-type-post_type lk-wp-menu-item-object-page lk-wp-menu-item-12087\"><a href=\"/social-media-management/\" class=\"lk-sub-item\" tabindex=\"-1\">Social Media Management</a></li>\n\t<li class=\"lk-wp-menu-item lk-wp-menu-item-type-post_type lk-wp-menu-item-object-page lk-wp-menu-item-6491\"><a href=\"/website-development/\" class=\"lk-sub-item\" tabindex=\"-1\">Website Development</a></li>\n</ul>\n</li>\n<li class=\"lk-wp-menu-item lk-wp-menu-item-type-post_type lk-wp-menu-item-object-page lk-wp-menu-item-6142\"><a href=\"/frequently-asked-questions/\" class=\"lk-item\" tabindex=\"-1\">FAQs</a></li>\n<li class=\"lk-wp-menu-item lk-wp-menu-item-type-post_type lk-wp-menu-item-object-page lk-wp-menu-item-6141\"><a href=\"/request-a-free-quote/\" class=\"lk-item\" tabindex=\"-1\">Contact Us</a></li>\n</ul>\t\t\t</nav>\n\t\t\t\t\t\t</div>\n\t\t\t\t"
+           }
+          ]
+         },
+         {
+          "_uid": "558a66ce-37e9-4753-abb0-fcbc910bc744",
+          "component": "column",
+          "tag": "div",
+          "el_id": "aedc800",
+          "css_class": "lk-column lk-col-50 lk-inner-column lk-el lk-el-aedc800",
+          "attrs": "{\"data-id\":\"aedc800\",\"data-element_type\":\"column\",\"data-e-type\":\"column\"}",
+          "wrappers": "[{\"tag\":\"div\",\"class\":\"lk-w-wrap lk-el-populated\"}]",
+          "body": [
+           {
+            "_uid": "65ed3cb2-dada-4d22-aaa3-443ffc040d7c",
+            "el_id": "71cbabf",
+            "widget_type": "search-form",
+            "css_class": "lk-el lk-el-71cbabf lk-search-form--skin-full_screen lk-header_search lk-widget lk-w-search-form",
+            "attrs": "{\"data-id\":\"71cbabf\",\"data-element_type\":\"widget\",\"data-e-type\":\"widget\",\"data-settings\":\"{\\\"skin\\\":\\\"full_screen\\\"}\",\"data-widget_type\":\"search-form.default\"}",
+            "component": "widget",
+            "html": "\n\t\t\t\t<div class=\"lk-w-container\">\n\t\t\t\t\t\t\t<search role=\"search\">\n\t\t\t<form class=\"lk-search-form\" action=\"/search/\" method=\"get\">\n\t\t\t\t\t\t\t\t\t\t\t\t<div class=\"lk-search-form__toggle\" role=\"button\" tabindex=\"0\" aria-label=\"Search\">\n\t\t\t\t\t<div class=\"lk-font-icon-svg-container\"><svg aria-hidden=\"true\" class=\"lk-font-icon-svg lk-fas-search\" viewBox=\"0 0 512 512\" xmlns=\"http://www.w3.org/2000/svg\"><path d=\"M505 442.7L405.3 343c-4.5-4.5-10.6-7-17-7H372c27.6-35.3 44-79.7 44-128C416 93.1 322.9 0 208 0S0 93.1 0 208s93.1 208 208 208c48.3 0 92.7-16.4 128-44v16.3c0 6.4 2.5 12.5 7 17l99.7 99.7c9.4 9.4 24.6 9.4 33.9 0l28.3-28.3c9.4-9.4 9.4-24.6.1-34zM208 336c-70.7 0-128-57.2-128-128 0-70.7 57.2-128 128-128 70.7 0 128 57.2 128 128 0 70.7-57.2 128-128 128z\"></path></svg></div>\t\t\t\t</div>\n\t\t\t\t\t\t\t\t<div class=\"lk-search-form__container\">\n\t\t\t\t\t<label class=\"lk-screen-only\" for=\"lk-search-form-71cbabf\">Search</label>\n\n\t\t\t\t\t\n\t\t\t\t\t<input id=\"lk-search-form-71cbabf\" placeholder=\"Search...\" class=\"lk-search-form__input\" type=\"search\" name=\"s\" value=\"\">\n\t\t\t\t\t\n\t\t\t\t\t\n\t\t\t\t\t\t\t\t\t\t<div class=\"lk-dialog-lightbox-close-button lk-dialog-close-button\" role=\"button\" tabindex=\"0\" aria-label=\"Close this search box.\">\n\t\t\t\t\t\t<svg aria-hidden=\"true\" class=\"lk-font-icon-svg lk-eicon-close\" viewBox=\"0 0 1000 1000\" xmlns=\"http://www.w3.org/2000/svg\"><path d=\"M742 167L500 408 258 167C246 154 233 150 217 150 196 150 179 158 167 167 154 179 150 196 150 212 150 229 154 242 171 254L408 500 167 742C138 771 138 800 167 829 196 858 225 858 254 829L496 587 738 829C750 842 767 846 783 846 800 846 817 842 829 829 842 817 846 804 846 783 846 767 842 750 829 737L588 500 833 258C863 229 863 200 833 171 804 137 775 137 742 167Z\"></path></svg>\t\t\t\t\t</div>\n\t\t\t\t\t\t\t\t\t</div>\n\t\t\t</form>\n\t\t</search>\n\t\t\t\t\t\t</div>\n\t\t\t\t"
+           }
+          ]
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}

@@ -1,0 +1,10 @@
+# Keep files as they are (LF); binary files untouched
+* text=auto eol=lf
+*.png binary
+*.jpg binary
+*.webp binary
+*.woff binary
+*.woff2 binary
+*.ttf binary
+*.eot binary
+*.gz binary

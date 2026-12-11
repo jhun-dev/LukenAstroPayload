@@ -1,0 +1,8 @@
+---
+import WpLayout from '../layouts/WpLayout.astro';
+import { getPage, renderPage } from '../lib/wp';
+const m = (await getPage('404'))!;
+---
+<WpLayout head={m.head} bodyClass={m.bodyClass} css={m.css}>
+  <Fragment set:html={renderPage(m)} />
+</WpLayout>

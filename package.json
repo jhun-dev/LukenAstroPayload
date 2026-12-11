@@ -1,0 +1,20 @@
+{
+  "name": "luken-astro-payload",
+  "private": true,
+  "workspaces": [
+    "apps/*"
+  ],
+  "scripts": {
+    "dev": "npm run dev --workspace=@luken/web",
+    "dev:web": "npm run dev --workspace=@luken/web",
+    "dev:cms": "npm run dev --workspace=@luken/cms",
+    "build": "npm run build --workspace=@luken/web",
+    "build:web": "npm run build --workspace=@luken/web",
+    "build:cms": "npm run build --workspace=@luken/cms",
+    "seed": "npm run seed --workspace=@luken/cms",
+    "deploy:web": "npm run deploy --workspace=@luken/web"
+  },
+  "engines": {
+    "node": ">=22.23.4"
+  }
+}

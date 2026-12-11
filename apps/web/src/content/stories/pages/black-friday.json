@@ -1,0 +1,484 @@
+{
+ "name": "Black Friday Website Deals",
+ "slug": "black-friday",
+ "path": "/black-friday/",
+ "content": {
+  "_uid": "f70eb281-bbfa-4aa8-a44a-b55b71698ce0",
+  "component": "page",
+  "title": "Black Friday Website Deals",
+  "path": "/black-friday/",
+  "date": "2026-11-22T00:20:43Z",
+  "seo_head": "<title>Black Friday Website Design Deals 2026 | Luken Digital</title>\n<meta name=\"description\" content=\"Save up to $751 on professional website design with Luken Digital's Black Friday sale. Landing pages and 5-page websites. Ends Nov. 30!\">\n<meta name=\"robots\" content=\"index, follow, max-snippet:-1, max-video-preview:-1, max-image-preview:large\">\n<meta property=\"og:locale\" content=\"en_US\">\n<meta property=\"og:type\" content=\"article\">\n<meta property=\"og:title\" content=\"Black Friday Website Design Deals 2026 | Luken Digital\">\n<meta property=\"og:description\" content=\"Save up to $751 on professional website design with Luken Digital's Black Friday sale. Landing pages and 5-page websites. Ends Nov. 30!\">\n<meta property=\"og:url\" content=\"https://lukendigital.com/black-friday/\">\n<meta property=\"og:site_name\" content=\"Luken Digital, LLC\">\n<meta property=\"og:updated_time\" content=\"2026-11-23T21:16:08-06:00\">\n<meta property=\"article:published_time\" content=\"2026-11-21T18:20:43-06:00\">\n<meta property=\"article:modified_time\" content=\"2026-11-23T21:16:08-06:00\">\n<meta name=\"twitter:card\" content=\"summary_large_image\">\n<meta name=\"twitter:title\" content=\"Black Friday Website Design Deals 2026 | Luken Digital\">\n<meta name=\"twitter:description\" content=\"Save up to $751 on professional website design with Luken Digital's Black Friday sale. Landing pages and 5-page websites. Ends Nov. 30!\">\n<meta name=\"twitter:label1\" content=\"Time to read\">\n<meta name=\"twitter:data1\" content=\"3 minutes\">\n<link rel=\"canonical\" href=\"https://lukendigital.com/black-friday/\">\n<script type=\"application/ld+json\">{\"@context\":\"https:\\/\\/schema.org\",\"@type\":\"FAQPage\",\"mainEntity\":[{\"@type\":\"Question\",\"name\":\"When does the promotion end?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"<p>Inquiries close November 30, 2026, at 11:59 PM Central Time, or when all five spots are reserved.<\\/p>\"}},{\"@type\":\"Question\",\"name\":\"Does submitting the form reserve my spot?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"<p>It holds your Black Friday price while we review your project. Your spot is reserved once your signed agreement and 50% deposit are received, by December 4.<\\/p>\"}},{\"@type\":\"Question\",\"name\":\"Do I have to pay the full amount upfront?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"<p>No. A 50% deposit secures your project. The remaining balance follows the schedule in your signed agreement.<\\/p>\"}},{\"@type\":\"Question\",\"name\":\"Is the deposit refundable?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"<p>The deposit is non-refundable once your project is scheduled.<\\/p>\"}},{\"@type\":\"Question\",\"name\":\"Can my website be built in 2027?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"<p>Yes. Lock in your price now and schedule your build for 2027, based on availability.<\\/p>\"}},{\"@type\":\"Question\",\"name\":\"Can I add more pages or features?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"<p>Absolutely. Additional pages, e-commerce, advanced integrations, and other custom features are quoted separately.<\\/p>\"}},{\"@type\":\"Question\",\"name\":\"Does this include hosting and a domain?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"<p>No. Hosting and domain registration are separate from the promotional design packages.<\\/p>\"}},{\"@type\":\"Question\",\"name\":\"What if I already have a website?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"<p>Redesigns qualify. Tell us about your current site in the form and we&#8217;ll confirm the scope.<\\/p>\"}}]}</script>",
+  "body_class": "lk-wp-page-template lk-wp-page-template-elementor_header_footer lk-wp-page lk-wp-custom-logo lk-wp-embed-responsive lk-wp-theme-hello-elementor lk-wp-ally-default lk-wp-hello-elementor-default lk-default lk-template-full-width lk-kit-6103 lk-page lk-page-12031",
+  "css": "/wp-css/30c7d15eec.css",
+  "popups": "",
+  "search_title_only": false,
+  "wrappers": "[{\"tag\":\"div\",\"class\":\"lk lk-doc-12031\",\"attrs\":{\"data-elementor-type\":\"wp-page\",\"data-elementor-id\":\"12031\",\"data-elementor-post-type\":\"page\"}}]",
+  "body": [
+   {
+    "_uid": "f293d525-21b8-45e0-a756-d69feaa0a1ba",
+    "component": "section",
+    "tag": "section",
+    "el_id": "843e6e5",
+    "css_class": "lk-section lk-top-section lk-el lk-el-843e6e5 lk-section-boxed lk-section-height-default lk-section-height-default",
+    "attrs": "{\"data-id\":\"843e6e5\",\"data-element_type\":\"section\",\"data-e-type\":\"section\",\"id\":\"bf-hero\",\"data-settings\":\"{\\\"background_background\\\":\\\"classic\\\"}\"}",
+    "wrappers": "[{\"tag\":\"div\",\"class\":\"lk-container lk-column-gap-default\"}]",
+    "body": [
+     {
+      "_uid": "17ac5c60-0405-43ab-a9e5-4d81ed676d15",
+      "component": "column",
+      "tag": "div",
+      "el_id": "661ffe7",
+      "css_class": "lk-column lk-col-100 lk-top-column lk-el lk-el-661ffe7",
+      "attrs": "{\"data-id\":\"661ffe7\",\"data-element_type\":\"column\",\"data-e-type\":\"column\"}",
+      "wrappers": "[{\"tag\":\"div\",\"class\":\"lk-w-wrap lk-el-populated\"}]",
+      "body": [
+       {
+        "_uid": "eeb27e3c-e265-40d5-a7c0-8b193b736ba8",
+        "el_id": "a4ee92d",
+        "widget_type": "heading",
+        "css_class": "lk-el lk-el-a4ee92d lk-eyebrow lk-widget lk-w-heading",
+        "attrs": "{\"data-id\":\"a4ee92d\",\"data-element_type\":\"widget\",\"data-e-type\":\"widget\",\"data-widget_type\":\"heading.default\"}",
+        "component": "heading",
+        "title": "Black Friday · November 27 to 30, 2026",
+        "link": "",
+        "template": "\n\t\t\t\t<div class=\"lk-w-container\">\n\t\t\t\t\t<h4 class=\"lk-heading-title lk-size-default\">{{lk:title}}</h4>\t\t\t\t</div>\n\t\t\t\t"
+       },
+       {
+        "_uid": "827454ea-534b-46a3-a5f0-d683930c7d26",
+        "el_id": "39e73bc",
+        "widget_type": "heading",
+        "css_class": "lk-el lk-el-39e73bc lk-hero lk-widget lk-w-heading",
+        "attrs": "{\"data-id\":\"39e73bc\",\"data-element_type\":\"widget\",\"data-e-type\":\"widget\",\"data-widget_type\":\"heading.default\"}",
+        "component": "heading",
+        "title": "BLACK FRIDAY.<br>BIG WEBSITE ENERGY.",
+        "link": "",
+        "template": "\n\t\t\t\t<div class=\"lk-w-container\">\n\t\t\t\t\t<h1 class=\"lk-heading-title lk-size-default\">{{lk:title}}</h1>\t\t\t\t</div>\n\t\t\t\t"
+       },
+       {
+        "_uid": "5d46b328-2653-429f-ab1c-606cd8d94fa5",
+        "el_id": "1b93250",
+        "widget_type": "heading",
+        "css_class": "lk-el lk-el-1b93250 lk-bf-italic lk-widget lk-w-heading",
+        "attrs": "{\"data-id\":\"1b93250\",\"data-element_type\":\"widget\",\"data-e-type\":\"widget\",\"data-widget_type\":\"heading.default\"}",
+        "component": "heading",
+        "title": "Your 2027 website glow-up starts now.",
+        "link": "",
+        "template": "\n\t\t\t\t<div class=\"lk-w-container\">\n\t\t\t\t\t<p class=\"lk-heading-title lk-size-default\">{{lk:title}}</p>\t\t\t\t</div>\n\t\t\t\t"
+       },
+       {
+        "_uid": "bae2d2b5-c2d4-4515-a21d-69c7359e435d",
+        "el_id": "c5956ef",
+        "widget_type": "text-editor",
+        "css_class": "lk-el lk-el-c5956ef lk-bf-lead lk-widget lk-w-text-editor",
+        "attrs": "{\"data-id\":\"c5956ef\",\"data-element_type\":\"widget\",\"data-e-type\":\"widget\",\"data-widget_type\":\"text-editor.default\"}",
+        "component": "text_editor",
+        "content": "<p>Your business has big goals. Your website should be ready to support them. For four days only, Luken Digital is offering exclusive Black Friday pricing on professional website design.</p>",
+        "template": "\n\t\t\t\t<div class=\"lk-w-container\">\n\t\t\t\t\t\t\t\t\t{{lk:content}}\t\t\t\t\t\t\t\t</div>\n\t\t\t\t"
+       },
+       {
+        "_uid": "02eb1721-0db6-4e27-ab4f-5071415f7713",
+        "el_id": "2bc326f",
+        "widget_type": "heading",
+        "css_class": "lk-el lk-el-2bc326f lk-eyebrow lk-widget lk-w-heading",
+        "attrs": "{\"data-id\":\"2bc326f\",\"data-element_type\":\"widget\",\"data-e-type\":\"widget\",\"data-widget_type\":\"heading.default\"}",
+        "component": "heading",
+        "title": "Our prices are increasing in 2027. Your chance to save is right now.",
+        "link": "",
+        "template": "\n\t\t\t\t<div class=\"lk-w-container\">\n\t\t\t\t\t<h4 class=\"lk-heading-title lk-size-default\">{{lk:title}}</h4>\t\t\t\t</div>\n\t\t\t\t"
+       },
+       {
+        "_uid": "f94df991-ce60-4a58-a4a7-d63371f12346",
+        "el_id": "e093892",
+        "widget_type": "button",
+        "css_class": "lk-el lk-el-e093892 lk-align-center lk-widget lk-w-button",
+        "attrs": "{\"data-id\":\"e093892\",\"data-element_type\":\"widget\",\"data-e-type\":\"widget\",\"data-widget_type\":\"button.default\"}",
+        "component": "button",
+        "text": "Claim your Black Friday deal",
+        "link": "#bf-form",
+        "template": "\n\t\t\t\t<div class=\"lk-w-container\">\n\t\t\t\t\t\t\t\t\t<div class=\"lk-button-wrapper\">\n\t\t\t\t\t<a class=\"lk-button lk-button-link lk-size-sm\" href=\"{{lk:link}}\">\n\t\t\t\t\t\t<span class=\"lk-button-content-wrapper\">\n\t\t\t\t\t\t\t\t\t<span class=\"lk-button-text\">{{lk:text}}</span>\n\t\t\t\t\t</span>\n\t\t\t\t\t</a>\n\t\t\t\t</div>\n\t\t\t\t\t\t\t\t</div>\n\t\t\t\t"
+       },
+       {
+        "_uid": "29136654-df35-4703-ae1a-c223321d2567",
+        "el_id": "42d7fcb",
+        "widget_type": "text-editor",
+        "css_class": "lk-el lk-el-42d7fcb lk-bf-small lk-widget lk-w-text-editor",
+        "attrs": "{\"data-id\":\"42d7fcb\",\"data-element_type\":\"widget\",\"data-e-type\":\"widget\",\"data-widget_type\":\"text-editor.default\"}",
+        "component": "text_editor",
+        "content": "<p>November 27 to 30, 2026 · Ends 11:59 PM Central · Only 5 promotional spots</p>",
+        "template": "\n\t\t\t\t<div class=\"lk-w-container\">\n\t\t\t\t\t\t\t\t\t{{lk:content}}\t\t\t\t\t\t\t\t</div>\n\t\t\t\t"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "_uid": "58f020e6-6ff4-4e53-aeb7-ff772c54154b",
+    "component": "section",
+    "tag": "section",
+    "el_id": "55e2f53",
+    "css_class": "lk-section lk-top-section lk-el lk-el-55e2f53 lk-section-boxed lk-section-height-default lk-section-height-default",
+    "attrs": "{\"data-id\":\"55e2f53\",\"data-element_type\":\"section\",\"data-e-type\":\"section\",\"id\":\"bf-deals\",\"data-settings\":\"{\\\"background_background\\\":\\\"classic\\\"}\"}",
+    "wrappers": "[{\"tag\":\"div\",\"class\":\"lk-container lk-column-gap-default\"}]",
+    "body": [
+     {
+      "_uid": "79cfffac-44d7-49bd-a42a-25c40481e866",
+      "component": "column",
+      "tag": "div",
+      "el_id": "9b46a40",
+      "css_class": "lk-column lk-col-100 lk-top-column lk-el lk-el-9b46a40",
+      "attrs": "{\"data-id\":\"9b46a40\",\"data-element_type\":\"column\",\"data-e-type\":\"column\"}",
+      "wrappers": "[{\"tag\":\"div\",\"class\":\"lk-w-wrap lk-el-populated\"}]",
+      "body": [
+       {
+        "_uid": "20f05cea-265c-4a4d-a538-02adf7fb345c",
+        "el_id": "ee0ffc3",
+        "widget_type": "heading",
+        "css_class": "lk-el lk-el-ee0ffc3 lk-eyebrow lk-widget lk-w-heading",
+        "attrs": "{\"data-id\":\"ee0ffc3\",\"data-element_type\":\"widget\",\"data-e-type\":\"widget\",\"data-widget_type\":\"heading.default\"}",
+        "component": "heading",
+        "title": "The Black Friday deals",
+        "link": "",
+        "template": "\n\t\t\t\t<div class=\"lk-w-container\">\n\t\t\t\t\t<h4 class=\"lk-heading-title lk-size-default\">{{lk:title}}</h4>\t\t\t\t</div>\n\t\t\t\t"
+       },
+       {
+        "_uid": "cc6fbf8d-afb3-4c5f-aca6-05a85ee08e1d",
+        "el_id": "193cafa",
+        "widget_type": "heading",
+        "css_class": "lk-el lk-el-193cafa lk-widget lk-w-heading",
+        "attrs": "{\"data-id\":\"193cafa\",\"data-element_type\":\"widget\",\"data-e-type\":\"widget\",\"data-widget_type\":\"heading.default\"}",
+        "component": "heading",
+        "title": "Two ways to <span class=\"lk-color\">glow up</span>",
+        "link": "",
+        "template": "\n\t\t\t\t<div class=\"lk-w-container\">\n\t\t\t\t\t<h2 class=\"lk-heading-title lk-size-default\">{{lk:title}}</h2>\t\t\t\t</div>\n\t\t\t\t"
+       },
+       {
+        "_uid": "5cfc98da-0a07-46b6-a903-8740b2029a76",
+        "el_id": "4a4f40c",
+        "widget_type": "html",
+        "css_class": "lk-el lk-el-4a4f40c lk-widget lk-w-html",
+        "attrs": "{\"data-id\":\"4a4f40c\",\"data-element_type\":\"widget\",\"data-e-type\":\"widget\",\"data-widget_type\":\"html.default\"}",
+        "component": "widget",
+        "html": "\n\t\t\t\t<div class=\"lk-w-container\">\n\t\t\t\t\t<div class=\"lk-bf-cards\"><div class=\"lk-bf-card\"><p class=\"lk-bf-opt\">Option 1</p><h3 class=\"lk-bf-name\">The Landing Page Glow-Up</h3><p class=\"lk-bf-price\">$1,199</p><p class=\"lk-bf-reg\">Regularly $1,500 · Save $301</p><p class=\"lk-bf-desc\">A professional, strategically designed landing page that makes a memorable first impression.</p><p class=\"lk-bf-fit\"><strong>Perfect for:</strong> new businesses and startups, single-service businesses, promotional campaigns, lead generation.</p><a class=\"lk-button lk-bf-btn\" href=\"#bf-form\">I want the landing page deal</a></div><div class=\"lk-bf-card lk-bf-featured\"><span class=\"lk-bf-badge\">Best value</span><p class=\"lk-bf-opt\">Option 2</p><h3 class=\"lk-bf-name\">The Complete Website Glow-Up</h3><p class=\"lk-bf-price\">$2,249</p><p class=\"lk-bf-reg\">Regularly $3,000 · Save $751</p><p class=\"lk-bf-desc\">A polished five-page website built to showcase your business and make it easy for customers to connect with you.</p><p class=\"lk-bf-fit\"><strong>Perfect for:</strong> established small businesses, service-based businesses, outdated websites, growing brands ready for a refresh.</p><a class=\"lk-button lk-bf-btn\" href=\"#bf-form\">I want the 5-page website deal</a></div></div>\t\t\t\t</div>\n\t\t\t\t"
+       },
+       {
+        "_uid": "445533c0-a0c2-4672-a70b-73481a522a5d",
+        "el_id": "08ac625",
+        "widget_type": "html",
+        "css_class": "lk-el lk-el-08ac625 lk-widget lk-w-html",
+        "attrs": "{\"data-id\":\"08ac625\",\"data-element_type\":\"widget\",\"data-e-type\":\"widget\",\"data-widget_type\":\"html.default\"}",
+        "component": "widget",
+        "html": "\n\t\t\t\t<div class=\"lk-w-container\">\n\t\t\t\t\t<div class=\"lk-bf-includes\"><p class=\"lk-bf-inc-title\">Both packages include</p><ul><li>Custom design (one page or five pages)</li><li>Mobile-responsive layout</li><li>Contact or lead generation form</li><li>Basic on-page SEO setup</li><li>Social media integration</li><li>2 rounds of revisions</li></ul></div>\t\t\t\t</div>\n\t\t\t\t"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "_uid": "4dd68716-1018-48e9-a417-76716f38c27a",
+    "component": "section",
+    "tag": "section",
+    "el_id": "27c2df1",
+    "css_class": "lk-section lk-top-section lk-el lk-el-27c2df1 lk-section-boxed lk-section-height-default lk-section-height-default",
+    "attrs": "{\"data-id\":\"27c2df1\",\"data-element_type\":\"section\",\"data-e-type\":\"section\",\"id\":\"bf-why\",\"data-settings\":\"{\\\"background_background\\\":\\\"classic\\\"}\"}",
+    "wrappers": "[{\"tag\":\"div\",\"class\":\"lk-container lk-column-gap-default\"}]",
+    "body": [
+     {
+      "_uid": "f381422f-089e-4f83-a326-0cfd27239549",
+      "component": "column",
+      "tag": "div",
+      "el_id": "377333b",
+      "css_class": "lk-column lk-col-100 lk-top-column lk-el lk-el-377333b",
+      "attrs": "{\"data-id\":\"377333b\",\"data-element_type\":\"column\",\"data-e-type\":\"column\"}",
+      "wrappers": "[{\"tag\":\"div\",\"class\":\"lk-w-wrap lk-el-populated\"}]",
+      "body": [
+       {
+        "_uid": "178544ea-d75e-4c99-a48e-bceb0b59e022",
+        "el_id": "aed0240",
+        "widget_type": "heading",
+        "css_class": "lk-el lk-el-aed0240 lk-eyebrow lk-widget lk-w-heading",
+        "attrs": "{\"data-id\":\"aed0240\",\"data-element_type\":\"widget\",\"data-e-type\":\"widget\",\"data-widget_type\":\"heading.default\"}",
+        "component": "heading",
+        "title": "Why upgrade",
+        "link": "",
+        "template": "\n\t\t\t\t<div class=\"lk-w-container\">\n\t\t\t\t\t<h4 class=\"lk-heading-title lk-size-default\">{{lk:title}}</h4>\t\t\t\t</div>\n\t\t\t\t"
+       },
+       {
+        "_uid": "6308c903-aaa0-4209-afaf-c7273400128f",
+        "el_id": "f292406",
+        "widget_type": "heading",
+        "css_class": "lk-el lk-el-f292406 lk-widget lk-w-heading",
+        "attrs": "{\"data-id\":\"f292406\",\"data-element_type\":\"widget\",\"data-e-type\":\"widget\",\"data-widget_type\":\"heading.default\"}",
+        "component": "heading",
+        "title": "Your business has grown. <span class=\"lk-color\">Has your website kept up?</span>",
+        "link": "",
+        "template": "\n\t\t\t\t<div class=\"lk-w-container\">\n\t\t\t\t\t<h2 class=\"lk-heading-title lk-size-default\">{{lk:title}}</h2>\t\t\t\t</div>\n\t\t\t\t"
+       },
+       {
+        "_uid": "6206b4b6-5075-4b7d-a407-c21f7b523565",
+        "el_id": "419c5f4",
+        "widget_type": "text-editor",
+        "css_class": "lk-el lk-el-419c5f4 lk-bf-lead-dark lk-widget lk-w-text-editor",
+        "attrs": "{\"data-id\":\"419c5f4\",\"data-element_type\":\"widget\",\"data-e-type\":\"widget\",\"data-widget_type\":\"text-editor.default\"}",
+        "component": "text_editor",
+        "content": "<p>Your website shouldn’t look like it was built a decade ago, and it definitely shouldn’t make customers wonder if you’re still in business. A great website should:</p>",
+        "template": "\n\t\t\t\t<div class=\"lk-w-container\">\n\t\t\t\t\t\t\t\t\t{{lk:content}}\t\t\t\t\t\t\t\t</div>\n\t\t\t\t"
+       },
+       {
+        "_uid": "64888833-b6c1-4a9d-ab4f-fb8125f789e0",
+        "el_id": "a1fe117",
+        "widget_type": "html",
+        "css_class": "lk-el lk-el-a1fe117 lk-widget lk-w-html",
+        "attrs": "{\"data-id\":\"a1fe117\",\"data-element_type\":\"widget\",\"data-e-type\":\"widget\",\"data-widget_type\":\"html.default\"}",
+        "component": "widget",
+        "html": "\n\t\t\t\t<div class=\"lk-w-container\">\n\t\t\t\t\t<ul class=\"lk-bf-checks\"><li>Make a strong first impression.</li><li>Reflect your brand and professionalism.</li><li>Make it easy for customers to find what they need.</li><li>Work beautifully on phones, tablets, and desktops.</li><li>Encourage visitors to take the next step.</li></ul><p class=\"lk-bf-note\">A better website isn't just a design upgrade. It's an investment in your business.</p>\t\t\t\t</div>\n\t\t\t\t"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "_uid": "d5025c01-deed-4f1f-a620-428e48573a65",
+    "component": "section",
+    "tag": "section",
+    "el_id": "f913f97",
+    "css_class": "lk-section lk-top-section lk-el lk-el-f913f97 lk-section-boxed lk-section-height-default lk-section-height-default",
+    "attrs": "{\"data-id\":\"f913f97\",\"data-element_type\":\"section\",\"data-e-type\":\"section\",\"id\":\"bf-2027\",\"data-settings\":\"{\\\"background_background\\\":\\\"classic\\\"}\"}",
+    "wrappers": "[{\"tag\":\"div\",\"class\":\"lk-container lk-column-gap-default\"}]",
+    "body": [
+     {
+      "_uid": "3dd081c8-9228-4bed-ae3e-6d2cb700b53f",
+      "component": "column",
+      "tag": "div",
+      "el_id": "ab354fb",
+      "css_class": "lk-column lk-col-100 lk-top-column lk-el lk-el-ab354fb",
+      "attrs": "{\"data-id\":\"ab354fb\",\"data-element_type\":\"column\",\"data-e-type\":\"column\"}",
+      "wrappers": "[{\"tag\":\"div\",\"class\":\"lk-w-wrap lk-el-populated\"}]",
+      "body": [
+       {
+        "_uid": "78d06c73-9f25-4f25-aba7-35dcaf4acf17",
+        "el_id": "1563cdc",
+        "widget_type": "heading",
+        "css_class": "lk-el lk-el-1563cdc lk-eyebrow lk-widget lk-w-heading",
+        "attrs": "{\"data-id\":\"1563cdc\",\"data-element_type\":\"widget\",\"data-e-type\":\"widget\",\"data-widget_type\":\"heading.default\"}",
+        "component": "heading",
+        "title": "2027 price increase",
+        "link": "",
+        "template": "\n\t\t\t\t<div class=\"lk-w-container\">\n\t\t\t\t\t<h4 class=\"lk-heading-title lk-size-default\">{{lk:title}}</h4>\t\t\t\t</div>\n\t\t\t\t"
+       },
+       {
+        "_uid": "4fde7f77-5e98-4cb2-a6d1-ef9e3f0cbfc5",
+        "el_id": "7219516",
+        "widget_type": "heading",
+        "css_class": "lk-el lk-el-7219516 lk-widget lk-w-heading",
+        "attrs": "{\"data-id\":\"7219516\",\"data-element_type\":\"widget\",\"data-e-type\":\"widget\",\"data-widget_type\":\"heading.default\"}",
+        "component": "heading",
+        "title": "New year. New prices. <span class=\"lk-color\">Now's your chance.</span>",
+        "link": "",
+        "template": "\n\t\t\t\t<div class=\"lk-w-container\">\n\t\t\t\t\t<h2 class=\"lk-heading-title lk-size-default\">{{lk:title}}</h2>\t\t\t\t</div>\n\t\t\t\t"
+       },
+       {
+        "_uid": "aafeaff9-e8b5-459a-afdf-814697c0a93b",
+        "el_id": "7fcefce",
+        "widget_type": "text-editor",
+        "css_class": "lk-el lk-el-7fcefce lk-bf-lead lk-widget lk-w-text-editor",
+        "attrs": "{\"data-id\":\"7fcefce\",\"data-element_type\":\"widget\",\"data-e-type\":\"widget\",\"data-widget_type\":\"text-editor.default\"}",
+        "component": "text_editor",
+        "content": "<p>Starting January 2027, Luken Digital’s website pricing increases. Our Black Friday promotion lets qualifying businesses lock in special 2026 pricing before those increases take effect.</p>",
+        "template": "\n\t\t\t\t<div class=\"lk-w-container\">\n\t\t\t\t\t\t\t\t\t{{lk:content}}\t\t\t\t\t\t\t\t</div>\n\t\t\t\t"
+       },
+       {
+        "_uid": "4e501984-9486-4eff-a3f1-a183132e3bb9",
+        "el_id": "5a824d8",
+        "widget_type": "html",
+        "css_class": "lk-el lk-el-5a824d8 lk-widget lk-w-html",
+        "attrs": "{\"data-id\":\"5a824d8\",\"data-element_type\":\"widget\",\"data-e-type\":\"widget\",\"data-widget_type\":\"html.default\"}",
+        "component": "widget",
+        "html": "\n\t\t\t\t<div class=\"lk-w-container\">\n\t\t\t\t\t<div class=\"lk-bf-table\"><div class=\"lk-bf-tr lk-bf-th\"><span>Package</span><span>Black Friday</span><span>2027 price</span></div><div class=\"lk-bf-tr\"><span>Landing Page</span><span class=\"lk-bf-now\">$1,199</span><span class=\"lk-bf-later\">$2,000</span></div><div class=\"lk-bf-tr\"><span>5-Page Website</span><span class=\"lk-bf-now\">$2,249</span><span class=\"lk-bf-later\">from $3,500</span></div></div>\t\t\t\t</div>\n\t\t\t\t"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "_uid": "9019bdce-79f3-4d09-ae92-4a549540036a",
+    "component": "section",
+    "tag": "section",
+    "el_id": "c6e4389",
+    "css_class": "lk-section lk-top-section lk-el lk-el-c6e4389 lk-section-boxed lk-section-height-default lk-section-height-default",
+    "attrs": "{\"data-id\":\"c6e4389\",\"data-element_type\":\"section\",\"data-e-type\":\"section\",\"id\":\"bf-how\",\"data-settings\":\"{\\\"background_background\\\":\\\"classic\\\"}\"}",
+    "wrappers": "[{\"tag\":\"div\",\"class\":\"lk-container lk-column-gap-default\"}]",
+    "body": [
+     {
+      "_uid": "7e3c8892-084e-4447-aac9-8831f8c54ef0",
+      "component": "column",
+      "tag": "div",
+      "el_id": "30567f0",
+      "css_class": "lk-column lk-col-100 lk-top-column lk-el lk-el-30567f0",
+      "attrs": "{\"data-id\":\"30567f0\",\"data-element_type\":\"column\",\"data-e-type\":\"column\"}",
+      "wrappers": "[{\"tag\":\"div\",\"class\":\"lk-w-wrap lk-el-populated\"}]",
+      "body": [
+       {
+        "_uid": "cb732da7-8929-446d-a391-d06c17bd16c3",
+        "el_id": "0e4cafd",
+        "widget_type": "heading",
+        "css_class": "lk-el lk-el-0e4cafd lk-eyebrow lk-widget lk-w-heading",
+        "attrs": "{\"data-id\":\"0e4cafd\",\"data-element_type\":\"widget\",\"data-e-type\":\"widget\",\"data-widget_type\":\"heading.default\"}",
+        "component": "heading",
+        "title": "How it works",
+        "link": "",
+        "template": "\n\t\t\t\t<div class=\"lk-w-container\">\n\t\t\t\t\t<h4 class=\"lk-heading-title lk-size-default\">{{lk:title}}</h4>\t\t\t\t</div>\n\t\t\t\t"
+       },
+       {
+        "_uid": "e643e623-7593-458d-aad7-32b9a87fc273",
+        "el_id": "16c4183",
+        "widget_type": "heading",
+        "css_class": "lk-el lk-el-16c4183 lk-widget lk-w-heading",
+        "attrs": "{\"data-id\":\"16c4183\",\"data-element_type\":\"widget\",\"data-e-type\":\"widget\",\"data-widget_type\":\"heading.default\"}",
+        "component": "heading",
+        "title": "Five steps to <span class=\"lk-color\">your new website</span>",
+        "link": "",
+        "template": "\n\t\t\t\t<div class=\"lk-w-container\">\n\t\t\t\t\t<h2 class=\"lk-heading-title lk-size-default\">{{lk:title}}</h2>\t\t\t\t</div>\n\t\t\t\t"
+       },
+       {
+        "_uid": "00a51e17-68ad-40d4-ab0a-3ae08d8048de",
+        "el_id": "dac21af",
+        "widget_type": "html",
+        "css_class": "lk-el lk-el-dac21af lk-widget lk-w-html",
+        "attrs": "{\"data-id\":\"dac21af\",\"data-element_type\":\"widget\",\"data-e-type\":\"widget\",\"data-widget_type\":\"html.default\"}",
+        "component": "widget",
+        "html": "\n\t\t\t\t<div class=\"lk-w-container\">\n\t\t\t\t\t<ol class=\"lk-bf-steps\"><li><span class=\"lk-bf-num\">01</span><strong>Choose your package.</strong><span>Landing page or five-page website.</span></li><li><span class=\"lk-bf-num\">02</span><strong>Submit your inquiry by November 30.</strong><span>Fill out the form below before 11:59 PM Central to hold your Black Friday price.</span></li><li><span class=\"lk-bf-num\">03</span><strong>Let's talk.</strong><span>We'll review your project and confirm it qualifies for the promotional package.</span></li><li><span class=\"lk-bf-num\">04</span><strong>Secure your spot.</strong><span>Sign your agreement and pay your 50% deposit by December 4.</span></li><li><span class=\"lk-bf-num\">05</span><strong>Let's build.</strong><span>We schedule your project based on availability, including dates in 2027.</span></li></ol>\t\t\t\t</div>\n\t\t\t\t"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "_uid": "dd3e5614-a314-44fa-a98d-01a41220765e",
+    "component": "section",
+    "tag": "section",
+    "el_id": "61c915e",
+    "css_class": "lk-section lk-top-section lk-el lk-el-61c915e lk-section-boxed lk-section-height-default lk-section-height-default",
+    "attrs": "{\"data-id\":\"61c915e\",\"data-element_type\":\"section\",\"data-e-type\":\"section\",\"id\":\"bf-faq\",\"data-settings\":\"{\\\"background_background\\\":\\\"classic\\\"}\"}",
+    "wrappers": "[{\"tag\":\"div\",\"class\":\"lk-container lk-column-gap-default\"}]",
+    "body": [
+     {
+      "_uid": "7f962464-31ab-49d2-a703-504a63eaf2ed",
+      "component": "column",
+      "tag": "div",
+      "el_id": "04b9d0a",
+      "css_class": "lk-column lk-col-100 lk-top-column lk-el lk-el-04b9d0a",
+      "attrs": "{\"data-id\":\"04b9d0a\",\"data-element_type\":\"column\",\"data-e-type\":\"column\"}",
+      "wrappers": "[{\"tag\":\"div\",\"class\":\"lk-w-wrap lk-el-populated\"}]",
+      "body": [
+       {
+        "_uid": "bd1d6fbf-09b1-4bda-a145-17e04ad5d886",
+        "el_id": "0eafc02",
+        "widget_type": "heading",
+        "css_class": "lk-el lk-el-0eafc02 lk-eyebrow lk-widget lk-w-heading",
+        "attrs": "{\"data-id\":\"0eafc02\",\"data-element_type\":\"widget\",\"data-e-type\":\"widget\",\"data-widget_type\":\"heading.default\"}",
+        "component": "heading",
+        "title": "FAQ",
+        "link": "",
+        "template": "\n\t\t\t\t<div class=\"lk-w-container\">\n\t\t\t\t\t<h4 class=\"lk-heading-title lk-size-default\">{{lk:title}}</h4>\t\t\t\t</div>\n\t\t\t\t"
+       },
+       {
+        "_uid": "f146d807-9df9-4f00-af34-38d5babc932a",
+        "el_id": "f9a0d26",
+        "widget_type": "heading",
+        "css_class": "lk-el lk-el-f9a0d26 lk-widget lk-w-heading",
+        "attrs": "{\"data-id\":\"f9a0d26\",\"data-element_type\":\"widget\",\"data-e-type\":\"widget\",\"data-widget_type\":\"heading.default\"}",
+        "component": "heading",
+        "title": "Questions, <span class=\"lk-color\">answered</span>",
+        "link": "",
+        "template": "\n\t\t\t\t<div class=\"lk-w-container\">\n\t\t\t\t\t<h2 class=\"lk-heading-title lk-size-default\">{{lk:title}}</h2>\t\t\t\t</div>\n\t\t\t\t"
+       },
+       {
+        "_uid": "54c108bf-77ff-4787-aff7-24d0ad5ed4ba",
+        "el_id": "03f8716",
+        "widget_type": "accordion",
+        "css_class": "lk-el lk-el-03f8716 lk-bf-acc lk-widget lk-w-accordion",
+        "attrs": "{\"data-id\":\"03f8716\",\"data-element_type\":\"widget\",\"data-e-type\":\"widget\",\"data-widget_type\":\"accordion.default\"}",
+        "component": "widget",
+        "html": "\n\t\t\t\t<div class=\"lk-w-container\">\n\t\t\t\t\t\t\t<div class=\"lk-accordion\">\n\t\t\t\t\t\t\t<div class=\"lk-accordion-item\">\n\t\t\t\t\t<h3 id=\"lk-tab-title-4161\" class=\"lk-tab-title\" data-tab=\"1\" role=\"button\" aria-controls=\"lk-tab-content-4161\" aria-expanded=\"false\">\n\t\t\t\t\t\t\t\t\t\t\t\t\t<span class=\"lk-accordion-icon lk-accordion-icon-left\" aria-hidden=\"true\">\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t<span class=\"lk-accordion-icon-closed\"><svg class=\"lk-font-icon-svg lk-fas-plus\" viewBox=\"0 0 448 512\" xmlns=\"http://www.w3.org/2000/svg\"><path d=\"M416 208H272V64c0-17.67-14.33-32-32-32h-32c-17.67 0-32 14.33-32 32v144H32c-17.67 0-32 14.33-32 32v32c0 17.67 14.33 32 32 32h144v144c0 17.67 14.33 32 32 32h32c17.67 0 32-14.33 32-32V304h144c17.67 0 32-14.33 32-32v-32c0-17.67-14.33-32-32-32z\"></path></svg></span>\n\t\t\t\t\t\t\t\t<span class=\"lk-accordion-icon-opened\"><svg class=\"lk-font-icon-svg lk-fas-minus\" viewBox=\"0 0 448 512\" xmlns=\"http://www.w3.org/2000/svg\"><path d=\"M416 208H32c-17.67 0-32 14.33-32 32v32c0 17.67 14.33 32 32 32h384c17.67 0 32-14.33 32-32v-32c0-17.67-14.33-32-32-32z\"></path></svg></span>\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t</span>\n\t\t\t\t\t\t\t\t\t\t\t\t<a class=\"lk-accordion-title\" tabindex=\"0\">When does the promotion end?</a>\n\t\t\t\t\t</h3>\n\t\t\t\t\t<div id=\"lk-tab-content-4161\" class=\"lk-tab-content lk-clearfix\" data-tab=\"1\" role=\"region\" aria-labelledby=\"lk-tab-title-4161\"><p>Inquiries close November 30, 2026, at 11:59 PM Central Time, or when all five spots are reserved.</p></div>\n\t\t\t\t</div>\n\t\t\t\t\t\t\t<div class=\"lk-accordion-item\">\n\t\t\t\t\t<h3 id=\"lk-tab-title-4162\" class=\"lk-tab-title\" data-tab=\"2\" role=\"button\" aria-controls=\"lk-tab-content-4162\" aria-expanded=\"false\">\n\t\t\t\t\t\t\t\t\t\t\t\t\t<span class=\"lk-accordion-icon lk-accordion-icon-left\" aria-hidden=\"true\">\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t<span class=\"lk-accordion-icon-closed\"><svg class=\"lk-font-icon-svg lk-fas-plus\" viewBox=\"0 0 448 512\" xmlns=\"http://www.w3.org/2000/svg\"><path d=\"M416 208H272V64c0-17.67-14.33-32-32-32h-32c-17.67 0-32 14.33-32 32v144H32c-17.67 0-32 14.33-32 32v32c0 17.67 14.33 32 32 32h144v144c0 17.67 14.33 32 32 32h32c17.67 0 32-14.33 32-32V304h144c17.67 0 32-14.33 32-32v-32c0-17.67-14.33-32-32-32z\"></path></svg></span>\n\t\t\t\t\t\t\t\t<span class=\"lk-accordion-icon-opened\"><svg class=\"lk-font-icon-svg lk-fas-minus\" viewBox=\"0 0 448 512\" xmlns=\"http://www.w3.org/2000/svg\"><path d=\"M416 208H32c-17.67 0-32 14.33-32 32v32c0 17.67 14.33 32 32 32h384c17.67 0 32-14.33 32-32v-32c0-17.67-14.33-32-32-32z\"></path></svg></span>\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t</span>\n\t\t\t\t\t\t\t\t\t\t\t\t<a class=\"lk-accordion-title\" tabindex=\"0\">Does submitting the form reserve my spot?</a>\n\t\t\t\t\t</h3>\n\t\t\t\t\t<div id=\"lk-tab-content-4162\" class=\"lk-tab-content lk-clearfix\" data-tab=\"2\" role=\"region\" aria-labelledby=\"lk-tab-title-4162\"><p>It holds your Black Friday price while we review your project. Your spot is reserved once your signed agreement and 50% deposit are received, by December 4.</p></div>\n\t\t\t\t</div>\n\t\t\t\t\t\t\t<div class=\"lk-accordion-item\">\n\t\t\t\t\t<h3 id=\"lk-tab-title-4163\" class=\"lk-tab-title\" data-tab=\"3\" role=\"button\" aria-controls=\"lk-tab-content-4163\" aria-expanded=\"false\">\n\t\t\t\t\t\t\t\t\t\t\t\t\t<span class=\"lk-accordion-icon lk-accordion-icon-left\" aria-hidden=\"true\">\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t<span class=\"lk-accordion-icon-closed\"><svg class=\"lk-font-icon-svg lk-fas-plus\" viewBox=\"0 0 448 512\" xmlns=\"http://www.w3.org/2000/svg\"><path d=\"M416 208H272V64c0-17.67-14.33-32-32-32h-32c-17.67 0-32 14.33-32 32v144H32c-17.67 0-32 14.33-32 32v32c0 17.67 14.33 32 32 32h144v144c0 17.67 14.33 32 32 32h32c17.67 0 32-14.33 32-32V304h144c17.67 0 32-14.33 32-32v-32c0-17.67-14.33-32-32-32z\"></path></svg></span>\n\t\t\t\t\t\t\t\t<span class=\"lk-accordion-icon-opened\"><svg class=\"lk-font-icon-svg lk-fas-minus\" viewBox=\"0 0 448 512\" xmlns=\"http://www.w3.org/2000/svg\"><path d=\"M416 208H32c-17.67 0-32 14.33-32 32v32c0 17.67 14.33 32 32 32h384c17.67 0 32-14.33 32-32v-32c0-17.67-14.33-32-32-32z\"></path></svg></span>\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t</span>\n\t\t\t\t\t\t\t\t\t\t\t\t<a class=\"lk-accordion-title\" tabindex=\"0\">Do I have to pay the full amount upfront?</a>\n\t\t\t\t\t</h3>\n\t\t\t\t\t<div id=\"lk-tab-content-4163\" class=\"lk-tab-content lk-clearfix\" data-tab=\"3\" role=\"region\" aria-labelledby=\"lk-tab-title-4163\"><p>No. A 50% deposit secures your project. The remaining balance follows the schedule in your signed agreement.</p></div>\n\t\t\t\t</div>\n\t\t\t\t\t\t\t<div class=\"lk-accordion-item\">\n\t\t\t\t\t<h3 id=\"lk-tab-title-4164\" class=\"lk-tab-title\" data-tab=\"4\" role=\"button\" aria-controls=\"lk-tab-content-4164\" aria-expanded=\"false\">\n\t\t\t\t\t\t\t\t\t\t\t\t\t<span class=\"lk-accordion-icon lk-accordion-icon-left\" aria-hidden=\"true\">\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t<span class=\"lk-accordion-icon-closed\"><svg class=\"lk-font-icon-svg lk-fas-plus\" viewBox=\"0 0 448 512\" xmlns=\"http://www.w3.org/2000/svg\"><path d=\"M416 208H272V64c0-17.67-14.33-32-32-32h-32c-17.67 0-32 14.33-32 32v144H32c-17.67 0-32 14.33-32 32v32c0 17.67 14.33 32 32 32h144v144c0 17.67 14.33 32 32 32h32c17.67 0 32-14.33 32-32V304h144c17.67 0 32-14.33 32-32v-32c0-17.67-14.33-32-32-32z\"></path></svg></span>\n\t\t\t\t\t\t\t\t<span class=\"lk-accordion-icon-opened\"><svg class=\"lk-font-icon-svg lk-fas-minus\" viewBox=\"0 0 448 512\" xmlns=\"http://www.w3.org/2000/svg\"><path d=\"M416 208H32c-17.67 0-32 14.33-32 32v32c0 17.67 14.33 32 32 32h384c17.67 0 32-14.33 32-32v-32c0-17.67-14.33-32-32-32z\"></path></svg></span>\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t</span>\n\t\t\t\t\t\t\t\t\t\t\t\t<a class=\"lk-accordion-title\" tabindex=\"0\">Is the deposit refundable?</a>\n\t\t\t\t\t</h3>\n\t\t\t\t\t<div id=\"lk-tab-content-4164\" class=\"lk-tab-content lk-clearfix\" data-tab=\"4\" role=\"region\" aria-labelledby=\"lk-tab-title-4164\"><p>The deposit is non-refundable once your project is scheduled.</p></div>\n\t\t\t\t</div>\n\t\t\t\t\t\t\t<div class=\"lk-accordion-item\">\n\t\t\t\t\t<h3 id=\"lk-tab-title-4165\" class=\"lk-tab-title\" data-tab=\"5\" role=\"button\" aria-controls=\"lk-tab-content-4165\" aria-expanded=\"false\">\n\t\t\t\t\t\t\t\t\t\t\t\t\t<span class=\"lk-accordion-icon lk-accordion-icon-left\" aria-hidden=\"true\">\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t<span class=\"lk-accordion-icon-closed\"><svg class=\"lk-font-icon-svg lk-fas-plus\" viewBox=\"0 0 448 512\" xmlns=\"http://www.w3.org/2000/svg\"><path d=\"M416 208H272V64c0-17.67-14.33-32-32-32h-32c-17.67 0-32 14.33-32 32v144H32c-17.67 0-32 14.33-32 32v32c0 17.67 14.33 32 32 32h144v144c0 17.67 14.33 32 32 32h32c17.67 0 32-14.33 32-32V304h144c17.67 0 32-14.33 32-32v-32c0-17.67-14.33-32-32-32z\"></path></svg></span>\n\t\t\t\t\t\t\t\t<span class=\"lk-accordion-icon-opened\"><svg class=\"lk-font-icon-svg lk-fas-minus\" viewBox=\"0 0 448 512\" xmlns=\"http://www.w3.org/2000/svg\"><path d=\"M416 208H32c-17.67 0-32 14.33-32 32v32c0 17.67 14.33 32 32 32h384c17.67 0 32-14.33 32-32v-32c0-17.67-14.33-32-32-32z\"></path></svg></span>\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t</span>\n\t\t\t\t\t\t\t\t\t\t\t\t<a class=\"lk-accordion-title\" tabindex=\"0\">Can my website be built in 2027?</a>\n\t\t\t\t\t</h3>\n\t\t\t\t\t<div id=\"lk-tab-content-4165\" class=\"lk-tab-content lk-clearfix\" data-tab=\"5\" role=\"region\" aria-labelledby=\"lk-tab-title-4165\"><p>Yes. Lock in your price now and schedule your build for 2027, based on availability.</p></div>\n\t\t\t\t</div>\n\t\t\t\t\t\t\t<div class=\"lk-accordion-item\">\n\t\t\t\t\t<h3 id=\"lk-tab-title-4166\" class=\"lk-tab-title\" data-tab=\"6\" role=\"button\" aria-controls=\"lk-tab-content-4166\" aria-expanded=\"false\">\n\t\t\t\t\t\t\t\t\t\t\t\t\t<span class=\"lk-accordion-icon lk-accordion-icon-left\" aria-hidden=\"true\">\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t<span class=\"lk-accordion-icon-closed\"><svg class=\"lk-font-icon-svg lk-fas-plus\" viewBox=\"0 0 448 512\" xmlns=\"http://www.w3.org/2000/svg\"><path d=\"M416 208H272V64c0-17.67-14.33-32-32-32h-32c-17.67 0-32 14.33-32 32v144H32c-17.67 0-32 14.33-32 32v32c0 17.67 14.33 32 32 32h144v144c0 17.67 14.33 32 32 32h32c17.67 0 32-14.33 32-32V304h144c17.67 0 32-14.33 32-32v-32c0-17.67-14.33-32-32-32z\"></path></svg></span>\n\t\t\t\t\t\t\t\t<span class=\"lk-accordion-icon-opened\"><svg class=\"lk-font-icon-svg lk-fas-minus\" viewBox=\"0 0 448 512\" xmlns=\"http://www.w3.org/2000/svg\"><path d=\"M416 208H32c-17.67 0-32 14.33-32 32v32c0 17.67 14.33 32 32 32h384c17.67 0 32-14.33 32-32v-32c0-17.67-14.33-32-32-32z\"></path></svg></span>\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t</span>\n\t\t\t\t\t\t\t\t\t\t\t\t<a class=\"lk-accordion-title\" tabindex=\"0\">Can I add more pages or features?</a>\n\t\t\t\t\t</h3>\n\t\t\t\t\t<div id=\"lk-tab-content-4166\" class=\"lk-tab-content lk-clearfix\" data-tab=\"6\" role=\"region\" aria-labelledby=\"lk-tab-title-4166\"><p>Absolutely. Additional pages, e-commerce, advanced integrations, and other custom features are quoted separately.</p></div>\n\t\t\t\t</div>\n\t\t\t\t\t\t\t<div class=\"lk-accordion-item\">\n\t\t\t\t\t<h3 id=\"lk-tab-title-4167\" class=\"lk-tab-title\" data-tab=\"7\" role=\"button\" aria-controls=\"lk-tab-content-4167\" aria-expanded=\"false\">\n\t\t\t\t\t\t\t\t\t\t\t\t\t<span class=\"lk-accordion-icon lk-accordion-icon-left\" aria-hidden=\"true\">\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t<span class=\"lk-accordion-icon-closed\"><svg class=\"lk-font-icon-svg lk-fas-plus\" viewBox=\"0 0 448 512\" xmlns=\"http://www.w3.org/2000/svg\"><path d=\"M416 208H272V64c0-17.67-14.33-32-32-32h-32c-17.67 0-32 14.33-32 32v144H32c-17.67 0-32 14.33-32 32v32c0 17.67 14.33 32 32 32h144v144c0 17.67 14.33 32 32 32h32c17.67 0 32-14.33 32-32V304h144c17.67 0 32-14.33 32-32v-32c0-17.67-14.33-32-32-32z\"></path></svg></span>\n\t\t\t\t\t\t\t\t<span class=\"lk-accordion-icon-opened\"><svg class=\"lk-font-icon-svg lk-fas-minus\" viewBox=\"0 0 448 512\" xmlns=\"http://www.w3.org/2000/svg\"><path d=\"M416 208H32c-17.67 0-32 14.33-32 32v32c0 17.67 14.33 32 32 32h384c17.67 0 32-14.33 32-32v-32c0-17.67-14.33-32-32-32z\"></path></svg></span>\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t</span>\n\t\t\t\t\t\t\t\t\t\t\t\t<a class=\"lk-accordion-title\" tabindex=\"0\">Does this include hosting and a domain?</a>\n\t\t\t\t\t</h3>\n\t\t\t\t\t<div id=\"lk-tab-content-4167\" class=\"lk-tab-content lk-clearfix\" data-tab=\"7\" role=\"region\" aria-labelledby=\"lk-tab-title-4167\"><p>No. Hosting and domain registration are separate from the promotional design packages.</p></div>\n\t\t\t\t</div>\n\t\t\t\t\t\t\t<div class=\"lk-accordion-item\">\n\t\t\t\t\t<h3 id=\"lk-tab-title-4168\" class=\"lk-tab-title\" data-tab=\"8\" role=\"button\" aria-controls=\"lk-tab-content-4168\" aria-expanded=\"false\">\n\t\t\t\t\t\t\t\t\t\t\t\t\t<span class=\"lk-accordion-icon lk-accordion-icon-left\" aria-hidden=\"true\">\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t<span class=\"lk-accordion-icon-closed\"><svg class=\"lk-font-icon-svg lk-fas-plus\" viewBox=\"0 0 448 512\" xmlns=\"http://www.w3.org/2000/svg\"><path d=\"M416 208H272V64c0-17.67-14.33-32-32-32h-32c-17.67 0-32 14.33-32 32v144H32c-17.67 0-32 14.33-32 32v32c0 17.67 14.33 32 32 32h144v144c0 17.67 14.33 32 32 32h32c17.67 0 32-14.33 32-32V304h144c17.67 0 32-14.33 32-32v-32c0-17.67-14.33-32-32-32z\"></path></svg></span>\n\t\t\t\t\t\t\t\t<span class=\"lk-accordion-icon-opened\"><svg class=\"lk-font-icon-svg lk-fas-minus\" viewBox=\"0 0 448 512\" xmlns=\"http://www.w3.org/2000/svg\"><path d=\"M416 208H32c-17.67 0-32 14.33-32 32v32c0 17.67 14.33 32 32 32h384c17.67 0 32-14.33 32-32v-32c0-17.67-14.33-32-32-32z\"></path></svg></span>\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t</span>\n\t\t\t\t\t\t\t\t\t\t\t\t<a class=\"lk-accordion-title\" tabindex=\"0\">What if I already have a website?</a>\n\t\t\t\t\t</h3>\n\t\t\t\t\t<div id=\"lk-tab-content-4168\" class=\"lk-tab-content lk-clearfix\" data-tab=\"8\" role=\"region\" aria-labelledby=\"lk-tab-title-4168\"><p>Redesigns qualify. Tell us about your current site in the form and we’ll confirm the scope.</p></div>\n\t\t\t\t</div>\n\t\t\t\t\t\t\t\t\t\t<script type=\"application/ld+json\">{\"@context\":\"https:\\/\\/schema.org\",\"@type\":\"FAQPage\",\"mainEntity\":[{\"@type\":\"Question\",\"name\":\"When does the promotion end?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"<p>Inquiries close November 30, 2026, at 11:59 PM Central Time, or when all five spots are reserved.<\\/p>\"}},{\"@type\":\"Question\",\"name\":\"Does submitting the form reserve my spot?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"<p>It holds your Black Friday price while we review your project. Your spot is reserved once your signed agreement and 50% deposit are received, by December 4.<\\/p>\"}},{\"@type\":\"Question\",\"name\":\"Do I have to pay the full amount upfront?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"<p>No. A 50% deposit secures your project. The remaining balance follows the schedule in your signed agreement.<\\/p>\"}},{\"@type\":\"Question\",\"name\":\"Is the deposit refundable?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"<p>The deposit is non-refundable once your project is scheduled.<\\/p>\"}},{\"@type\":\"Question\",\"name\":\"Can my website be built in 2027?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"<p>Yes. Lock in your price now and schedule your build for 2027, based on availability.<\\/p>\"}},{\"@type\":\"Question\",\"name\":\"Can I add more pages or features?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"<p>Absolutely. Additional pages, e-commerce, advanced integrations, and other custom features are quoted separately.<\\/p>\"}},{\"@type\":\"Question\",\"name\":\"Does this include hosting and a domain?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"<p>No. Hosting and domain registration are separate from the promotional design packages.<\\/p>\"}},{\"@type\":\"Question\",\"name\":\"What if I already have a website?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"<p>Redesigns qualify. Tell us about your current site in the form and we&#8217;ll confirm the scope.<\\/p>\"}}]}</script>\n\t\t\t\t\t</div>\n\t\t\t\t\t\t</div>\n\t\t\t\t"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "_uid": "44900b27-6f84-4fce-a122-5ff5f4f4e461",
+    "component": "section",
+    "tag": "section",
+    "el_id": "32aeefa",
+    "css_class": "lk-section lk-top-section lk-el lk-el-32aeefa lk-section-boxed lk-section-height-default lk-section-height-default",
+    "attrs": "{\"data-id\":\"32aeefa\",\"data-element_type\":\"section\",\"data-e-type\":\"section\",\"id\":\"bf-form\",\"data-settings\":\"{\\\"background_background\\\":\\\"classic\\\"}\"}",
+    "wrappers": "[{\"tag\":\"div\",\"class\":\"lk-container lk-column-gap-default\"}]",
+    "body": [
+     {
+      "_uid": "ab0894f4-7957-4aaa-a446-cb3933552341",
+      "component": "column",
+      "tag": "div",
+      "el_id": "333f6f5",
+      "css_class": "lk-column lk-col-100 lk-top-column lk-el lk-el-333f6f5",
+      "attrs": "{\"data-id\":\"333f6f5\",\"data-element_type\":\"column\",\"data-e-type\":\"column\"}",
+      "wrappers": "[{\"tag\":\"div\",\"class\":\"lk-w-wrap lk-el-populated\"}]",
+      "body": [
+       {
+        "_uid": "a07d04ae-b1ab-4efb-a177-f501b3c2daf4",
+        "el_id": "e7fcab6",
+        "widget_type": "heading",
+        "css_class": "lk-el lk-el-e7fcab6 lk-eyebrow lk-widget lk-w-heading",
+        "attrs": "{\"data-id\":\"e7fcab6\",\"data-element_type\":\"widget\",\"data-e-type\":\"widget\",\"data-widget_type\":\"heading.default\"}",
+        "component": "heading",
+        "title": "Only 5 promotional spots",
+        "link": "",
+        "template": "\n\t\t\t\t<div class=\"lk-w-container\">\n\t\t\t\t\t<h4 class=\"lk-heading-title lk-size-default\">{{lk:title}}</h4>\t\t\t\t</div>\n\t\t\t\t"
+       },
+       {
+        "_uid": "6bff7c03-6696-412b-a911-eb68ab7b755d",
+        "el_id": "ed64af0",
+        "widget_type": "heading",
+        "css_class": "lk-el lk-el-ed64af0 lk-widget lk-w-heading",
+        "attrs": "{\"data-id\":\"ed64af0\",\"data-element_type\":\"widget\",\"data-e-type\":\"widget\",\"data-widget_type\":\"heading.default\"}",
+        "component": "heading",
+        "title": "Ready for your <span class=\"lk-color\">website glow-up?</span>",
+        "link": "",
+        "template": "\n\t\t\t\t<div class=\"lk-w-container\">\n\t\t\t\t\t<h2 class=\"lk-heading-title lk-size-default\">{{lk:title}}</h2>\t\t\t\t</div>\n\t\t\t\t"
+       },
+       {
+        "_uid": "d176b52a-7da6-4490-a146-bc8a6bbd1f7d",
+        "el_id": "345a989",
+        "widget_type": "text-editor",
+        "css_class": "lk-el lk-el-345a989 lk-bf-lead lk-widget lk-w-text-editor",
+        "attrs": "{\"data-id\":\"345a989\",\"data-element_type\":\"widget\",\"data-e-type\":\"widget\",\"data-widget_type\":\"text-editor.default\"}",
+        "component": "text_editor",
+        "content": "<p>Let’s make 2027 your year to stand out online. Complete the form below by November 30 at 11:59 PM Central to hold your Black Friday price. We’ll reach out within one business day, and your spot is officially reserved once your signed agreement and 50% deposit are received by December 4.</p>",
+        "template": "\n\t\t\t\t<div class=\"lk-w-container\">\n\t\t\t\t\t\t\t\t\t{{lk:content}}\t\t\t\t\t\t\t\t</div>\n\t\t\t\t"
+       },
+       {
+        "_uid": "21d56336-adc1-4179-a0a6-d51cfe243599",
+        "el_id": "640fe24",
+        "widget_type": "form",
+        "css_class": "lk-el lk-el-640fe24 lk-bf-form-card lk-button-align-stretch lk-widget lk-w-form",
+        "attrs": "{\"data-id\":\"640fe24\",\"data-element_type\":\"widget\",\"data-e-type\":\"widget\",\"data-settings\":\"{\\\"step_next_label\\\":\\\"Next\\\",\\\"step_previous_label\\\":\\\"Previous\\\",\\\"button_width\\\":\\\"100\\\",\\\"step_type\\\":\\\"number_text\\\",\\\"step_icon_shape\\\":\\\"circle\\\"}\",\"data-widget_type\":\"form.default\"}",
+        "component": "widget",
+        "html": "\n\t\t\t\t<div class=\"lk-w-container\">\n\t\t\t\t\t\t\t<form class=\"lk-form\" method=\"post\" name=\"Black Friday 2026 Inquiry\" aria-label=\"Black Friday 2026 Inquiry\" data-ld-form=\"\" data-netlify=\"true\" netlify-honeypot=\"ld_hp\"><p hidden=\"\" aria-hidden=\"true\"><label>Leave empty <input name=\"ld_hp\" tabindex=\"-1\" autocomplete=\"off\"></label></p><input type=\"hidden\" name=\"form-name\" value=\"Black Friday 2026 Inquiry\">\n\t\t\t<input type=\"hidden\" name=\"post_id\" value=\"12031\">\n\t\t\t<input type=\"hidden\" name=\"form_id\" value=\"640fe24\">\n\t\t\t<input type=\"hidden\" name=\"referer_title\" value=\"\">\n\n\t\t\t\n\t\t\t<div class=\"lk-form-fields-wrapper lk-labels-above\">\n\t\t\t\t\t\t\t\t<div class=\"lk-field-type-text lk-field-group lk-column lk-field-group-name lk-col-50 lk-field-required\">\n\t\t\t\t\t\t\t\t\t\t\t\t<label for=\"form-field-name\" class=\"lk-field-label\">\n\t\t\t\t\t\t\t\tName\t\t\t\t\t\t\t</label>\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t<input size=\"1\" type=\"text\" name=\"form_fields[name]\" id=\"form-field-name\" class=\"lk-field lk-size-sm  lk-field-textual\" required=\"required\">\n\t\t\t\t\t\t\t\t\t\t\t</div>\n\t\t\t\t\t\t\t\t<div class=\"lk-field-type-text lk-field-group lk-column lk-field-group-business lk-col-50 lk-field-required\">\n\t\t\t\t\t\t\t\t\t\t\t\t<label for=\"form-field-business\" class=\"lk-field-label\">\n\t\t\t\t\t\t\t\tBusiness name\t\t\t\t\t\t\t</label>\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t<input size=\"1\" type=\"text\" name=\"form_fields[business]\" id=\"form-field-business\" class=\"lk-field lk-size-sm  lk-field-textual\" required=\"required\">\n\t\t\t\t\t\t\t\t\t\t\t</div>\n\t\t\t\t\t\t\t\t<div class=\"lk-field-type-email lk-field-group lk-column lk-field-group-email lk-col-50 lk-field-required\">\n\t\t\t\t\t\t\t\t\t\t\t\t<label for=\"form-field-email\" class=\"lk-field-label\">\n\t\t\t\t\t\t\t\tEmail\t\t\t\t\t\t\t</label>\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t<input size=\"1\" type=\"email\" name=\"form_fields[email]\" id=\"form-field-email\" class=\"lk-field lk-size-sm  lk-field-textual\" required=\"required\">\n\t\t\t\t\t\t\t\t\t\t\t</div>\n\t\t\t\t\t\t\t\t<div class=\"lk-field-type-tel lk-field-group lk-column lk-field-group-phone lk-col-50 lk-field-required\">\n\t\t\t\t\t\t\t\t\t\t\t\t<label for=\"form-field-phone\" class=\"lk-field-label\">\n\t\t\t\t\t\t\t\tPhone\t\t\t\t\t\t\t</label>\n\t\t\t\t\t\t\t\t<input size=\"1\" type=\"tel\" name=\"form_fields[phone]\" id=\"form-field-phone\" class=\"lk-field lk-size-sm  lk-field-textual\" required=\"required\" pattern=\"[0-9()#&amp;+*-=.]+\" title=\"Only numbers and phone characters (#, -, *, etc) are accepted.\">\n\n\t\t\t\t\t\t</div>\n\t\t\t\t\t\t\t\t<div class=\"lk-field-type-text lk-field-group lk-column lk-field-group-website lk-col-100\">\n\t\t\t\t\t\t\t\t\t\t\t\t<label for=\"form-field-website\" class=\"lk-field-label\">\n\t\t\t\t\t\t\t\tCurrent website URL\t\t\t\t\t\t\t</label>\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t<input size=\"1\" type=\"text\" name=\"form_fields[website]\" id=\"form-field-website\" class=\"lk-field lk-size-sm  lk-field-textual\" placeholder=\"Leave blank if you do not have one\">\n\t\t\t\t\t\t\t\t\t\t\t</div>\n\t\t\t\t\t\t\t\t<div class=\"lk-field-type-select lk-field-group lk-column lk-field-group-package lk-col-50 lk-field-required\">\n\t\t\t\t\t\t\t\t\t\t\t\t<label for=\"form-field-package\" class=\"lk-field-label\">\n\t\t\t\t\t\t\t\tWhich package?\t\t\t\t\t\t\t</label>\n\t\t\t\t\t\t\t\t<div class=\"lk-field lk-select-wrapper lk-remove-before \">\n\t\t\t<div class=\"lk-select-caret-down-wrapper\">\n\t\t\t\t<svg aria-hidden=\"true\" class=\"lk-font-icon-svg lk-eicon-caret-down\" viewBox=\"0 0 571.4 571.4\" xmlns=\"http://www.w3.org/2000/svg\"><path d=\"M571 393Q571 407 561 418L311 668Q300 679 286 679T261 668L11 418Q0 407 0 393T11 368 36 357H536Q550 357 561 368T571 393Z\"></path></svg>\t\t\t</div>\n\t\t\t<select name=\"form_fields[package]\" id=\"form-field-package\" class=\"lk-field-textual lk-size-sm\" required=\"required\">\n\t\t\t\t\t\t\t\t\t<option value=\"\">Select one</option>\n\t\t\t\t\t\t\t\t\t<option value=\"Landing Page ($1,199)\">Landing Page ($1,199)</option>\n\t\t\t\t\t\t\t\t\t<option value=\"5-Page Website ($2,249)\">5-Page Website ($2,249)</option>\n\t\t\t\t\t\t\t\t\t<option value=\"Not sure yet\">Not sure yet</option>\n\t\t\t\t\t\t\t</select>\n\t\t</div>\n\t\t\t\t\t\t</div>\n\t\t\t\t\t\t\t\t<div class=\"lk-field-type-select lk-field-group lk-column lk-field-group-start lk-col-50 lk-field-required\">\n\t\t\t\t\t\t\t\t\t\t\t\t<label for=\"form-field-start\" class=\"lk-field-label\">\n\t\t\t\t\t\t\t\tWhen would you like to start?\t\t\t\t\t\t\t</label>\n\t\t\t\t\t\t\t\t<div class=\"lk-field lk-select-wrapper lk-remove-before \">\n\t\t\t<div class=\"lk-select-caret-down-wrapper\">\n\t\t\t\t<svg aria-hidden=\"true\" class=\"lk-font-icon-svg lk-eicon-caret-down\" viewBox=\"0 0 571.4 571.4\" xmlns=\"http://www.w3.org/2000/svg\"><path d=\"M571 393Q571 407 561 418L311 668Q300 679 286 679T261 668L11 418Q0 407 0 393T11 368 36 357H536Q550 357 561 368T571 393Z\"></path></svg>\t\t\t</div>\n\t\t\t<select name=\"form_fields[start]\" id=\"form-field-start\" class=\"lk-field-textual lk-size-sm\" required=\"required\">\n\t\t\t\t\t\t\t\t\t<option value=\"\">Select one</option>\n\t\t\t\t\t\t\t\t\t<option value=\"December 2026\">December 2026</option>\n\t\t\t\t\t\t\t\t\t<option value=\"January to March 2027\">January to March 2027</option>\n\t\t\t\t\t\t\t\t\t<option value=\"Later in 2027\">Later in 2027</option>\n\t\t\t\t\t\t\t</select>\n\t\t</div>\n\t\t\t\t\t\t</div>\n\t\t\t\t\t\t\t\t<div class=\"lk-field-type-textarea lk-field-group lk-column lk-field-group-project lk-col-100 lk-field-required\">\n\t\t\t\t\t\t\t\t\t\t\t\t<label for=\"form-field-project\" class=\"lk-field-label\">\n\t\t\t\t\t\t\t\tTell us about your project\t\t\t\t\t\t\t</label>\n\t\t\t\t\t\t<textarea class=\"lk-field-textual lk-field  lk-size-sm\" name=\"form_fields[project]\" id=\"form-field-project\" rows=\"4\" required=\"required\"></textarea>\t\t\t\t</div>\n\t\t\t\t\t\t\t\t<div class=\"lk-field-type-select lk-field-group lk-column lk-field-group-growth lk-col-50\">\n\t\t\t\t\t\t\t\t\t\t\t\t<label for=\"form-field-growth\" class=\"lk-field-label\">\n\t\t\t\t\t\t\t\tAfter launch, are you interested in help with SEO, social media, or ads?\t\t\t\t\t\t\t</label>\n\t\t\t\t\t\t\t\t<div class=\"lk-field lk-select-wrapper lk-remove-before \">\n\t\t\t<div class=\"lk-select-caret-down-wrapper\">\n\t\t\t\t<svg aria-hidden=\"true\" class=\"lk-font-icon-svg lk-eicon-caret-down\" viewBox=\"0 0 571.4 571.4\" xmlns=\"http://www.w3.org/2000/svg\"><path d=\"M571 393Q571 407 561 418L311 668Q300 679 286 679T261 668L11 418Q0 407 0 393T11 368 36 357H536Q550 357 561 368T571 393Z\"></path></svg>\t\t\t</div>\n\t\t\t<select name=\"form_fields[growth]\" id=\"form-field-growth\" class=\"lk-field-textual lk-size-sm\">\n\t\t\t\t\t\t\t\t\t<option value=\"\">Select one</option>\n\t\t\t\t\t\t\t\t\t<option value=\"Yes\">Yes</option>\n\t\t\t\t\t\t\t\t\t<option value=\"Maybe later\">Maybe later</option>\n\t\t\t\t\t\t\t\t\t<option value=\"No\">No</option>\n\t\t\t\t\t\t\t</select>\n\t\t</div>\n\t\t\t\t\t\t</div>\n\t\t\t\t\t\t\t\t<div class=\"lk-field-type-select lk-field-group lk-column lk-field-group-budget lk-col-50\">\n\t\t\t\t\t\t\t\t\t\t\t\t<label for=\"form-field-budget\" class=\"lk-field-label\">\n\t\t\t\t\t\t\t\tRoughly what do you invest in marketing each month?\t\t\t\t\t\t\t</label>\n\t\t\t\t\t\t\t\t<div class=\"lk-field lk-select-wrapper lk-remove-before \">\n\t\t\t<div class=\"lk-select-caret-down-wrapper\">\n\t\t\t\t<svg aria-hidden=\"true\" class=\"lk-font-icon-svg lk-eicon-caret-down\" viewBox=\"0 0 571.4 571.4\" xmlns=\"http://www.w3.org/2000/svg\"><path d=\"M571 393Q571 407 561 418L311 668Q300 679 286 679T261 668L11 418Q0 407 0 393T11 368 36 357H536Q550 357 561 368T571 393Z\"></path></svg>\t\t\t</div>\n\t\t\t<select name=\"form_fields[budget]\" id=\"form-field-budget\" class=\"lk-field-textual lk-size-sm\">\n\t\t\t\t\t\t\t\t\t<option value=\"\">Select one</option>\n\t\t\t\t\t\t\t\t\t<option value=\"Under $500\">Under $500</option>\n\t\t\t\t\t\t\t\t\t<option value=\"$500 to $2,000\">$500 to $2,000</option>\n\t\t\t\t\t\t\t\t\t<option value=\"$2,000 to $5,000\">$2,000 to $5,000</option>\n\t\t\t\t\t\t\t\t\t<option value=\"$5,000+\">$5,000+</option>\n\t\t\t\t\t\t\t</select>\n\t\t</div>\n\t\t\t\t\t\t</div>\n\t\t\t\t\t\t\t\t<div class=\"lk-field-type-text\">\n\t\t\t\t\t<input size=\"1\" type=\"text\" name=\"form_fields[hp]\" id=\"form-field-hp\" class=\"lk-field lk-size-sm \" style=\"display:none !important;\">\t\t\t\t</div>\n\t\t\t\t\t\t\t\t<div class=\"lk-field-group lk-column lk-field-type-submit lk-col-100 lk-form__buttons\">\n\t\t\t\t\t<button class=\"lk-button lk-size-sm\" type=\"submit\">\n\t\t\t\t\t\t<span class=\"lk-button-content-wrapper\">\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t<span class=\"lk-button-text\">Let's get my website glow-up!</span>\n\t\t\t\t\t\t\t\t\t\t\t\t\t</span>\n\t\t\t\t\t</button>\n\t\t\t\t</div>\n\t\t\t</div>\n\t\t</form>\n\t\t\t\t\t\t</div>\n\t\t\t\t"
+       },
+       {
+        "_uid": "466254b1-224e-4714-ac78-bd6196c3f343",
+        "el_id": "d3b716a",
+        "widget_type": "text-editor",
+        "css_class": "lk-el lk-el-d3b716a lk-bf-terms lk-widget lk-w-text-editor",
+        "attrs": "{\"data-id\":\"d3b716a\",\"data-element_type\":\"widget\",\"data-e-type\":\"widget\",\"data-widget_type\":\"text-editor.default\"}",
+        "component": "text_editor",
+        "content": "<p>Offer valid for inquiries submitted November 27 to 30, 2026, by 11:59 PM Central Time, for qualifying new website design projects. Limited to five promotional projects. A signed agreement and 50% deposit must be received by December 4, 2026, to secure promotional pricing. The deposit is non-refundable once the project is scheduled. Promotional packages include the scope listed on this page. Hosting, domain registration, additional pages, advanced functionality, extensive content creation, and third-party subscriptions are not included unless stated in the signed agreement. Project timelines are subject to availability. Offer cannot be combined with other promotions. Luken Digital reserves the right to decline projects outside the promotional scope.</p>",
+        "template": "\n\t\t\t\t<div class=\"lk-w-container\">\n\t\t\t\t\t\t\t\t\t{{lk:content}}\t\t\t\t\t\t\t\t</div>\n\t\t\t\t"
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}

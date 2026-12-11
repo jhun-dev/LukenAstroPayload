@@ -1,0 +1,44 @@
+{
+ "name": "popup-11926",
+ "slug": "popup-11926",
+ "content": {
+  "_uid": "ac0b7bad-2932-4c21-aa78-c242518f558d",
+  "component": "layout_part",
+  "title": "popup-11926",
+  "popup_settings": "{\"entrance_animation\":\"fadeInUp\",\"exit_animation\":\"fadeIn\",\"entrance_animation_duration\":{\"unit\":\"px\",\"size\":0.5,\"sizes\":[]},\"a11y_navigation\":\"yes\",\"triggers\":{\"scrolling\":\"yes\",\"scrolling_direction\":\"down\",\"scrolling_offset\":50},\"timing\":{\"times_times\":1,\"times_period\":\"session\",\"times\":\"yes\"}}",
+  "wrappers": "[{\"tag\":\"div\",\"class\":\"lk-dialog-widget lk-dialog-lightbox-widget lk-dialog-type-buttons lk-dialog-type-lightbox lk-popup-modal\",\"attrs\":{\"id\":\"lk-popup-modal-11926\",\"role\":\"dialog\",\"aria-modal\":\"true\",\"style\":\"display:none\",\"data-ld-popup\":\"11926\"}},{\"tag\":\"div\",\"class\":\"lk-dialog-widget-content lk-dialog-lightbox-widget-content\"},{\"tag\":\"div\",\"class\":\"lk-dialog-message lk-dialog-lightbox-message\",\"before\":\"<a role=\\\"button\\\" tabindex=\\\"0\\\" aria-label=\\\"Close\\\" href=\\\"#\\\" class=\\\"lk-dialog-close-button lk-dialog-lightbox-close-button\\\"><svg class=\\\"lk-font-icon-svg lk-eicon-close\\\" viewBox=\\\"0 0 1000 1000\\\" xmlns=\\\"http://www.w3.org/2000/svg\\\"><path d=\\\"M742 167L500 408 258 167C246 154 233 150 217 150 196 150 179 158 167 167 154 179 150 196 150 212 150 229 154 242 171 254L408 500 167 742C138 771 138 800 167 829 196 858 225 858 254 829L496 587 738 829C750 842 767 846 783 846 800 846 817 842 829 829 842 817 846 804 846 783 846 767 842 750 829 737L588 500 833 258C863 229 863 200 833 171 804 137 775 137 742 167Z\\\"></path></svg></a><div class=\\\"lk-dialog-header lk-dialog-lightbox-header\\\"></div>\",\"after\":\"<div class=\\\"lk-dialog-buttons-wrapper lk-dialog-lightbox-buttons-wrapper\\\"></div>\"},{\"tag\":\"div\",\"class\":\"lk lk-doc-11926 lk-location-popup\",\"attrs\":{\"data-elementor-type\":\"popup\",\"data-elementor-id\":\"11926\",\"data-elementor-settings\":\"{\\\"entrance_animation\\\":\\\"fadeInUp\\\",\\\"exit_animation\\\":\\\"fadeIn\\\",\\\"entrance_animation_duration\\\":{\\\"unit\\\":\\\"px\\\",\\\"size\\\":0.5,\\\"sizes\\\":[]},\\\"a11y_navigation\\\":\\\"yes\\\",\\\"triggers\\\":{\\\"scrolling\\\":\\\"yes\\\",\\\"scrolling_direction\\\":\\\"down\\\",\\\"scrolling_offset\\\":50},\\\"timing\\\":{\\\"times_times\\\":1,\\\"times_period\\\":\\\"session\\\",\\\"times\\\":\\\"yes\\\"}}\",\"data-elementor-post-type\":\"elementor_library\"}}]",
+  "body": [
+   {
+    "_uid": "79cdc42c-3432-4654-a634-ddc495635095",
+    "component": "section",
+    "tag": "section",
+    "el_id": "5589456",
+    "css_class": "lk-section lk-top-section lk-el lk-el-5589456 lk-section-boxed lk-section-height-default lk-section-height-default",
+    "attrs": "{\"data-id\":\"5589456\",\"data-element_type\":\"section\",\"data-e-type\":\"section\"}",
+    "wrappers": "[{\"tag\":\"div\",\"class\":\"lk-container lk-column-gap-default\"}]",
+    "body": [
+     {
+      "_uid": "a2cca392-bd13-496e-acef-3ab575412c95",
+      "component": "column",
+      "tag": "div",
+      "el_id": "7f98719",
+      "css_class": "lk-column lk-col-100 lk-top-column lk-el lk-el-7f98719",
+      "attrs": "{\"data-id\":\"7f98719\",\"data-element_type\":\"column\",\"data-e-type\":\"column\"}",
+      "wrappers": "[{\"tag\":\"div\",\"class\":\"lk-w-wrap lk-el-populated\"}]",
+      "body": [
+       {
+        "_uid": "96385d09-b6da-4485-afe9-c0c972e21644",
+        "el_id": "cc999e7",
+        "widget_type": "shortcode",
+        "css_class": "lk-el lk-el-cc999e7 lk-widget lk-w-shortcode",
+        "attrs": "{\"data-id\":\"cc999e7\",\"data-element_type\":\"widget\",\"data-e-type\":\"widget\",\"data-widget_type\":\"shortcode.default\"}",
+        "component": "widget",
+        "html": "\n\t\t\t\t<div class=\"lk-w-container\">\n\t\t\t\t\t\t\t<div class=\"lk-shortcode\"><!-- Mailchimp for WordPress v4.15.0 - https://wordpress.org/plugins/mailchimp-for-wp/ --><form id=\"lk-mc4wp-form-1\" class=\"lk-mc4wp-form lk-mc4wp-form-11925\" method=\"post\" data-id=\"11925\" data-name=\"Home Page Popup - News &amp; Updates\" name=\"mc4wp-form-1\" data-ld-form=\"\" data-netlify=\"true\" netlify-honeypot=\"ld_hp\"><p hidden=\"\" aria-hidden=\"true\"><label>Leave empty <input name=\"ld_hp\" tabindex=\"-1\" autocomplete=\"off\"></label></p><input type=\"hidden\" name=\"form-name\" value=\"mc4wp-form-1\"><div class=\"lk-mc4wp-form-fields\"><style>\n.lk-sub{font-family:\"Poppins\",sans-serif;color:#171717;text-align:center;max-width:420px;margin:0 auto}\n.lk-sub .lk-eyebrow{display:block;font-size:12px;font-weight:600;letter-spacing:4px;text-transform:uppercase;color:#C9550A;margin:0 0 14px}\n.lk-sub h3{font-family:\"Instrument Serif\",Georgia,serif;font-size:52px;line-height:.95;font-weight:400;text-transform:uppercase;margin:0;color:#171717}\n.lk-sub h3 em{display:block;font-style:italic;text-transform:none;color:#FF7417;font-size:44px;margin-top:4px}\n.lk-sub .lk-lead{font-size:15px;line-height:1.6;color:#4a4a4a;margin:18px 0 24px}\n.lk-sub .lk-fields{display:flex;flex-direction:column;gap:12px}\n.lk-sub input[type=text],.lk-sub input[type=email]{width:100%;box-sizing:border-box;padding:14px 18px;font:inherit;font-size:15px;color:#171717;background:#FAF7F4;border:1px solid #E5DFDA;border-radius:999px;outline:none;transition:border-color .2s,box-shadow .2s}\n.lk-sub input[type=text]:focus,.lk-sub input[type=email]:focus{border-color:#FF7417;background:#fff;box-shadow:0 0 0 3px rgba(255,116,23,.15)}\n.lk-sub input[type=submit]{width:100%;padding:16px;font:inherit;font-size:13px;font-weight:600;letter-spacing:2px;text-transform:uppercase;color:#171717;background:#FF7417;border:0;border-radius:999px;cursor:pointer;transition:background .25s,color .25s}\n.lk-sub input[type=submit]:hover{background:#171717;color:#FAF7F4}\n.lk-sub .lk-fine{font-size:12px;color:#8a8580;margin:14px 0 0}\n.lk-mc4wp-response .lk-mc4wp-alert{font-family:\"Poppins\",sans-serif;font-size:14px;text-align:center;margin-top:14px}\n.lk-mc4wp-success{color:#15803d}.lk-mc4wp-error{color:#b91c1c}\n</style>\n<div class=\"lk-sub\">\n  <p class=\"lk-eyebrow\">The Luken Digital Newsletter</p>\n  <h3>Stay in the loop<em>with Luken Digital</em></h3>\n  <p class=\"lk-lead\">News, updates, and practical marketing insights from our team, straight to your inbox.</p>\n  <div class=\"lk-fields\">\n    <input type=\"text\" name=\"FNAME\" placeholder=\"First name\" aria-label=\"First name\">\n    <input type=\"email\" name=\"EMAIL\" placeholder=\"Email address\" aria-label=\"Email address\" required=\"\">\n    <input type=\"submit\" value=\"Subscribe\">\n  </div>\n  <p class=\"lk-fine\">No spam. Unsubscribe anytime.</p>\n</div></div><label style=\"display: none !important;\">Leave this field empty if you're human: <input type=\"text\" name=\"_mc4wp_honeypot\" value=\"\" tabindex=\"-1\" autocomplete=\"off\"></label><input type=\"hidden\" name=\"_mc4wp_timestamp\" value=\"1796040238\"><input type=\"hidden\" name=\"_mc4wp_form_id\" value=\"11925\"><input type=\"hidden\" name=\"_mc4wp_form_element_id\" value=\"mc4wp-form-1\"><div class=\"lk-mc4wp-response\"></div></form><!-- / Mailchimp for WordPress Plugin --></div>\n\t\t\t\t\t\t</div>\n\t\t\t\t"
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}
