@@ -37,6 +37,7 @@ export default async function EditorPage({ params }: Args) {
       body: (page.body ?? []) as Blok[],
       wrappers: page.wrappers,
     } as Blok)
+  const path = typeof page.path === 'string' && page.path.startsWith('/') ? page.path : '/'
   const cssPath = typeof page.css === 'string' ? page.css : ''
   const canvasStyles = cssPath
     ? [cssPath.startsWith('http') ? cssPath : `${SITE}${cssPath.startsWith('/') ? '' : '/'}${cssPath}`]
@@ -50,6 +51,7 @@ export default async function EditorPage({ params }: Args) {
       css={typeof page.editorCss === 'string' ? page.editorCss : ''}
       project={page.editorProject && typeof page.editorProject === 'object' ? page.editorProject : null}
       canvasStyles={canvasStyles}
+      liveUrl={`${SITE}${path}`}
     />
   )
 }

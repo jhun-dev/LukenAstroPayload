@@ -27,9 +27,10 @@ type Props = {
   css: string
   project: Project | null
   canvasStyles: string[]
+  liveUrl: string
 }
 
-export function EditorClient({ id, title, html, css, project, canvasStyles }: Props) {
+export function EditorClient({ id, title, html, css, project, canvasStyles, liveUrl }: Props) {
   const host = useRef<HTMLDivElement>(null)
   const editorRef = useRef<Editor | null>(null)
   const [status, setStatus] = useState('Loading editor…')
@@ -85,7 +86,7 @@ export function EditorClient({ id, title, html, css, project, canvasStyles }: Pr
         editorProject: editor.getProjectData(),
       }),
     })
-    setStatus(res.ok ? 'Saved in the CMS. The public site updates on the next rebuild.' : 'Save failed')
+    setStatus(res.ok ? 'Saved. Refresh the live page to see it.' : 'Save failed')
   }
 
   return (
@@ -93,6 +94,7 @@ export function EditorClient({ id, title, html, css, project, canvasStyles }: Pr
       <header className="lk-editor-bar">
         <a href="/admin/collections/pages">Pages</a>
         <strong>{title}</strong>
+        <a href={liveUrl} target="_blank" rel="noreferrer">Live page</a>
         <button type="button" onClick={save}>Save</button>
         <span>{status}</span>
       </header>
